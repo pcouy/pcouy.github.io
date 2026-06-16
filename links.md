@@ -32,7 +32,7 @@ docker compose exec -u postgres postgres psql -U postgres wallabag -c "\\copy (
         e.url,
         e.title,
         TO_CHAR(COALESCE(e.published_at, e.created_at), 'YYYY-MM-DD') AS date,
-        STRING_AGG(t.slug, ',') as tag_slugs
+        STRING_AGG(t.slug, ',' ORDER BY slug ASC) as tag_slugs
     FROM wallabag_entry e
     LEFT JOIN wallabag_entry_tag et ON e.id=et.entry_id
     LEFT JOIN wallabag_tag t ON et.tag_id=t.id
