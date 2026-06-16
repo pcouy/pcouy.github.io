@@ -1,0 +1,20 @@
+document.querySelectorAll(".footnote").forEach((footnote, index) => {
+    let article = document.querySelector("article");
+    let link = document.createElement("a");
+    link.href = `#footnote-${index+1}`;
+    link.id = `ref-${index+1}`;
+    link.innerText = `[${index + 1}]`;
+    link.classList.add("footnote-ref");
+    let par = footnote.parentElement;
+    par.insertBefore(link, footnote);
+    article.appendChild(document.createElement("hr"));
+    let p = document.createElement("p");
+    p.classList.add("footnote-moved");
+    article.appendChild(p);
+    let backlink = document.createElement("a");
+    backlink.href = `#ref-${index+1}`;
+    backlink.id = `footnote-${index+1}`;
+    backlink.innerText = `[${index + 1}]`;
+    p.appendChild(backlink);
+    p.appendChild(footnote);
+});
