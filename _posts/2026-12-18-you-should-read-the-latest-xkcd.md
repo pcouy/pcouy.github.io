@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "You should read the latest XKCD"
+title:  "The internet we lost (and how we could rebuild it)"
 tags:
   - enshittification
 categories:
