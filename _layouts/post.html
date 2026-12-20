@@ -42,23 +42,16 @@ layout: default
     {{ content }}
 </article>
 
+{% if page.lemmy_post_id != nil %}
 <hr>
-<script src="https://giscus.app/client.js"
-        data-repo="pcouy/pcouy.github.io"
-        data-repo-id="R_kgDOJIR49A"
-        data-category="General"
-        data-category-id="DIC_kwDOJIR49M4CU7Rf"
-        data-mapping="og:title"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="top"
-        data-theme="transparent_dark"
-        data-lang="fr"
-        data-loading="lazy"
-        crossorigin="anonymous"
-        async>
-</script>
+<h2>Comments <a href="https://lemmy.pierre-couy.fr/post/{{page.lemmy_post_id}}">on Lemmy</a></h2>
+{% capture comment_url %}https://lemmy.pierre-couy.fr/api/v3/comment/list?post_id={{page.lemmy_post_id}}&max_depth=16&sort=New&type_=All{% endcapture %}
+{% assign comments = comment_url|lemmy_comment_tree %}
+{% for comment in comments %}
+{% include comment.html comment=comment depth=0 %}
+{% endfor %}
+{% endif %}
+
 <aside>
 This website uses Jekyll as a static site generator and is hosted on GitHub pages. 
 </aside>

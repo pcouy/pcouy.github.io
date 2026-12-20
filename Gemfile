@@ -11,7 +11,7 @@ gem "jekyll-feed"
 
 gem "jekyll-image-size", "~> 1.2"
 
-gem "jekyll-fetch", "~> 0.2.1"
+gem "jekyll-fetch", "~> 0.3.0"
 
 gem "jemoji", "~> 0.13.0"
 
