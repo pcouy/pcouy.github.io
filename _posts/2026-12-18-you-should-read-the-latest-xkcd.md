@@ -93,9 +93,10 @@ the Site du Zéro like I do, go participate in its spiritual successor [Zeste de
 Savoir](https://zestedesavoir.com/).  
 You could also check the blogs you read for a "Links" page ([I have
 one](/links.html)). If you enjoyed reading someone's blog post, you
-will probably enjoy the content they recommend, and you may find some feeds to add to
-your RSS reader. By the way, you should use an RSS reader and create your own
-chronological feed of content you actually care about.
+will probably enjoy the content they recommend, and you may find some feeds to
+add to your RSS reader. By the way, you should use an RSS reader
+([this blog has an RSS feed](/feed.xml)) and create your own chronological feed
+of content you actually care about.
 
 I'm not sure how Randall's suggested solution of a "distributed network of
 trust" works without creating a bunch of cases of [XKCD 927 about
