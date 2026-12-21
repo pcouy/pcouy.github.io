@@ -4,7 +4,8 @@
 {% if include.comment.comment.deleted || include.comment.comment.removed %}
   <p>Comment deleted</p>
 {% else %}
-  <a href="{{ include.comment.comment.ap_id }}">{{ include.comment.creator.name }} wrote</a>: 
+  <a href="{{ include.comment.comment.ap_id }}">{{ include.comment.creator.name }} wrote</a>
+  on {{ include.comment.comment.published | date: "%a, %b %d %Y at %H:%M" }}: 
   <p>{{ include.comment.comment.content | markdownify }}</p>
 {% endif %}
 {% endcapture %}
