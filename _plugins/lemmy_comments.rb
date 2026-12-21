@@ -120,6 +120,11 @@ module Jekyll
       def sort(nodes)
         nodes.sort_by { |n| [-(n['cumulative_upvotes'] || 0), n['comment']['id']] }
       end
+      #
+      # Total number of comments in a tree, replies included
+      def count(nodes)
+        nodes.sum { |n| 1 + count(n['replies']) }
+      end
     end
 
     # Fetches comments for every post and commits the changes
@@ -202,10 +207,12 @@ module Jekyll
   end
 end
 
-# Expose the data as `lemmy_comments` on every post (runs during normal builds)
+# Expose the data as `lemmy_comments` and `lemmy_comment_count` on every post
 Jekyll::Hooks.register :site, :post_read do |site|
   site.posts.docs.each do |post|
-    post.data['lemmy_comments'] = site.data.dig('comments', Jekyll::LemmyComments.data_key(post)) || []
+    tree = site.data.dig('comments', Jekyll::LemmyComments.data_key(post)) || []
+    post.data['lemmy_comments'] = tree
+    post.data['lemmy_comment_count'] = Jekyll::LemmyComments::Tree.count(tree)
   end
 end
 

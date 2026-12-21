@@ -21,6 +21,9 @@
                             {% if forloop.rindex0 > 0 %},{% endif %}
                         {% endfor %}
                 {% endif %}
+                {% if include.post.lemmy_comment_count %}<p><a href="{{ include.post.url }}#comments">
+                  {{ include.post.lemmy_comment_count }} comment{% if include.post.lemmy_comment_count != 1 %}s{% endif %} from Lemmy
+                </a></p>{% endif %}
             </div>
         </section>
         <section role="document">

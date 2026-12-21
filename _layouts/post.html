@@ -26,6 +26,9 @@ layout: default
         {% endif %}
     </p>
     <p>
+        {% if page.lemmy_comment_count %}<a href="#comments">
+          {{ page.lemmy_comment_count }} comment{% if page.lemmy_comment_count != 1 %}s{% endif %} from Lemmy
+        </a> - {% endif %}
         <a href="https://github.com/pcouy/pcouy.github.io/commits/main/{{ page.path }}">Edition history on GitHub</a>
     </p>
 </section>
@@ -44,7 +47,12 @@ layout: default
 
 {% if page.lemmy_post_id != nil %}
 <hr>
-<h2>Comments on Lemmy</h2>
+<h2 id="comments">Comments on Lemmy</h2>
+<ul class="lemmy_posts">
+  {% for l_id in page.lemmy_post_id %}
+  <li><a href="https://{{ site.lemmy_instance }}/post/{{ l_id }}">{{ l_id }}</a></li>
+  {% endfor %}
+</ul>
 {% for comment in page.lemmy_comments %}
 {% include comment.html comment=comment depth=0 %}
 {% endfor %}
