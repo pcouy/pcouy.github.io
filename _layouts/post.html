@@ -26,7 +26,7 @@ layout: default
         {% endif %}
     </p>
     <p>
-        {% if page.lemmy_comment_count %}<a href="#comments">
+        {% if page.lemmy_comment_count > 0 %}<a href="#comments">
           {{ page.lemmy_comment_count }} comment{% if page.lemmy_comment_count != 1 %}s{% endif %} from Lemmy
         </a> - {% endif %}
         <a href="https://github.com/pcouy/pcouy.github.io/commits/main/{{ page.path }}">Edition history on GitHub</a>
