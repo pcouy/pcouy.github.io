@@ -258,19 +258,19 @@
                       "actor_id": "https://kbin.melroy.org/u/newtraditionalists"
                     },
                     "counts": {
-                      "upvotes": 6,
+                      "upvotes": 7,
                       "downvotes": 0,
-                      "score": 6,
+                      "score": 7,
                       "child_count": 0
                     },
                     "replies": [],
-                    "cumulative_upvotes": 6
+                    "cumulative_upvotes": 7
                   }
                 ],
-                "cumulative_upvotes": 15
+                "cumulative_upvotes": 16
               }
             ],
-            "cumulative_upvotes": 27
+            "cumulative_upvotes": 28
           },
           {
             "comment": {
@@ -401,10 +401,10 @@
             "cumulative_upvotes": 9
           }
         ],
-        "cumulative_upvotes": 149
+        "cumulative_upvotes": 150
       }
     ],
-    "cumulative_upvotes": 197
+    "cumulative_upvotes": 198
   },
   {
     "comment": {
@@ -1530,6 +1530,110 @@
   },
   {
     "comment": {
+      "id": 3882337,
+      "content": "Let's begin with a rule that no company or CEO should have a budget equivalent to the entire economy of many countries and that decision power wasn't centralized.",
+      "path": "0.3882337",
+      "published": "2026-12-19T16:54:49.774453Z",
+      "updated": "2026-12-19T16:55:47.908062Z",
+      "ap_id": "https://lemmy.world/comment/27482933",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 7502484,
+      "name": "aim4harmony",
+      "actor_id": "https://lemmy.world/u/aim4harmony"
+    },
+    "counts": {
+      "upvotes": 13,
+      "downvotes": 0,
+      "score": 13,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882654,
+          "content": "Expand on that to no company or ceo",
+          "path": "0.3882337.3882654",
+          "published": "2026-12-19T18:51:36.361909Z",
+          "ap_id": "https://quokk.au/comment/7280826",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 5165141,
+          "name": "Quokka",
+          "display_name": "𝔐𝔦𝔞",
+          "actor_id": "https://quokk.au/u/Quokka",
+          "avatar": "https://quokk.au/static/media/users/qG/Xb/qGXbGcP0DIBszYT.webp"
+        },
+        "counts": {
+          "upvotes": 6,
+          "downvotes": 0,
+          "score": 6,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3883599,
+              "content": "I like how you think ☭",
+              "path": "0.3882337.3882654.3883599",
+              "published": "2026-12-20T00:46:28.094872Z",
+              "ap_id": "https://lemmy.ml/comment/29842771",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 7582730,
+              "name": "SocialistVibes01",
+              "actor_id": "https://lemmy.ml/u/SocialistVibes01",
+              "avatar": "https://lemmy.ml/pictrs/image/cca1a83a-46fe-4818-bad1-063fd6d10dab.webp"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 0,
+              "score": 4,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 4
+          }
+        ],
+        "cumulative_upvotes": 10
+      },
+      {
+        "comment": {
+          "id": 3882651,
+          "content": "quick n easy",
+          "path": "0.3882337.3882651",
+          "published": "2026-12-19T18:50:57.475106Z",
+          "ap_id": "https://lemmy.ml/comment/29837764",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 303774,
+          "name": "umbrella",
+          "display_name": "☂️-",
+          "actor_id": "https://lemmy.ml/u/umbrella",
+          "avatar": "https://lemmy.ml/pictrs/image/25d484e5-9fda-4fb6-89ea-c36da0e5edc7.png"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 26
+  },
+  {
+    "comment": {
       "id": 3883500,
       "content": "How do we rebuild it?\n\nExecute the oligarchs and put the internet into the hands of the citizenry. ",
       "path": "0.3883500",
@@ -1653,110 +1757,6 @@
       }
     ],
     "cumulative_upvotes": 26
-  },
-  {
-    "comment": {
-      "id": 3882337,
-      "content": "Let's begin with a rule that no company or CEO should have a budget equivalent to the entire economy of many countries and that decision power wasn't centralized.",
-      "path": "0.3882337",
-      "published": "2026-12-19T16:54:49.774453Z",
-      "updated": "2026-12-19T16:55:47.908062Z",
-      "ap_id": "https://lemmy.world/comment/27482933",
-      "deleted": false,
-      "removed": false
-    },
-    "creator": {
-      "id": 7502484,
-      "name": "aim4harmony",
-      "actor_id": "https://lemmy.world/u/aim4harmony"
-    },
-    "counts": {
-      "upvotes": 12,
-      "downvotes": 0,
-      "score": 12,
-      "child_count": 3
-    },
-    "replies": [
-      {
-        "comment": {
-          "id": 3882654,
-          "content": "Expand on that to no company or ceo",
-          "path": "0.3882337.3882654",
-          "published": "2026-12-19T18:51:36.361909Z",
-          "ap_id": "https://quokk.au/comment/7280826",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 5165141,
-          "name": "Quokka",
-          "display_name": "𝔐𝔦𝔞",
-          "actor_id": "https://quokk.au/u/Quokka",
-          "avatar": "https://quokk.au/static/media/users/qG/Xb/qGXbGcP0DIBszYT.webp"
-        },
-        "counts": {
-          "upvotes": 6,
-          "downvotes": 0,
-          "score": 6,
-          "child_count": 1
-        },
-        "replies": [
-          {
-            "comment": {
-              "id": 3883599,
-              "content": "I like how you think ☭",
-              "path": "0.3882337.3882654.3883599",
-              "published": "2026-12-20T00:46:28.094872Z",
-              "ap_id": "https://lemmy.ml/comment/29842771",
-              "deleted": false,
-              "removed": false
-            },
-            "creator": {
-              "id": 7582730,
-              "name": "SocialistVibes01",
-              "actor_id": "https://lemmy.ml/u/SocialistVibes01",
-              "avatar": "https://lemmy.ml/pictrs/image/cca1a83a-46fe-4818-bad1-063fd6d10dab.webp"
-            },
-            "counts": {
-              "upvotes": 4,
-              "downvotes": 0,
-              "score": 4,
-              "child_count": 0
-            },
-            "replies": [],
-            "cumulative_upvotes": 4
-          }
-        ],
-        "cumulative_upvotes": 10
-      },
-      {
-        "comment": {
-          "id": 3882651,
-          "content": "quick n easy",
-          "path": "0.3882337.3882651",
-          "published": "2026-12-19T18:50:57.475106Z",
-          "ap_id": "https://lemmy.ml/comment/29837764",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 303774,
-          "name": "umbrella",
-          "display_name": "☂️-",
-          "actor_id": "https://lemmy.ml/u/umbrella",
-          "avatar": "https://lemmy.ml/pictrs/image/25d484e5-9fda-4fb6-89ea-c36da0e5edc7.png"
-        },
-        "counts": {
-          "upvotes": 3,
-          "downvotes": 0,
-          "score": 3,
-          "child_count": 0
-        },
-        "replies": [],
-        "cumulative_upvotes": 3
-      }
-    ],
-    "cumulative_upvotes": 25
   },
   {
     "comment": {
