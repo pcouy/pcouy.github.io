@@ -6,7 +6,13 @@ categories:
   - Server admin
 description: A tutorial featuring two examples showing how you can increase your privacy using nginx to proxy third-party services.
 image: media/banner-immich-nginx-caching.png
+lemmy_post_id: [579857, 581642, 653426]
 ---
+
+> **Context:** This post was written after [discovering some requests from my
+> Immich app that seemed weird to me](https://lemmy.pierre-couy.fr/post/579857)
+> and this tutorial was [first submitted on
+> Lemmy](https://lemmy.pierre-couy.fr/post/581642).
 
 If you are self-hosting any service, chances are that you care about
 increasing your privacy by minimizing your reliance on third-party services. If

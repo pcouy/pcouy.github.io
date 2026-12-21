@@ -1,0 +1,2372 @@
+[
+  {
+    "comment": {
+      "id": 1053776,
+      "content": "Christ. If you had such a problem with it, just block the DNS or create a diff of a code fix. This is over the top lol",
+      "path": "0.1053776",
+      "published": "2024-07-24T14:51:22.395838Z",
+      "ap_id": "https://lemmy.world/comment/11360246",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 214321,
+      "name": "just_another_person",
+      "actor_id": "https://lemmy.world/u/just_another_person"
+    },
+    "counts": {
+      "upvotes": 9,
+      "downvotes": 62,
+      "score": -53,
+      "child_count": 8
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1053794,
+          "content": "Blocking the DNS was the first thing I did. This is intended to restore the map feature without having to trust a random company I've never heard of.\n\nWhat do you mean by \"a diff of a code fix\" that would be simpler ?",
+          "path": "0.1053776.1053794",
+          "published": "2024-07-24T14:59:47.729014Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1053794",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 44,
+          "downvotes": 1,
+          "score": 43,
+          "child_count": 7
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1053798,
+              "content": "Fix the code without forking the repo, then provide the diff if others want to apply it themselves. ",
+              "path": "0.1053776.1053794.1053798",
+              "published": "2024-07-24T15:02:31.380115Z",
+              "ap_id": "https://lemmy.world/comment/11360463",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 214321,
+              "name": "just_another_person",
+              "actor_id": "https://lemmy.world/u/just_another_person"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 36,
+              "score": -32,
+              "child_count": 5
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1053814,
+                  "content": "How does an nginx config fit as a \"diff\" when the Immich repo and docker images do not include nginx (or any other reverse proxy) ?",
+                  "path": "0.1053776.1053794.1053798.1053814",
+                  "published": "2024-07-24T15:11:48.419896Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/1053814",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 22,
+                  "downvotes": 0,
+                  "score": 22,
+                  "child_count": 4
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 1053873,
+                      "content": "That's why I said fix the code...nginx is not the code. ",
+                      "path": "0.1053776.1053794.1053798.1053814.1053873",
+                      "published": "2024-07-24T15:37:34.062318Z",
+                      "updated": "2024-07-24T15:43:54.937893Z",
+                      "ap_id": "https://lemmy.world/comment/11361121",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 214321,
+                      "name": "just_another_person",
+                      "actor_id": "https://lemmy.world/u/just_another_person"
+                    },
+                    "counts": {
+                      "upvotes": 3,
+                      "downvotes": 33,
+                      "score": -30,
+                      "child_count": 3
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 1053893,
+                          "content": "At this point, I'll just assume you are trolling and stop replying after this comment.\n\nThis post is trying to provide a generic solution to the fact that there are no reasonable way to get map tiles without relying on a third party provider.\n\nI additionally included instructions on how to set it up with Immich, but I don't see how a caching proxy in front of OSM should be part of Immich, a software focused on managing photo libraries.",
+                          "path": "0.1053776.1053794.1053798.1053814.1053873.1053893",
+                          "published": "2024-07-24T15:48:52.279858Z",
+                          "updated": "2024-07-24T15:56:34.150023Z",
+                          "ap_id": "https://lemmy.pierre-couy.fr/comment/1053893",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 4,
+                          "name": "pcouy",
+                          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                        },
+                        "counts": {
+                          "upvotes": 28,
+                          "downvotes": 3,
+                          "score": 25,
+                          "child_count": 2
+                        },
+                        "replies": [
+                          {
+                            "comment": {
+                              "id": 1054085,
+                              "content": "He's being a dick and suggesting you fix this in immich rather than provide this stop gap workaround. I for one appreciate your diligence in pointing this out as I'd seen no mention of it prior to your first post. ",
+                              "path": "0.1053776.1053794.1053798.1053814.1053873.1053893.1054085",
+                              "published": "2024-07-24T17:05:59.921894Z",
+                              "ap_id": "https://lemdro.id/comment/10133338",
+                              "deleted": false,
+                              "removed": false
+                            },
+                            "creator": {
+                              "id": 2697309,
+                              "name": "Mondez",
+                              "display_name": "richmondez",
+                              "actor_id": "https://lemdro.id/u/Mondez"
+                            },
+                            "counts": {
+                              "upvotes": 10,
+                              "downvotes": 0,
+                              "score": 10,
+                              "child_count": 1
+                            },
+                            "replies": [
+                              {
+                                "comment": {
+                                  "id": 1059721,
+                                  "content": "Not to mention fixing it in Immich isn’t possible. What that donut fails to see is that the only way this is acceptable to OSM is because of the proxy to lower the demand on their servers. Unless they’re suggesting reimplementing a proxy inside Immich, which is way beyond the scope of a “simple patch”. ",
+                                  "path": "0.1053776.1053794.1053798.1053814.1053873.1053893.1054085.1059721",
+                                  "published": "2024-07-26T14:17:15.796474Z",
+                                  "ap_id": "https://mander.xyz/comment/12297368",
+                                  "deleted": false,
+                                  "removed": false
+                                },
+                                "creator": {
+                                  "id": 15523,
+                                  "name": "acockworkorange",
+                                  "actor_id": "https://mander.xyz/u/acockworkorange"
+                                },
+                                "counts": {
+                                  "upvotes": 2,
+                                  "downvotes": 0,
+                                  "score": 2,
+                                  "child_count": 0
+                                },
+                                "replies": [],
+                                "cumulative_upvotes": 2
+                              }
+                            ],
+                            "cumulative_upvotes": 12
+                          }
+                        ],
+                        "cumulative_upvotes": 40
+                      }
+                    ],
+                    "cumulative_upvotes": 43
+                  }
+                ],
+                "cumulative_upvotes": 65
+              }
+            ],
+            "cumulative_upvotes": 69
+          },
+          {
+            "comment": {
+              "id": 1053864,
+              "content": "",
+              "path": "0.1053776.1053794.1053864",
+              "published": "2024-07-24T15:33:40.507819Z",
+              "ap_id": "https://lemmy.zip/comment/12008853",
+              "deleted": true,
+              "removed": false
+            },
+            "creator": {
+              "id": 2539630,
+              "name": "paperd",
+              "actor_id": "https://lemmy.zip/u/paperd"
+            },
+            "counts": {
+              "upvotes": 36,
+              "downvotes": 1,
+              "score": 35,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 36
+          }
+        ],
+        "cumulative_upvotes": 149
+      }
+    ],
+    "cumulative_upvotes": 158
+  },
+  {
+    "comment": {
+      "id": 1052084,
+      "content": "1. Seems like a very reasonable objection to me. I'd guess that most of us Immich users are using it in the first place because it improves the privacy of our photos, and a third party seeing our location data certainly undermines that.\n2. I would have complained had I noticed, so you might be the first one to notice. Immich's userbase isn't huge right now, it's definitely possible.\n3. Featurewise, I'd like: a) a clearly documented way to disable map data leaving my server; b) a set of well-integrated choices (maybe even just two, as long as one of them is something like openstreetmap); c) the current configurability to be well documented.\n4. I'd love it if all such outbound data streams are also documented. Many security and privacy-focused products give you a \"quiet\" mode of some kind, where you can turn off everything that sends your data somewhere else. It's a requirement in many enterprise installations.",
+      "path": "0.1052084",
+      "published": "2024-07-23T15:46:31.736221Z",
+      "ap_id": "https://lemmy.world/comment/11341830",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 348853,
+      "name": "xantoxis",
+      "actor_id": "https://lemmy.world/u/xantoxis"
+    },
+    "counts": {
+      "upvotes": 76,
+      "downvotes": 0,
+      "score": 76,
+      "child_count": 9
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1052130,
+          "content": "Thanks for the detailed feedback. According to one Immich dev, they used to use OSM's raster tile provider but switched away from it since they were causing too much load on OSM's servers.\n\nThere does not seem to be any non-commercial vector-tile provider at the moment (though OSM seems to be currently working on it), and it seems really overkill to try and self-host a tile provider (at least with the default level of details). Maybe the way is to find a balanced level of details that makes it reasonable to self host",
+          "path": "0.1052084.1052130",
+          "published": "2024-07-23T16:10:40.592127Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1052130",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 20,
+          "downvotes": 0,
+          "score": 20,
+          "child_count": 6
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1052155,
+              "content": "\n>they were causing too much load on OSM's servers.\n\nThey could host their own caching proxy between OSM and their users though.\n\nAlso, Home Assistant uses OpenStreetMap and they have more users than Immich does. \n\nEdit: Home Assistant does use OSM data, but they use it via another third-party called CARTO, who at least have a proper site: https://carto.com/basemaps. Tiles come from URLs like `https://basemaps.cartocdn.com/rastertiles/voyager/12/657/1580@2x.png`",
+              "path": "0.1052084.1052130.1052155",
+              "published": "2024-07-23T16:27:54.797200Z",
+              "updated": "2024-07-23T17:07:11.029747Z",
+              "ap_id": "https://upvote.au/comment/1409998",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 15756,
+              "name": "dan",
+              "actor_id": "https://upvote.au/u/dan",
+              "avatar": "https://upvote.au/pictrs/image/84065ed2-43b1-4ab2-8678-dfcd7e760a7b.jpeg"
+            },
+            "counts": {
+              "upvotes": 27,
+              "downvotes": 0,
+              "score": 27,
+              "child_count": 5
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1052243,
+                  "content": "Home assistant's main use case is showing you where your house is on a single map, though. Not sure how immich works, but if it's one tile per photo with location data, that would be a MUCH bigger ask.",
+                  "path": "0.1052084.1052130.1052155.1052243",
+                  "published": "2024-07-23T17:02:57.488904Z",
+                  "ap_id": "https://lemmy.world/comment/11343100",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 348853,
+                  "name": "xantoxis",
+                  "actor_id": "https://lemmy.world/u/xantoxis"
+                },
+                "counts": {
+                  "upvotes": 11,
+                  "downvotes": 0,
+                  "score": 11,
+                  "child_count": 4
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 1052261,
+                      "content": "Oh yeah, that's a good catch. Hosting their own proxy/CDN in front of OSM should be doable though.",
+                      "path": "0.1052084.1052130.1052155.1052243.1052261",
+                      "published": "2024-07-23T17:09:38.640997Z",
+                      "ap_id": "https://upvote.au/comment/1410190",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 15756,
+                      "name": "dan",
+                      "actor_id": "https://upvote.au/u/dan",
+                      "avatar": "https://upvote.au/pictrs/image/84065ed2-43b1-4ab2-8678-dfcd7e760a7b.jpeg"
+                    },
+                    "counts": {
+                      "upvotes": 9,
+                      "downvotes": 0,
+                      "score": 9,
+                      "child_count": 3
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 1053738,
+                          "content": "I can see that as a paid premium feature. There are costs to host anything. ",
+                          "path": "0.1052084.1052130.1052155.1052243.1052261.1053738",
+                          "published": "2024-07-24T14:27:41.412452Z",
+                          "ap_id": "https://mander.xyz/comment/12245371",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 15523,
+                          "name": "acockworkorange",
+                          "actor_id": "https://mander.xyz/u/acockworkorange"
+                        },
+                        "counts": {
+                          "upvotes": 1,
+                          "downvotes": 0,
+                          "score": 1,
+                          "child_count": 1
+                        },
+                        "replies": [
+                          {
+                            "comment": {
+                              "id": 1055448,
+                              "content": "At the end of the day, someone has to pay for it. Either the users pay, or Immich's developers pay, or a map provider pays (by offering it for free and covering the costs). ",
+                              "path": "0.1052084.1052130.1052155.1052243.1052261.1053738.1055448",
+                              "published": "2024-07-25T08:02:31.737003Z",
+                              "ap_id": "https://upvote.au/comment/1419487",
+                              "deleted": false,
+                              "removed": false
+                            },
+                            "creator": {
+                              "id": 15756,
+                              "name": "dan",
+                              "actor_id": "https://upvote.au/u/dan",
+                              "avatar": "https://upvote.au/pictrs/image/84065ed2-43b1-4ab2-8678-dfcd7e760a7b.jpeg"
+                            },
+                            "counts": {
+                              "upvotes": 1,
+                              "downvotes": 0,
+                              "score": 1,
+                              "child_count": 0
+                            },
+                            "replies": [],
+                            "cumulative_upvotes": 1
+                          }
+                        ],
+                        "cumulative_upvotes": 2
+                      },
+                      {
+                        "comment": {
+                          "id": 1055468,
+                          "content": "Or you can quite easily configure nginx as your personal caching proxy with an arbitrarily long TTL/retention duration (you can check out my [follow-up post for instructions on doing that](https://lemmy.pierre-couy.fr/post/581642))",
+                          "path": "0.1052084.1052130.1052155.1052243.1052261.1055468",
+                          "published": "2024-07-25T08:13:19.693844Z",
+                          "ap_id": "https://lemmy.pierre-couy.fr/comment/1055468",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 4,
+                          "name": "pcouy",
+                          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                        },
+                        "counts": {
+                          "upvotes": 2,
+                          "downvotes": 0,
+                          "score": 2,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 2
+                      }
+                    ],
+                    "cumulative_upvotes": 13
+                  }
+                ],
+                "cumulative_upvotes": 24
+              }
+            ],
+            "cumulative_upvotes": 51
+          }
+        ],
+        "cumulative_upvotes": 71
+      },
+      {
+        "comment": {
+          "id": 1052178,
+          "content": "You could also start by denying any outside connection to anything except private IP ranges for any docker container, and only allow it on a need to have basis.\n\nIt's not enough to rely on the the good will and savvy of whoever made the software, you have to make the restrictions stick.",
+          "path": "0.1052084.1052178",
+          "published": "2024-07-23T16:31:59.816548Z",
+          "ap_id": "https://feddit.nl/comment/11158138",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 34227,
+          "name": "lemmyvore",
+          "display_name": "lemmyvore",
+          "actor_id": "https://feddit.nl/u/lemmyvore"
+        },
+        "counts": {
+          "upvotes": 8,
+          "downvotes": 0,
+          "score": 8,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1055480,
+              "content": "It's the clients (web/android app, probably iOS too) that are making these requests.\n\nTo the best of my knowledge, the Immich server inside the container is not making requests to the outside. It is merely sending a `style.json` to the client displaying a map, which then fetches tiles from the Cofractal URL inside this JSON.",
+              "path": "0.1052084.1052178.1055480",
+              "published": "2024-07-25T08:17:49.396814Z",
+              "ap_id": "https://lemmy.pierre-couy.fr/comment/1055480",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 4,
+              "name": "pcouy",
+              "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+            },
+            "counts": {
+              "upvotes": 1,
+              "downvotes": 0,
+              "score": 1,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 1
+          }
+        ],
+        "cumulative_upvotes": 9
+      }
+    ],
+    "cumulative_upvotes": 156
+  },
+  {
+    "comment": {
+      "id": 1052033,
+      "content": "I don’t use Immich, but if you open a feature request I’d suggest asking for open street maps, which offers a self hosted tile service https://www.maptiler.com/server/",
+      "path": "0.1052033",
+      "published": "2024-07-23T15:13:58.565824Z",
+      "ap_id": "https://midwest.social/comment/11191755",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 2769,
+      "name": "socphoenix",
+      "actor_id": "https://midwest.social/u/socphoenix",
+      "avatar": "https://midwest.social/pictrs/image/65c9e5ff-cae5-4de5-ac1e-f6f1bf4537e9.jpeg"
+    },
+    "counts": {
+      "upvotes": 34,
+      "downvotes": 0,
+      "score": 34,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1052047,
+          "content": "When I mentionned that \"I can confirm it is not realistic to self-host a tile provider\", it's because I tried to run maptiler : it maxed out my CPU for 2 hours before my disk got filled while trying to generate the tiles from OSM data (and it was just for France)\n\nEdit : Anyway, I don't think this should be in Immich's scope. Simply providing an easy option to switch tile providers would allow people motivated enough to host maptiler to use it\n\nEdit bis : [More details on how hard it is to host your own tile provider are available on the official OSM wiki](https://wiki.openstreetmap.org/wiki/Sequentially-generate-planet-mbtiles)",
+          "path": "0.1052033.1052047",
+          "published": "2024-07-23T15:20:03.779382Z",
+          "updated": "2024-07-23T16:04:49.353592Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1052047",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 38,
+          "downvotes": 1,
+          "score": 37,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1054570,
+              "content": "> **Requirements**: \n> \n> About 300GB clear disk space for the entire planet.  Probably an SSD unless you like pain, suffering and watching the slow creep of old age...\n\nLol, no kidding!",
+              "path": "0.1052033.1052047.1054570",
+              "published": "2024-07-24T21:38:26.707350Z",
+              "updated": "2024-07-24T21:39:09.952448Z",
+              "ap_id": "https://lemmy.world/comment/11367620",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 785595,
+              "name": "Revered_Beard",
+              "actor_id": "https://lemmy.world/u/Revered_Beard"
+            },
+            "counts": {
+              "upvotes": 7,
+              "downvotes": 0,
+              "score": 7,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 7
+          }
+        ],
+        "cumulative_upvotes": 45
+      },
+      {
+        "comment": {
+          "id": 1052765,
+          "content": "I can really recommend pmtiles. They are already pre-generated and easily hostable with something like Minio without the need for a dedicated server. My europe pmtile file (only one file!) is around 40-50 gb.",
+          "path": "0.1052033.1052765",
+          "published": "2024-07-23T22:35:40.176403Z",
+          "ap_id": "https://feddit.org/comment/629495",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 2531145,
+          "name": "ghoscht",
+          "display_name": "GHOSCHT",
+          "actor_id": "https://feddit.org/u/ghoscht"
+        },
+        "counts": {
+          "upvotes": 5,
+          "downvotes": 0,
+          "score": 5,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 5
+      }
+    ],
+    "cumulative_upvotes": 84
+  },
+  {
+    "comment": {
+      "id": 1052081,
+      "content": "Wonder why they wouldn't use OSM.",
+      "path": "0.1052081",
+      "published": "2024-07-23T15:45:43.419255Z",
+      "ap_id": "https://lemmy.world/comment/11341809",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 350461,
+      "name": "breakingcups",
+      "actor_id": "https://lemmy.world/u/breakingcups"
+    },
+    "counts": {
+      "upvotes": 9,
+      "downvotes": 0,
+      "score": 9,
+      "child_count": 9
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1052107,
+          "content": "Quoting one dev from the conversation I had on Discord :\n\n> the one run by OSM is not intended for general purpose use because that results in way too much load on their system. We used to use theirs, but as Immich grew we decided that we should relieve them of that\n\nI guess you (and they) are talking about raster tiles, since OSM does not seem to provide vector tiles",
+          "path": "0.1052081.1052107",
+          "published": "2024-07-23T15:54:54.233477Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1052107",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 29,
+          "downvotes": 0,
+          "score": 29,
+          "child_count": 8
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1052198,
+              "content": "",
+              "path": "0.1052081.1052107.1052198",
+              "published": "2024-07-23T16:42:23.018697Z",
+              "updated": "2024-10-25T16:44:47.720069Z",
+              "ap_id": "https://feddit.nl/comment/11158365",
+              "deleted": true,
+              "removed": false
+            },
+            "creator": {
+              "id": 896443,
+              "name": "helenslunch",
+              "actor_id": "https://feddit.nl/u/helenslunch"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 6,
+              "score": -2,
+              "child_count": 6
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1052208,
+                  "content": "OSM's core tile servers have dozens of cores, hundreds of GB of RAM each, and the rendering and lookup databases are a few TB.  That's not trivial to self host, especially since one self hosted tile server cannot always keep up with a user flick scrolling. \n\nEdit: car GPS maps and the old TomTom and Garmin devices have _significantly_ less metadata embedded than a modern map. ",
+                  "path": "0.1052081.1052107.1052198.1052208",
+                  "published": "2024-07-23T16:47:00.658425Z",
+                  "updated": "2024-07-23T16:55:20.292258Z",
+                  "ap_id": "https://lemmy.world/comment/11342867",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 318634,
+                  "name": "computergeek125",
+                  "actor_id": "https://lemmy.world/u/computergeek125"
+                },
+                "counts": {
+                  "upvotes": 14,
+                  "downvotes": 0,
+                  "score": 14,
+                  "child_count": 5
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 1052686,
+                      "content": "When I use Organic Maps, I download the parts of the map I need (my country). Is there a reason something like Immich couldn't do something similar?\n\nIt's hundreds of MB per map section, but I have hundreds of GB of photos so it would be a drop in the bucket.",
+                      "path": "0.1052081.1052107.1052198.1052208.1052686",
+                      "published": "2024-07-23T21:49:24.486235Z",
+                      "ap_id": "https://lemmy.nz/comment/10073611",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 1797,
+                      "name": "Dave",
+                      "actor_id": "https://lemmy.nz/u/Dave",
+                      "avatar": "https://lemmy.nz/pictrs/image/8f44b2e4-064f-4151-9ff8-89e3d79bbd71.png"
+                    },
+                    "counts": {
+                      "upvotes": 5,
+                      "downvotes": 0,
+                      "score": 5,
+                      "child_count": 1
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 1053190,
+                          "content": "Only reason is it's hard to do",
+                          "path": "0.1052081.1052107.1052198.1052208.1052686.1053190",
+                          "published": "2024-07-24T05:53:35.737469Z",
+                          "ap_id": "https://jlai.lu/comment/8624035",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 118429,
+                          "name": "Mubelotix",
+                          "display_name": "ElectricVocalist",
+                          "actor_id": "https://jlai.lu/u/Mubelotix",
+                          "avatar": "https://jlai.lu/pictrs/image/f1c1a06c-b5eb-4b53-bb9f-1e4f598ba12e.png"
+                        },
+                        "counts": {
+                          "upvotes": 3,
+                          "downvotes": 0,
+                          "score": 3,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 3
+                      }
+                    ],
+                    "cumulative_upvotes": 8
+                  },
+                  {
+                    "comment": {
+                      "id": 1052244,
+                      "content": "TBF osm tile servers have the task of providing immediate feedback to the mappers editing osm. The immich map doesn't need to update live, redrawing each tile like once a month would be fine",
+                      "path": "0.1052081.1052107.1052198.1052208.1052244",
+                      "published": "2024-07-23T17:02:32.053208Z",
+                      "ap_id": "https://feddit.org/comment/623450",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 2534911,
+                      "name": "Zwiebel",
+                      "actor_id": "https://feddit.org/u/Zwiebel"
+                    },
+                    "counts": {
+                      "upvotes": 2,
+                      "downvotes": 0,
+                      "score": 2,
+                      "child_count": 2
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 1052364,
+                          "content": "A static PNG tile database for world.osm is even larger. Without a solid vector tile solution, this _is_ the most efficient data format for disk space. \n\nAlso, there's a post render CDN cache in front of the rendering layer to offset load, plus there's I think some internal caching in renderd. It's a pretty complex machine, but databases of the world are in fact huge. ",
+                          "path": "0.1052081.1052107.1052198.1052208.1052244.1052364",
+                          "published": "2024-07-23T18:15:17.163962Z",
+                          "ap_id": "https://lemmy.world/comment/11344305",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 318634,
+                          "name": "computergeek125",
+                          "actor_id": "https://lemmy.world/u/computergeek125"
+                        },
+                        "counts": {
+                          "upvotes": 2,
+                          "downvotes": 0,
+                          "score": 2,
+                          "child_count": 1
+                        },
+                        "replies": [
+                          {
+                            "comment": {
+                              "id": 1052893,
+                              "content": "You could probably save a lot of space by throwing out the higher zoom levels. Level 16 or 17 should be plenty to mark where a photo was taken",
+                              "path": "0.1052081.1052107.1052198.1052208.1052244.1052364.1052893",
+                              "published": "2024-07-24T00:06:42.656290Z",
+                              "ap_id": "https://feddit.org/comment/630789",
+                              "deleted": false,
+                              "removed": false
+                            },
+                            "creator": {
+                              "id": 2534911,
+                              "name": "Zwiebel",
+                              "actor_id": "https://feddit.org/u/Zwiebel"
+                            },
+                            "counts": {
+                              "upvotes": 3,
+                              "downvotes": 0,
+                              "score": 3,
+                              "child_count": 0
+                            },
+                            "replies": [],
+                            "cumulative_upvotes": 3
+                          }
+                        ],
+                        "cumulative_upvotes": 5
+                      }
+                    ],
+                    "cumulative_upvotes": 7
+                  }
+                ],
+                "cumulative_upvotes": 29
+              }
+            ],
+            "cumulative_upvotes": 33
+          },
+          {
+            "comment": {
+              "id": 1052356,
+              "content": "Isn’t vector tiles generated locally? A raster tile needs to be generated every time it changes. ",
+              "path": "0.1052081.1052107.1052356",
+              "published": "2024-07-23T18:10:30.271158Z",
+              "ap_id": "https://lemmy.wtf/comment/8922899",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 8808,
+              "name": "meldrik",
+              "display_name": "Meldrik",
+              "actor_id": "https://lemmy.wtf/u/meldrik",
+              "avatar": "https://lemmy.wtf/pictrs/image/950602ad-ba4d-499b-a1fb-52fe5eb7ca00.webp"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 3
+          }
+        ],
+        "cumulative_upvotes": 65
+      }
+    ],
+    "cumulative_upvotes": 74
+  },
+  {
+    "comment": {
+      "id": 1053929,
+      "content": "What was shady about it?",
+      "path": "0.1053929",
+      "published": "2024-07-24T16:04:13.831382Z",
+      "ap_id": "https://lemm.ee/comment/13514461",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1670803,
+      "name": "catloaf",
+      "actor_id": "https://lemm.ee/u/catloaf"
+    },
+    "counts": {
+      "upvotes": 11,
+      "downvotes": 0,
+      "score": 11,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1053974,
+          "content": "The first link goes into amazing detail on that.\nIn short: all your information concerning location as well as current IP and some other metadata gets send to a basically unknown company with no transparency on how that data is handled.\n\nI highly recommend reading the first, linked post though! ",
+          "path": "0.1053929.1053974",
+          "published": "2024-07-24T16:24:21.498394Z",
+          "ap_id": "https://lemmy.dbzer0.com/comment/12180490",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 1295782,
+          "name": "Scipitie",
+          "actor_id": "https://lemmy.dbzer0.com/u/Scipitie"
+        },
+        "counts": {
+          "upvotes": 37,
+          "downvotes": 0,
+          "score": 37,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 37
+      }
+    ],
+    "cumulative_upvotes": 48
+  },
+  {
+    "comment": {
+      "id": 1053737,
+      "content": "This is good stuff. Has it been posted to the project’s GitHub (issue, discussion, etc.)?",
+      "path": "0.1053737",
+      "published": "2024-07-24T14:28:41.884605Z",
+      "ap_id": "https://lemmy.world/comment/11359808",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 555,
+      "name": "HybridSarcasm",
+      "actor_id": "https://lemmy.world/u/HybridSarcasm",
+      "avatar": "https://lemmy.world/pictrs/image/854cfbc1-24ed-4444-b8dd-643da1a26815.jpeg"
+    },
+    "counts": {
+      "upvotes": 22,
+      "downvotes": 0,
+      "score": 22,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1053770,
+          "content": "Not yet, but I will probably submit a PR to include this guide in the docs",
+          "path": "0.1053737.1053770",
+          "published": "2024-07-24T14:47:53.045749Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1053770",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 20,
+          "downvotes": 0,
+          "score": 20,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 20
+      }
+    ],
+    "cumulative_upvotes": 42
+  },
+  {
+    "comment": {
+      "id": 1052255,
+      "content": "Completely reasonable to have this obvious and easy to toggle. In fact it should be opt-in as part of the initial setup flow. \n\nI had no idea. I assumed the maps come from OSM.",
+      "path": "0.1052255",
+      "published": "2024-07-23T17:06:47.796316Z",
+      "ap_id": "https://lemmy.ca/comment/10556205",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 151315,
+      "name": "avidamoeba",
+      "display_name": "Avid Amoeba",
+      "actor_id": "https://lemmy.ca/u/avidamoeba",
+      "avatar": "https://lemmy.ca/pictrs/image/d451c051-3cc2-4b9b-ae35-5417d1aceb17.jpeg"
+    },
+    "counts": {
+      "upvotes": 39,
+      "downvotes": 0,
+      "score": 39,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 39
+  },
+  {
+    "comment": {
+      "id": 1053744,
+      "content": "Can I just block the 3rd party company URL on my router? ",
+      "path": "0.1053744",
+      "published": "2024-07-24T14:31:51.275094Z",
+      "ap_id": "https://lemmy.world/comment/11359857",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1242958,
+      "name": "Retro_unlimited",
+      "actor_id": "https://lemmy.world/u/Retro_unlimited"
+    },
+    "counts": {
+      "upvotes": 9,
+      "downvotes": 0,
+      "score": 9,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1053772,
+          "content": "You can, but you would not be able to display the map. Might as well disable the map server-wide",
+          "path": "0.1053744.1053772",
+          "published": "2024-07-24T14:48:36.943866Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1053772",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 23,
+          "downvotes": 0,
+          "score": 23,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1055070,
+              "content": "I did not know you can disable the map, I will need to do that.\n\nI only used the map once to see which photos may have accidentally had GPS Embedded, but turns out it was only the photos that other people took and sent me. lol",
+              "path": "0.1053744.1053772.1055070",
+              "published": "2024-07-25T03:21:06.825642Z",
+              "ap_id": "https://lemmy.world/comment/11372318",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 1242958,
+              "name": "Retro_unlimited",
+              "actor_id": "https://lemmy.world/u/Retro_unlimited"
+            },
+            "counts": {
+              "upvotes": 1,
+              "downvotes": 0,
+              "score": 1,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 1
+          }
+        ],
+        "cumulative_upvotes": 24
+      },
+      {
+        "comment": {
+          "id": 1054281,
+          "content": "You could, but it's easier to just disable the map feature in Immich if you don't want to use it.",
+          "path": "0.1053744.1054281",
+          "published": "2024-07-24T18:43:21.859897Z",
+          "ap_id": "https://lemmy.blahaj.zone/comment/9835922",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 53979,
+          "name": "MangoPenguin",
+          "display_name": "Taasz/Woof",
+          "actor_id": "https://lemmy.blahaj.zone/u/MangoPenguin",
+          "avatar": "https://lemmy.blahaj.zone/pictrs/image/feb72ac1-9758-4cfd-8f25-92225dd2c8f7.webp"
+        },
+        "counts": {
+          "upvotes": 4,
+          "downvotes": 0,
+          "score": 4,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 4
+      }
+    ],
+    "cumulative_upvotes": 37
+  },
+  {
+    "comment": {
+      "id": 1052337,
+      "content": "Can it just use leaflet",
+      "path": "0.1052337",
+      "published": "2024-07-23T17:57:31.325058Z",
+      "ap_id": "https://lemmy.zip/comment/11986585",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 95230,
+      "name": "possiblylinux127",
+      "display_name": "Possibly linux",
+      "actor_id": "https://lemmy.zip/u/possiblylinux127",
+      "avatar": "https://lemmy.zip/pictrs/image/7e90c2c8-ff29-4d59-998a-1abfa3551de4.webp"
+    },
+    "counts": {
+      "upvotes": 3,
+      "downvotes": 2,
+      "score": 1,
+      "child_count": 5
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1052354,
+          "content": "Leaflet is just the frontend. You need the actual tiles as well. You can either generate your own tiles or use something like mapbox, who generate the tiles for you and keep them updated. ",
+          "path": "0.1052337.1052354",
+          "published": "2024-07-23T18:08:09.628661Z",
+          "ap_id": "https://lemmy.wtf/comment/8922862",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 8808,
+          "name": "meldrik",
+          "display_name": "Meldrik",
+          "actor_id": "https://lemmy.wtf/u/meldrik",
+          "avatar": "https://lemmy.wtf/pictrs/image/950602ad-ba4d-499b-a1fb-52fe5eb7ca00.webp"
+        },
+        "counts": {
+          "upvotes": 10,
+          "downvotes": 0,
+          "score": 10,
+          "child_count": 2
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1052727,
+              "content": "Can't you just pull from OSM? I think that's what leaflet does ",
+              "path": "0.1052337.1052354.1052727",
+              "published": "2024-07-23T22:11:20.423756Z",
+              "ap_id": "https://lemmy.zip/comment/11992190",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 95230,
+              "name": "possiblylinux127",
+              "display_name": "Possibly linux",
+              "actor_id": "https://lemmy.zip/u/possiblylinux127",
+              "avatar": "https://lemmy.zip/pictrs/image/7e90c2c8-ff29-4d59-998a-1abfa3551de4.webp"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 1
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1052739,
+                  "content": "You can pull from any provider you want, with Leaflet. Including OSM. But! OSM does not have the resources to provide tiles for everyone.\nhttps://operations.osmfoundation.org/policies/tiles/",
+                  "path": "0.1052337.1052354.1052727.1052739",
+                  "published": "2024-07-23T22:20:27.557174Z",
+                  "ap_id": "https://lemmy.wtf/comment/8926887",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 8808,
+                  "name": "meldrik",
+                  "display_name": "Meldrik",
+                  "actor_id": "https://lemmy.wtf/u/meldrik",
+                  "avatar": "https://lemmy.wtf/pictrs/image/950602ad-ba4d-499b-a1fb-52fe5eb7ca00.webp"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 1,
+                  "score": 1,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 2
+              }
+            ],
+            "cumulative_upvotes": 5
+          }
+        ],
+        "cumulative_upvotes": 15
+      },
+      {
+        "comment": {
+          "id": 1052351,
+          "content": "",
+          "path": "0.1052337.1052351",
+          "published": "2024-07-23T18:06:34.588372Z",
+          "ap_id": "https://lemm.ee/comment/13491454",
+          "deleted": true,
+          "removed": false
+        },
+        "creator": {
+          "id": 422152,
+          "name": "ra1d3n",
+          "actor_id": "https://lemm.ee/u/ra1d3n"
+        },
+        "counts": {
+          "upvotes": 1,
+          "downvotes": 13,
+          "score": -12,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1052386,
+              "content": "No need to be rude...",
+              "path": "0.1052337.1052351.1052386",
+              "published": "2024-07-23T18:28:39.250890Z",
+              "ap_id": "https://lemmy.pierre-couy.fr/comment/1052386",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 4,
+              "name": "pcouy",
+              "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+            },
+            "counts": {
+              "upvotes": 13,
+              "downvotes": 0,
+              "score": 13,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 13
+          }
+        ],
+        "cumulative_upvotes": 14
+      }
+    ],
+    "cumulative_upvotes": 32
+  },
+  {
+    "comment": {
+      "id": 1189045,
+      "content": "Didn't official nginx go proprietary or something a few months ago?",
+      "path": "0.1189045",
+      "published": "2024-08-31T10:06:24.443616Z",
+      "ap_id": "https://lemmy.ml/comment/13365658",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1668935,
+      "name": "GolfNovemberUniform",
+      "actor_id": "https://lemmy.ml/u/GolfNovemberUniform"
+    },
+    "counts": {
+      "upvotes": 3,
+      "downvotes": 2,
+      "score": 1,
+      "child_count": 7
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1189125,
+          "content": "It's still available in Debian's default repositories, so it must still be open source (at least the version that's packaged for Debian)",
+          "path": "0.1189045.1189125",
+          "published": "2024-08-31T11:01:52.518513Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1189125",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 6,
+          "downvotes": 0,
+          "score": 6,
+          "child_count": 5
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1189130,
+              "content": "I think the changes happened after Debian 12 was released so it might just have the last open-source version in the repo. And someone made a fork immediately so it could be that too.",
+              "path": "0.1189045.1189125.1189130",
+              "published": "2024-08-31T11:10:32.112598Z",
+              "ap_id": "https://lemmy.ml/comment/13366224",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 1668935,
+              "name": "GolfNovemberUniform",
+              "actor_id": "https://lemmy.ml/u/GolfNovemberUniform"
+            },
+            "counts": {
+              "upvotes": 1,
+              "downvotes": 1,
+              "score": 0,
+              "child_count": 4
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1189151,
+                  "content": "According to [the Wikipedia article](https://en.m.wikipedia.org/wiki/Nginx), \"Nginx is free and open-source software, released under the terms of the 2-clause BSD license\"\n\nDo you have any source about it going proprietary ?",
+                  "path": "0.1189045.1189125.1189130.1189151",
+                  "published": "2024-08-31T11:26:27.823596Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/1189151",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 5,
+                  "downvotes": 0,
+                  "score": 5,
+                  "child_count": 3
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 1189180,
+                      "content": "Maybe it added telemetry instead of going proprietary. I don't exactly remember what happened. I saw news about it on Lemmy but my client doesn't support search so I can't find it now easily.",
+                      "path": "0.1189045.1189125.1189130.1189151.1189180",
+                      "published": "2024-08-31T11:43:44.746459Z",
+                      "ap_id": "https://lemmy.ml/comment/13366619",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 1668935,
+                      "name": "GolfNovemberUniform",
+                      "actor_id": "https://lemmy.ml/u/GolfNovemberUniform"
+                    },
+                    "counts": {
+                      "upvotes": 1,
+                      "downvotes": 0,
+                      "score": 1,
+                      "child_count": 2
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 1189313,
+                          "content": "A core developer quit and forked it to make freenginx, based on a claim of corporate interference in security practices.\n\nThis was about 6 months ago and probably what you are thinking of. Its still open source, there doesn't seem to be anything that's come of the issue that was the cause of the split, and nginx is still actively developed.",
+                          "path": "0.1189045.1189125.1189130.1189151.1189180.1189313",
+                          "published": "2024-08-31T13:04:11.541292Z",
+                          "ap_id": "https://lemmy.dbzer0.com/comment/13081245",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 1893919,
+                          "name": "curbstickle",
+                          "display_name": "curbstickle",
+                          "actor_id": "https://lemmy.dbzer0.com/u/curbstickle"
+                        },
+                        "counts": {
+                          "upvotes": 8,
+                          "downvotes": 0,
+                          "score": 8,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 8
+                      },
+                      {
+                        "comment": {
+                          "id": 1189445,
+                          "content": "Are you talking about [Nginx Plus](https://nginx.com) ? It seems to be a commercial product built on top of [Nginx](https://nginx.org)",
+                          "path": "0.1189045.1189125.1189130.1189151.1189180.1189445",
+                          "published": "2024-08-31T14:16:33.396159Z",
+                          "ap_id": "https://lemmy.pierre-couy.fr/comment/1189445",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 4,
+                          "name": "pcouy",
+                          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                        },
+                        "counts": {
+                          "upvotes": 5,
+                          "downvotes": 0,
+                          "score": 5,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 5
+                      }
+                    ],
+                    "cumulative_upvotes": 14
+                  }
+                ],
+                "cumulative_upvotes": 19
+              }
+            ],
+            "cumulative_upvotes": 20
+          }
+        ],
+        "cumulative_upvotes": 26
+      },
+      {
+        "comment": {
+          "id": 1189298,
+          "content": "",
+          "path": "0.1189045.1189298",
+          "published": "2024-08-31T12:54:49.255224Z",
+          "updated": "2024-08-31T12:55:53.610923Z",
+          "ap_id": "https://lemmy.world/comment/12093629",
+          "deleted": true,
+          "removed": false
+        },
+        "creator": {
+          "id": 282367,
+          "name": "friend_of_satan",
+          "actor_id": "https://lemmy.world/u/friend_of_satan"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 32
+  },
+  {
+    "comment": {
+      "id": 1053052,
+      "content": "I read through your comments and the reply from devs regarding OSM. I will add a few points that can be part of the feature request. I have some experience dealing with maps, and my understanding is you can set up an offline version of OSM, which will get updated only when required. \n\n[leaflet.offline](https://github.com/allartk/leaflet.offline) is a library which provides a similar functionality. I think with some modifications this can be implemented to significantly reduce the load on OSM that using it directly. \n\nEven with a very large zoom level say 11 to 15, a large area of maps takes like a few hundred MBs. We once cached the entire region of California with all the details and it was around 240 MB IIRC. But Immich does not need this much details and it is possible to restrict zoom levels to certain details. \n\nFor someone self hosting several hundreds of GBs of photos, this should be doable without using too much storage. I think the problem will be that this is a huge engineering effort. Depending on the priority of the feature it may not be easy to do this. \n\nThere is a site called [Switch2OSM](https://switch2osm.org/serving-tiles/) which details almost everything you need to know. The previous link is on how to serve map tiles on your own. Again it is a daunting task and not suitable for everyone. \n\nIf anyone needs a live update of OSM as things get added, look into the [commercial offerings](https://wiki.openstreetmap.org/wiki/Commercial_OSM_Software_and_Services). \n\nIn conclusion, it is possible to include a highly optimised version of OSM, instead of putting their servers under heavy load. The catch is, it is not easy and will need a huge engineering effort. I think developers should take a call on this. ",
+      "path": "0.1053052",
+      "published": "2024-07-24T02:37:56.112321Z",
+      "updated": "2024-07-24T02:40:44.077706Z",
+      "ap_id": "https://lemmy.today/comment/9842360",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1094594,
+      "name": "sorter_plainview",
+      "actor_id": "https://lemmy.today/u/sorter_plainview"
+    },
+    "counts": {
+      "upvotes": 18,
+      "downvotes": 0,
+      "score": 18,
+      "child_count": 4
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1053356,
+          "content": "Thanks for sharing your experience and for the links.\n\nDo you think it would be doable to make/host a tileserver that only generates the first few zoom levels for the whole planet by default, and is able to generate tiles for more detailed zoom levels only for specific locations ? I'm thinking of a feature where Immich asks the tile server to generate the appropriate tiles based on the locations of photos. Since we only ever zoom on locations where photos have been taken, and we often take several photos at the same locations, could this decrease the requirements enough for self-hosting ?",
+          "path": "0.1053052.1053356",
+          "published": "2024-07-24T09:30:37.601576Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1053356",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 5,
+          "downvotes": 0,
+          "score": 5,
+          "child_count": 3
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1053577,
+              "content": "If you are asking about vector maps, I am not really sure, because I have no experience with it. So can't really comment on that. On raster maps, as you already know every tile is a PNG. The behaviour you described is very similar to the client side caching that usually happens in the browser. Depending on the coordinates in the viewport and zoom level the server provides the tiles. \n\nUsually to save the map most offline map making tools will ask you to draw a rectangle and select the required zoom levels. In an interactive map, the rectangle is the viewport of the device. So there can be a feature which will download and store the tiles around a specific gps location for a fixed geographical area. That should be doable without much issue. But in this case that may not be a good idea. \n\nIf you visualise all zoom levels stacked over each other, the images need to be retrieved when the user zooms into a point the geographical area will not stay the same. Smaller geographical area is only needed with higher zoom levels. If we only take all the tiles that get downloaded in every layer, it may produce a shape similar to an inverted pyramid. So saving the images as a user zooms in for the first time, may be the best idea. \n\nThen the saved tiles need to be used again when users zoom in the same area. Also these tiles need not be updated frequently and maybe even once in every 3 months might be enough, that too only when the user zooms in again in that area. \n\nThis can be a little tricky as almost all the tools that create offline maps do it for a fixed area and selected zoom levels, every point in that area gets equal priority. But in this case  the point is the important element. The area nearby may not be relevant at all. So that is the part that needs some exploration. ",
+              "path": "0.1053052.1053356.1053577",
+              "published": "2024-07-24T12:30:10.998074Z",
+              "ap_id": "https://lemmy.today/comment/9849532",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 1094594,
+              "name": "sorter_plainview",
+              "actor_id": "https://lemmy.today/u/sorter_plainview"
+            },
+            "counts": {
+              "upvotes": 2,
+              "downvotes": 0,
+              "score": 2,
+              "child_count": 2
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1053600,
+                  "content": "I'll try clarifying what I had in mind :\n\nI tried running maptiler to generate tiles from OSM's data, which required an insane amount of time and resources (not doable for most self-hosters including myself, even for a single country) to process the data and store the results. I was wondering if there would be a way to ask maptiler (or another equivalent tool) to only generate tiles that contain points from a given set (in this case, photos) and maybe the tiles adjacent to them. What about doing this for every zoom level ? This would require generating at most `zoom_levels * n_photos` (`* 9`) if we include adjacent) tiles, and a lot less for the typical person taking several photos at the same place.",
+                  "path": "0.1053052.1053356.1053577.1053600",
+                  "published": "2024-07-24T12:52:26.502556Z",
+                  "updated": "2024-07-24T13:22:45.164589Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/1053600",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 0,
+                  "score": 2,
+                  "child_count": 1
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 1054409,
+                      "content": "Hey I understood what you meant. The result that you are trying to achieve is very close to the browser caching normally present is what I meant. When you zoom in it will only load that area. And I don't think you can specify the number of tiles to be a specific number, since the zoom levels are not linear.\n\nThe offline leaflet I shared in the previous comment actually does the same thing you want to achieve. The difference is the offline mode is discarded immediately when the system is back online. So that library could be modified to incorporate the time dependency and users visiting a point again I specified in the last comment, at least in theory. \n\nRegarding OSM data, there are zip files available for downloading. [Geofabrik](https://download.geofabrik.de/) and [openstreetmap.fr](https://download.openstreetmap.fr/) are examples. Another tool is [Protomaps](https://app.protomaps.com/), where you can download by drawing a polygon. But these are not going to be the ideal solution for a product like Immich. \n\nBy the way I saw your update. Great job on following up and providing a fix for others. I really really appreciate it. ",
+                      "path": "0.1053052.1053356.1053577.1053600.1054409",
+                      "published": "2024-07-24T19:50:54.161110Z",
+                      "updated": "2024-07-24T19:59:54.359137Z",
+                      "ap_id": "https://lemmy.today/comment/9859299",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 1094594,
+                      "name": "sorter_plainview",
+                      "actor_id": "https://lemmy.today/u/sorter_plainview"
+                    },
+                    "counts": {
+                      "upvotes": 2,
+                      "downvotes": 0,
+                      "score": 2,
+                      "child_count": 0
+                    },
+                    "replies": [],
+                    "cumulative_upvotes": 2
+                  }
+                ],
+                "cumulative_upvotes": 4
+              }
+            ],
+            "cumulative_upvotes": 6
+          }
+        ],
+        "cumulative_upvotes": 11
+      }
+    ],
+    "cumulative_upvotes": 29
+  },
+  {
+    "comment": {
+      "id": 1054672,
+      "content": "Man, thank you for looking into this.\n\nI don't even use Immich but it's a relief to know that people like you are actively monitoring these kinds of applications. I have a VPS running a few things and there is no way I would be happy with an application on it behaving this way without my consent.",
+      "path": "0.1054672",
+      "published": "2024-07-24T22:46:48.828094Z",
+      "ap_id": "https://lemm.ee/comment/13523815",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 322204,
+      "name": "Churbleyimyam",
+      "actor_id": "https://lemm.ee/u/Churbleyimyam"
+    },
+    "counts": {
+      "upvotes": 18,
+      "downvotes": 0,
+      "score": 18,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1055429,
+          "content": "I used to wonder what kind of nerd notices this kind of thing, now I'm one of them\n\nEdit : If you want to join us :\n\n- you can run [Pi-hole](https://pi-hole.net/) which is a self-hosted DNS server that allow monitoring/blocking DNS requests from devices configured to use it. In its default configuration, it acts as a network wide ad/tracker blocker.\n- On Android, you can install [Rethink DNS](https://rethinkdns.com/app). This will configure itself as a VPN on your device, forcing all traffic to go through it. This allows it to act as an on-device firewall that allow monitoring/blocking DNS requests and TCP/UDP connections. This is similar to the features of Pi-hole, but the fact that it's on-device allows it to be app aware : the logs will detail which app is responsible for which connection, and the allow/block rules can be app-dependent. The app honestly goes beyond all my expectations :\n  - it does a good job at being easy to use by default\n  - it is very configurable which gives you a lot of control if you want/need/can handle it\n  - You can configure it to route traffic (after applying firewall rules) to a Wireguard VPN or through Orbot. (Apps that act as VPNs are not compatible with each other : you can only have one active at a time)\n  - You can even configure several Wireguard interfaces at the same time, and route specific apps through specific tunnels",
+          "path": "0.1054672.1055429",
+          "published": "2024-07-25T07:50:55.611127Z",
+          "updated": "2024-07-25T08:08:44.250395Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1055429",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 5,
+          "downvotes": 0,
+          "score": 5,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 5
+      }
+    ],
+    "cumulative_upvotes": 23
+  },
+  {
+    "comment": {
+      "id": 1052176,
+      "content": "This is a great post! I don't use immich; I use ente.io and I don't host it, but I do know they use OSM, as confirmed in #14 of their [privacy policy](https://ente.io/privacy/):\n\nOpen Street Maps\n\n* Use-case: Maps and geodata\n* Privacy Policy: <https://wiki.osmfoundation.org/wiki/Privacy_Policy>\n* Contact: <privacy@osmfoundation.org>\n\nI don't self host presently, but if I get my server hardware back (moved out of the country a while) I want to dabble with a  self hosted photo solution, so I'm glad to have found your post that keeps this fresh in my mind.",
+      "path": "0.1052176",
+      "published": "2024-07-23T16:32:01.162561Z",
+      "ap_id": "https://lemmy.world/comment/11342598",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 8498,
+      "name": "s38b35M5",
+      "actor_id": "https://lemmy.world/u/s38b35M5",
+      "avatar": "https://lemmy.world/pictrs/image/06baf4f7-1193-4b81-b333-5103281248e8.jpeg"
+    },
+    "counts": {
+      "upvotes": 21,
+      "downvotes": 0,
+      "score": 21,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 21
+  },
+  {
+    "comment": {
+      "id": 1052403,
+      "content": "I think disabling by default and having a clear explanation of what enabling it involves is good.\n\nMaybe in the initial account creation/onboarding on a new instance, have it ask if server wide maps should be enabled using the default provider, with clear text about what that involves.\n\nThe option to use other providers sounds good too.",
+      "path": "0.1052403",
+      "published": "2024-07-23T18:44:43.796418Z",
+      "ap_id": "https://lemmy.blahaj.zone/comment/9819226",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 53979,
+      "name": "MangoPenguin",
+      "display_name": "Taasz/Woof",
+      "actor_id": "https://lemmy.blahaj.zone/u/MangoPenguin",
+      "avatar": "https://lemmy.blahaj.zone/pictrs/image/feb72ac1-9758-4cfd-8f25-92225dd2c8f7.webp"
+    },
+    "counts": {
+      "upvotes": 19,
+      "downvotes": 0,
+      "score": 19,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 19
+  },
+  {
+    "comment": {
+      "id": 1060353,
+      "content": "",
+      "path": "0.1060353",
+      "published": "2024-07-26T16:07:21.047963Z",
+      "updated": "2024-11-05T17:44:42.562810Z",
+      "ap_id": "https://lemmy.ml/comment/12560655",
+      "deleted": true,
+      "removed": false
+    },
+    "creator": {
+      "id": 837506,
+      "name": "Inui",
+      "actor_id": "https://lemmy.ml/u/Inui"
+    },
+    "counts": {
+      "upvotes": 4,
+      "downvotes": 0,
+      "score": 4,
+      "child_count": 4
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1060487,
+          "content": "They told me about hosting their own tile server earlier today. I'm really impressed by how fast they moved !\n\nA pull request for a privacy page during the onboarding is in the works, and I've been working with them to update the settings page and documentation (with the goal of providing an easy way to switch map providers). They are also working on a privacy policy, and want to ship all of this in a few weeks as part of a single release.\n\nOnce again, I'm really impressed with how well they're handling this",
+          "path": "0.1060353.1060487",
+          "published": "2024-07-26T16:25:04.866587Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1060487",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 6,
+          "downvotes": 0,
+          "score": 6,
+          "child_count": 3
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1064959,
+              "content": "Are they really hosting it themselves or are they just proxying request to their \"partner\"?",
+              "path": "0.1060353.1060487.1064959",
+              "published": "2024-07-27T15:50:38.056015Z",
+              "ap_id": "https://lemmy.blackeco.com/comment/2249880",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 129812,
+              "name": "BlackEco",
+              "display_name": "BlackEco",
+              "actor_id": "https://lemmy.blackeco.com/u/BlackEco",
+              "avatar": "https://lemmy.blackeco.com/pictrs/image/89918557-ee82-4674-8c6d-89a9ee060057.jpeg"
+            },
+            "counts": {
+              "upvotes": 1,
+              "downvotes": 0,
+              "score": 1,
+              "child_count": 2
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1065522,
+                  "content": "I'm pretty sure they are actually hosting it. The tech is quite different (cofractal uses urls ending with `{z}/{x}/{y}`, while their tile sever uses [this stuff that works quite differently](https://protomaps.com))",
+                  "path": "0.1060353.1060487.1064959.1065522",
+                  "published": "2024-07-27T17:42:21.837407Z",
+                  "updated": "2024-07-27T17:44:03.049470Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/1065522",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 0,
+                  "score": 2,
+                  "child_count": 1
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 1065615,
+                      "content": "Oh nice, that's a clever solution and indeed easy to host.",
+                      "path": "0.1060353.1060487.1064959.1065522.1065615",
+                      "published": "2024-07-27T18:07:21.575648Z",
+                      "ap_id": "https://lemmy.blackeco.com/comment/2250555",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 129812,
+                      "name": "BlackEco",
+                      "display_name": "BlackEco",
+                      "actor_id": "https://lemmy.blackeco.com/u/BlackEco",
+                      "avatar": "https://lemmy.blackeco.com/pictrs/image/89918557-ee82-4674-8c6d-89a9ee060057.jpeg"
+                    },
+                    "counts": {
+                      "upvotes": 3,
+                      "downvotes": 0,
+                      "score": 3,
+                      "child_count": 0
+                    },
+                    "replies": [],
+                    "cumulative_upvotes": 3
+                  }
+                ],
+                "cumulative_upvotes": 5
+              }
+            ],
+            "cumulative_upvotes": 6
+          }
+        ],
+        "cumulative_upvotes": 12
+      }
+    ],
+    "cumulative_upvotes": 16
+  },
+  {
+    "comment": {
+      "id": 1052026,
+      "content": "Sounds reasonable. You said they already have a switch to turn it off, which is good. I don't think it's unreasonable to have it off by default, with a button to turn it on right where the map data should appear.",
+      "path": "0.1052026",
+      "published": "2024-07-23T15:10:15.575610Z",
+      "ap_id": "https://lemm.ee/comment/13487300",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1670803,
+      "name": "catloaf",
+      "actor_id": "https://lemm.ee/u/catloaf"
+    },
+    "counts": {
+      "upvotes": 15,
+      "downvotes": 0,
+      "score": 15,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 15
+  },
+  {
+    "comment": {
+      "id": 1189871,
+      "content": "What is a map tile server?",
+      "path": "0.1189871",
+      "published": "2024-08-31T17:26:26.268249Z",
+      "ap_id": "https://lemmy.ml/comment/13371909",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 2604873,
+      "name": "MonkderVierte",
+      "actor_id": "https://lemmy.ml/u/MonkderVierte"
+    },
+    "counts": {
+      "upvotes": 5,
+      "downvotes": 0,
+      "score": 5,
+      "child_count": 2
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1189881,
+          "content": "It's a server that hosts map data for the whole world, and sends map fragments (tiles)as pictures for the coordinates and zoom levels that clients request from them",
+          "path": "0.1189871.1189881",
+          "published": "2024-08-31T17:32:43.714155Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1189881",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 7,
+          "downvotes": 0,
+          "score": 7,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1189884,
+              "content": "Ah, thanks. Brain in weekend already.",
+              "path": "0.1189871.1189881.1189884",
+              "published": "2024-08-31T17:34:22.568439Z",
+              "ap_id": "https://lemmy.ml/comment/13372041",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 2604873,
+              "name": "MonkderVierte",
+              "actor_id": "https://lemmy.ml/u/MonkderVierte"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 3
+          }
+        ],
+        "cumulative_upvotes": 10
+      }
+    ],
+    "cumulative_upvotes": 15
+  },
+  {
+    "comment": {
+      "id": 1053850,
+      "content": "Good on you for having such a detailed and well-meaning post, and good on the devs for being so receptive to ideas. I run Immich but am definitely a novice when it comes to self hosting things, so I had no idea this was going on. I don't have any suggestions for the feature request but the proposed changes to the documentation would be good for people to know its thete and can be changed.",
+      "path": "0.1053850",
+      "published": "2024-07-24T15:27:27.083953Z",
+      "ap_id": "https://lemmy.zip/comment/12008705",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 286772,
+      "name": "padge",
+      "actor_id": "https://lemmy.zip/u/padge"
+    },
+    "counts": {
+      "upvotes": 14,
+      "downvotes": 0,
+      "score": 14,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 14
+  },
+  {
+    "comment": {
+      "id": 1053649,
+      "content": "I don’t use Immich, but want to say that your post here is very detailed and level-headed - and I appreciate it. Giving users more choice over how their data is used is always good.",
+      "path": "0.1053649",
+      "published": "2024-07-24T13:36:52.942711Z",
+      "ap_id": "https://infosec.pub/comment/10735182",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 40437,
+      "name": "kjake",
+      "actor_id": "https://infosec.pub/u/kjake"
+    },
+    "counts": {
+      "upvotes": 13,
+      "downvotes": 0,
+      "score": 13,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 13
+  },
+  {
+    "comment": {
+      "id": 1188997,
+      "content": "Great to see you in the wild again! Any update from Immich devs? ",
+      "path": "0.1188997",
+      "published": "2024-08-31T09:33:01.688360Z",
+      "ap_id": "https://lemmy.today/comment/10715625",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1094594,
+      "name": "sorter_plainview",
+      "actor_id": "https://lemmy.today/u/sorter_plainview"
+    },
+    "counts": {
+      "upvotes": 4,
+      "downvotes": 0,
+      "score": 4,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1189123,
+          "content": "There have been some changes in a few recent releases related to the concerns I raised :\n\n- the default tile provider is now hosted by the Immich's team using protomaps (still uses vloudflare though)\n- a new onboarding step providing the option to disable the map feature and clarifying the implications of leaving it enabled has been added\n- the documentation has been updated to clarify how to change the map provider, and includes this guide as a community guide",
+          "path": "0.1188997.1189123",
+          "published": "2024-08-31T11:00:31.277017Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1189123",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 4,
+          "downvotes": 0,
+          "score": 4,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 4
+      }
+    ],
+    "cumulative_upvotes": 8
+  },
+  {
+    "comment": {
+      "id": 1055344,
+      "content": "Wow perfect write-up ! Thanks for your hard work !\n\nI hope someone will be motivated enough to translate it to Treafik ! I'm not versed enough to actually mess with the config files on such level... Let alone to understand Nginx's syntax 🫠 but very cool for Nginx users !!!",
+      "path": "0.1055344",
+      "published": "2024-07-25T06:47:55.657796Z",
+      "ap_id": "https://lemmy.ml/comment/12527874",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1346807,
+      "name": "N0x0n",
+      "actor_id": "https://lemmy.ml/u/N0x0n"
+    },
+    "counts": {
+      "upvotes": 4,
+      "downvotes": 0,
+      "score": 4,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1055427,
+          "content": "I don't use Traefik myself, but [this documentation page seems to suggest that Traefik only allows in-memory cache](https://doc.traefik.io/traefik-hub/api-gateway/configuration/middleware/http/cache) (which would eat RAM and not persist across reboots). You can probably run Nginx with this config inside a container for the caching, then use Traefik to handle requests to `immich.your-domain.tld/map_proxy/*` with the caching proxy container.",
+          "path": "0.1055344.1055427",
+          "published": "2024-07-25T07:49:16.635765Z",
+          "updated": "2024-07-25T07:50:02.199989Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1055427",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 7
+  },
+  {
+    "comment": {
+      "id": 1053064,
+      "content": "Rethink is awesome, thanks for sharing that app!!",
+      "path": "0.1053064",
+      "published": "2024-07-24T03:04:34.511887Z",
+      "ap_id": "https://lemmy.ml/comment/12500871",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 129601,
+      "name": "Rayzor",
+      "display_name": "Rayzor",
+      "actor_id": "https://lemmy.ml/u/Rayzor",
+      "avatar": "https://lemmy.ml/pictrs/image/49f4bb98-c364-49f1-81f3-6d1a90704bc5.jpeg"
+    },
+    "counts": {
+      "upvotes": 6,
+      "downvotes": 0,
+      "score": 6,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 6
+  },
+  {
+    "comment": {
+      "id": 1053820,
+      "content": "Acronyms, initialisms, abbreviations, contractions, and other phrases which expand to something larger, that I've seen in this thread:\n\nFewer Letters | More Letters\n---|---\nDNS | Domain Name Service/System\nHTTP | Hypertext Transfer Protocol, the Web\nIP | Internet Protocol\nTCP | Transmission Control Protocol, most often over IP\nUDP | User Datagram Protocol, for real-time communications\nVPN | Virtual Private Network\nVPS | Virtual Private Server (opposed to shared hosting)\nnginx | Popular HTTP server\n\n----------------\n6 acronyms in this thread; the most compressed thread commented on today has 10 acronyms.\n\n[Thread #883 for this sub, first seen 24th Jul 2024, 15:15] \n[[FAQ](http://decronym.xyz/)] [[Full list](http://decronym.xyz/acronyms/selfhosted@lemmy_world)] [[Contact](https://hachyderm.io/@Two9A)] [[Source code](https://gist.github.com/Two9A/1d976f9b7441694162c8)]",
+      "path": "0.1053820",
+      "published": "2024-07-24T15:15:13.722049Z",
+      "updated": "2024-07-27T18:15:15.687130Z",
+      "ap_id": "https://lemmy.decronym.xyz/comment/67987",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 235115,
+      "name": "Decronym",
+      "actor_id": "https://lemmy.decronym.xyz/u/Decronym"
+    },
+    "counts": {
+      "upvotes": 4,
+      "downvotes": 0,
+      "score": 4,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1054982,
+          "content": "Good bot",
+          "path": "0.1053820.1054982",
+          "published": "2024-07-25T02:03:25.895989Z",
+          "ap_id": "https://lemmy.world/comment/11371430",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 13167,
+          "name": "Caboose12000",
+          "actor_id": "https://lemmy.world/u/Caboose12000"
+        },
+        "counts": {
+          "upvotes": 2,
+          "downvotes": 0,
+          "score": 2,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 2
+      }
+    ],
+    "cumulative_upvotes": 6
+  },
+  {
+    "comment": {
+      "id": 1053784,
+      "content": "@pcouy@lemmy.pierre-couy.fr The link to you lemmy is dead\n",
+      "path": "0.1053784",
+      "published": "2024-07-24T14:54:09.613263Z",
+      "ap_id": "https://feddit.org/comment/641468",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 2595749,
+      "name": "MaggiWuerze",
+      "display_name": "MaggiWuerze",
+      "actor_id": "https://feddit.org/u/MaggiWuerze",
+      "avatar": "https://feddit.org/pictrs/image/754dea6d-563c-481c-86cc-dfac55658f0a.jpeg"
+    },
+    "counts": {
+      "upvotes": 3,
+      "downvotes": 0,
+      "score": 3,
+      "child_count": 2
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1053900,
+          "content": "What do you mean ? Can you give me the exact link that's not working ?",
+          "path": "0.1053784.1053900",
+          "published": "2024-07-24T15:51:37.823391Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1053900",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 1,
+          "downvotes": 0,
+          "score": 1,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1053991,
+              "content": "Ah, it seems to be a Photon issue, never mind",
+              "path": "0.1053784.1053900.1053991",
+              "published": "2024-07-24T16:31:43.282909Z",
+              "ap_id": "https://feddit.org/comment/643419",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 2595749,
+              "name": "MaggiWuerze",
+              "display_name": "MaggiWuerze",
+              "actor_id": "https://feddit.org/u/MaggiWuerze",
+              "avatar": "https://feddit.org/pictrs/image/754dea6d-563c-481c-86cc-dfac55658f0a.jpeg"
+            },
+            "counts": {
+              "upvotes": 1,
+              "downvotes": 0,
+              "score": 1,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 1
+          }
+        ],
+        "cumulative_upvotes": 2
+      }
+    ],
+    "cumulative_upvotes": 5
+  },
+  {
+    "comment": {
+      "id": 1052250,
+      "content": "Can immich be configured to work like pixelfed?",
+      "path": "0.1052250",
+      "published": "2024-07-23T17:05:17.241044Z",
+      "ap_id": "https://feddit.it/comment/8223863",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 75441,
+      "name": "Suoko",
+      "display_name": "suoko",
+      "actor_id": "https://feddit.it/u/Suoko",
+      "avatar": "https://feddit.it/pictrs/image/efec04e5-0ab2-412c-8472-300333130dcb.jpeg"
+    },
+    "counts": {
+      "upvotes": 4,
+      "downvotes": 0,
+      "score": 4,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 4
+  },
+  {
+    "comment": {
+      "id": 1056600,
+      "content": "This is excellent but alas I can't get it to work in nginx-proxy-manager. Keen to see if anyone else can figure it out. ",
+      "path": "0.1056600",
+      "published": "2024-07-25T17:42:13.670886Z",
+      "ap_id": "https://feddit.uk/comment/10872247",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 615240,
+      "name": "TedZanzibar",
+      "actor_id": "https://feddit.uk/u/TedZanzibar"
+    },
+    "counts": {
+      "upvotes": 2,
+      "downvotes": 0,
+      "score": 2,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1056768,
+          "content": "I don't use nginx-proxy-manager, but if you want to share what you tried, I will try to help you figure what's not working",
+          "path": "0.1056600.1056768",
+          "published": "2024-07-25T19:21:18.344508Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1056768",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 2,
+          "downvotes": 0,
+          "score": 2,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 2
+      }
+    ],
+    "cumulative_upvotes": 4
+  },
+  {
+    "comment": {
+      "id": 1309335,
+      "content": "I just learned about [OpenFreeMap](https://github.com/hyperknot/openfreemap). I've not done it but it touts itself as a simple way to host your own tile server. I'm assuming that your proxy would work for a self hosted tile server with a few alterations.",
+      "path": "0.1309335",
+      "published": "2024-10-03T12:25:56.274181Z",
+      "ap_id": "https://lemmy.thewooskeys.com/comment/341481",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 2477682,
+      "name": "mike_wooskey",
+      "display_name": "Mike Wooskey",
+      "actor_id": "https://lemmy.thewooskeys.com/u/mike_wooskey",
+      "avatar": "https://lemmy.thewooskeys.com/pictrs/image/e98b64d5-6e41-4357-9576-3606e471a1e9.png"
+    },
+    "counts": {
+      "upvotes": 2,
+      "downvotes": 0,
+      "score": 2,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1312200,
+          "content": "Thank you for the link. I've seen it posted a few days ago.\n\nThe caching proxy for this tutorial should easily work with any tile server, including self-hosted. However, I'm not sure what the benefits would be if you are already self-hosting a tile server.\n\nLastly, the [self-hosting documentation for OpenFreeMap](https://github.com/hyperknot/openfreemap/blob/main/docs%2Fself_hosting.md) mentions a 300GB of storage + 4GB of RAM requirement just for serving the tiles, which is still more than I can spare",
+          "path": "0.1309335.1312200",
+          "published": "2024-10-04T04:17:38.178883Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1312200",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 1,
+          "downvotes": 0,
+          "score": 1,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 1
+      }
+    ],
+    "cumulative_upvotes": 3
+  },
+  {
+    "comment": {
+      "id": 1061619,
+      "content": "They seem to have have addressed this in the new version [1.110.0](https://github.com/immich-app/immich/releases/tag/v1.110.0) by hosting their own tile server ",
+      "path": "0.1061619",
+      "published": "2024-07-26T20:50:26.052001Z",
+      "ap_id": "https://lemmy.ml/comment/12566443",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 2085603,
+      "name": "MartianFox",
+      "actor_id": "https://lemmy.ml/u/MartianFox"
+    },
+    "counts": {
+      "upvotes": 2,
+      "downvotes": 0,
+      "score": 2,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 2
+  },
+  {
+    "comment": {
+      "id": 1053144,
+      "content": "I would have assumed that maps are disabled by default and all requests proxied by the server to some mapbox api that has been set by the admin",
+      "path": "0.1053144",
+      "published": "2024-07-24T05:10:43.037015Z",
+      "ap_id": "https://feddit.it/comment/8231975",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 8340,
+      "name": "Moonrise2473",
+      "actor_id": "https://feddit.it/u/Moonrise2473"
+    },
+    "counts": {
+      "upvotes": 1,
+      "downvotes": 0,
+      "score": 1,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 1
+  },
+  {
+    "comment": {
+      "id": 1055474,
+      "content": "Acronyms, initialisms, abbreviations, contractions, and other phrases which expand to something larger, that I've seen in this thread:\n\nFewer Letters | More Letters\n---|---\nHTTP | Hypertext Transfer Protocol, the Web\nIP | Internet Protocol\nSSD | Solid State Drive mass storage\nnginx | Popular HTTP server\n\n----------------\n3 acronyms in this thread; the most compressed thread commented on today has 10 acronyms.\n\n[Thread #886 for this sub, first seen 25th Jul 2024, 08:15] \n[[FAQ](http://decronym.xyz/)] [[Full list](http://decronym.xyz/acronyms/selfhosted@lemmy_world)] [[Contact](https://hachyderm.io/@Two9A)] [[Source code](https://gist.github.com/Two9A/1d976f9b7441694162c8)]",
+      "path": "0.1055474",
+      "published": "2024-07-25T08:15:14.007986Z",
+      "updated": "2024-07-25T08:25:12.735194Z",
+      "ap_id": "https://lemmy.decronym.xyz/comment/68108",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 235115,
+      "name": "Decronym",
+      "actor_id": "https://lemmy.decronym.xyz/u/Decronym"
+    },
+    "counts": {
+      "upvotes": 1,
+      "downvotes": 0,
+      "score": 1,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 1
+  }
+]
