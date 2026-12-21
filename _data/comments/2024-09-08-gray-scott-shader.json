@@ -1,0 +1,281 @@
+[
+  {
+    "comment": {
+      "id": 1249886,
+      "content": "",
+      "path": "0.1249886",
+      "published": "2024-09-16T12:15:50.290413Z",
+      "updated": "2025-03-04T01:06:26.629779Z",
+      "ap_id": "https://lemmygrad.ml/comment/5107878",
+      "deleted": true,
+      "removed": false
+    },
+    "creator": {
+      "id": 679906,
+      "name": "pancake",
+      "actor_id": "https://lemmygrad.ml/u/pancake",
+      "avatar": "https://lemmygrad.ml/pictrs/image/167e3021-0331-4aa5-9088-c444a373e53b.jpeg"
+    },
+    "counts": {
+      "upvotes": 3,
+      "downvotes": 0,
+      "score": 3,
+      "child_count": 5
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1249910,
+          "content": "Thank you for the feedback. I had a lot of fun playing with the model (and still have some improvements on my mind that might require porting it outside of Shadertoy)\n\nIs there any part that was especially hard to understand ? I'm trying to make it as clear as possible for developers without a scientific background.",
+          "path": "0.1249886.1249910",
+          "published": "2024-09-16T12:25:01.992015Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1249910",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 4
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1251519,
+              "content": "Interesting.  \nI love creative applications of shaders. They are very powerful.  \n\nIn my opinion only, but willing to discuss.  \nAnd I'll preface this by saying if I tried to publish a scientific paper and my formulas used a bunch of made up symbols that are not standardised, I imagine it would get a lot of corrections on peer review.\n\nSo, from a programming perspective, don't use abbreviations.  \nBasically working on naming.  \n\nI can read that TAU is the diffusion rate due to a comment. Then I dig further into the code as I am trying to figure something out and I encounter tau. Now I have to remember that tau is explained by a comment, instead of the name of the variable. Why not call it `diffusionRate` then have a comment indicating this is TAU.  \nA science person will be able to find the comment indicating where it is initialised and be able to adjust it without having to know programming. A programming person will be able to understand what it does without having to know science things.  \nProgramming is essentially writing code to be read.  \nIt's written once and read many times.\n\nSimilar with the K variables.  \nK is reactionRate.  \nK1 is reactionKillRate.  \nK2 is reactionFeedRate.  \nScientists know what these are. But I would only expect to see variables like this in some bizarre nested loop, and I would consider it a code smell.\n\nThe inboundFlow \"line\" has a lot going on with little explanation (except in comments). The calculation is already happening and going into memory. Why not name that memory with variables?  \nThings like adjacentFlow and diagonalFlow to essentially name those respective lines.  \nCould even have adjacentFlowWeight and diagonalFlowWeight for some of those \"magic numbers\".  \nComments shouldn't explain what is happening, but why it's happening.  \nThe code already explains what is happening.  \nSo a comment indicating what the overall formula is, how that relates to the used variables, then the variables essentially explain what each part of it is.  \nIf a line is getting too complicated to be easily understood, then parting it out into further variables (or even function call, tho not applicable here) will help.  \nI would put in an editted example, however I'm on mobile and I know I will mess up the formatting.\n\nA final style note, however I'm not certain on this.  \nI presume `1.` and `1.0` are identical representing the float value of 1.0?  \nIn which case, standardise to `1.0`  \nThere are instances of `2.0` and `2.`  \nWhile both are functionally identical, something like `(1.0, 1.0, 1.0)` is going to be easier to spot that these are floats, as well as spotting typos/commas - when compared to `(1., 1., 1.,)`.   \nIMO, at least ",
+              "path": "0.1249886.1249910.1251519",
+              "published": "2024-09-16T21:01:13.105042Z",
+              "ap_id": "https://programming.dev/comment/12348622",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 107958,
+              "name": "towerful",
+              "actor_id": "https://programming.dev/u/towerful"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 2
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 1252758,
+                  "content": "I did not expect such a detailed code review (the fact that you wrote it on mobile impresses me even more), but I strongly agree with everything you mentioned. I think I was so caught up learning GLSL and its quirks, then playing and experimenting with the simulation, that I \"forgot\" my coding standards. Anyway, I'll make sure to take some time to update both the code and the article following your recommandations.",
+                  "path": "0.1249886.1249910.1251519.1252758",
+                  "published": "2024-09-17T11:18:29.057430Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/1252758",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 1,
+                  "downvotes": 0,
+                  "score": 1,
+                  "child_count": 1
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 1254196,
+                      "content": "Like I said, impressive work.  \nConverting science to shaders is an art.  \n\nI guess your coding standards follows scientific standards.  \nAnd I guess it depends on your audience.  \n\nI guess the perspective is that science/maths formulae are meant to be manipulated. So writing out descriptive names is only done at the most basic levels of understanding. Most of the workings are done on paper/boards, or manually. Extra letters are not efficient.  \nWhereas programming is meant to be understood and adapted. So self-describing code is key! Most workings are done within an IDE with autocomplete. Extra letters don't matter.\n\nIf you are targeting the science community with this, a paragraph about adapting science to programming will be important.  \nScientists will find your article and go \"well yeh, that's K2\". But explaining why these aren't named as such will hopefully help them to produce useful code in the future.\n\nThe fun of code that spans disciplines!\n\nEdit;  \nOm a side note, I am terrible at coding standards when I'm working with a new paradigm.  \nFirst is \"make it work\", after which it's pretty much done.  \nNever mind consistent naming conventions and all that.  \nThe fact you wrote up an article on it is amazing!   \nGood work!\n",
+                      "path": "0.1249886.1249910.1251519.1252758.1254196",
+                      "published": "2024-09-17T20:43:34.126667Z",
+                      "updated": "2024-09-17T20:46:49.091581Z",
+                      "ap_id": "https://programming.dev/comment/12367377",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 107958,
+                      "name": "towerful",
+                      "actor_id": "https://programming.dev/u/towerful"
+                    },
+                    "counts": {
+                      "upvotes": 2,
+                      "downvotes": 0,
+                      "score": 2,
+                      "child_count": 0
+                    },
+                    "replies": [],
+                    "cumulative_upvotes": 2
+                  }
+                ],
+                "cumulative_upvotes": 3
+              }
+            ],
+            "cumulative_upvotes": 6
+          },
+          {
+            "comment": {
+              "id": 1249951,
+              "content": "",
+              "path": "0.1249886.1249910.1249951",
+              "published": "2024-09-16T12:50:06.080984Z",
+              "updated": "2025-03-04T01:06:27.723218Z",
+              "ap_id": "https://lemmygrad.ml/comment/5108024",
+              "deleted": true,
+              "removed": false
+            },
+            "creator": {
+              "id": 679906,
+              "name": "pancake",
+              "actor_id": "https://lemmygrad.ml/u/pancake",
+              "avatar": "https://lemmygrad.ml/pictrs/image/167e3021-0331-4aa5-9088-c444a373e53b.jpeg"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 3
+          }
+        ],
+        "cumulative_upvotes": 12
+      }
+    ],
+    "cumulative_upvotes": 15
+  },
+  {
+    "comment": {
+      "id": 1250761,
+      "content": "Reminds me of a [classic Nile Red video](https://youtu.be/LL3kVtc-4vY?si=f-SoN2b13Yfur94c) where he recreates the Belousov-Zhabotinsky reaction, which looks somewhat similar though I don't know enough chemistry to say if they're actually related reactions.",
+      "path": "0.1250761",
+      "published": "2024-09-16T16:57:10.514954Z",
+      "ap_id": "https://lemmy.world/comment/12394562",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 625342,
+      "name": "CodexArcanum",
+      "display_name": "Codex",
+      "actor_id": "https://lemmy.world/u/CodexArcanum",
+      "avatar": "https://lemmy.world/pictrs/image/f58ffd2f-a038-4146-8662-5cac0ad7bed3.webm"
+    },
+    "counts": {
+      "upvotes": 3,
+      "downvotes": 0,
+      "score": 3,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 1252759,
+          "content": "Hey ! I (superficially) looked up the Belousov-Zhabotinsky reaction and can confirm it is related to the Gray-Scott model.\n\nThe Belousov-Zhabotinsky reaction involves an autocatalytic reaction and chemical species diffusing at different rates, just like in the Gray-Scott model. The main differences are related to constraints of doing actual chemistry instead of simulating it :\n\n* The speed constant is (roughly) fixed for any given reaction (and temperature). Scientists cannot tune speed constants like I did in the simulation\n* In the simulation, we constantly add some \"food\" and remove some catalyst. In an actual chemical reactor, there must be an process to achieve this. A real world implementation of the Gray-Scott model would probably use something like a semi-permeable membrane above/below the petri dish. In the Belousov-Zhabotinsky reaction, it is other chemical reactions that ensure \"food\" gets replenished and the catalyst gets consumed",
+          "path": "0.1250761.1252759",
+          "published": "2024-09-17T11:46:38.231349Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1252759",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 2,
+          "downvotes": 0,
+          "score": 2,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 1255342,
+              "content": "How very cool! Thanks for doing the research and reporting back! I love seeing such a clear and beautiful example of two models, one virtual, sharing emergent properties and behaviors. ",
+              "path": "0.1250761.1252759.1255342",
+              "published": "2024-09-17T21:37:15.002450Z",
+              "ap_id": "https://lemmy.world/comment/12417285",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 625342,
+              "name": "CodexArcanum",
+              "display_name": "Codex",
+              "actor_id": "https://lemmy.world/u/CodexArcanum",
+              "avatar": "https://lemmy.world/pictrs/image/f58ffd2f-a038-4146-8662-5cac0ad7bed3.webm"
+            },
+            "counts": {
+              "upvotes": 2,
+              "downvotes": 0,
+              "score": 2,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 2
+          }
+        ],
+        "cumulative_upvotes": 4
+      },
+      {
+        "comment": {
+          "id": 1250976,
+          "content": "I'll make sure to look into it and tell you what the differences are. The patterns definetly look similar to the \"wave\" or \"spirals\" preset from my video",
+          "path": "0.1250761.1250976",
+          "published": "2024-09-16T18:05:14.507442Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/1250976",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 10
+  },
+  {
+    "comment": {
+      "id": 1251140,
+      "content": "This is great! And thanks for the link to stuff about Lenia - that was new to me and looks freaking awesome. Next programming side project for sure. \n\nI've also been meaning to properly get into using Shadertoy, and I think this was a great introduction through an interesting use case. ",
+      "path": "0.1251140",
+      "published": "2024-09-16T18:48:21.609734Z",
+      "ap_id": "https://beehaw.org/comment/3925034",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 2878,
+      "name": "xylem",
+      "actor_id": "https://beehaw.org/u/xylem"
+    },
+    "counts": {
+      "upvotes": 2,
+      "downvotes": 0,
+      "score": 2,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 2
+  }
+]

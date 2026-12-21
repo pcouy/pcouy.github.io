@@ -1,0 +1,2398 @@
+[
+  {
+    "comment": {
+      "id": 3881995,
+      "content": "I loved that comic. Honestly it captures exactly how I feel. Made me realize, more than I previously cared to admit how much of my own social interactions are with a bunch of terminally online weirdos out there just like me.\n\nMy question is, the trusted key concept thing it talked about at the end, what is that? \n\nIs it like tripcodes (if that’s what they were called) on 4chan?",
+      "path": "0.3881995",
+      "published": "2026-12-19T15:13:33.794451Z",
+      "ap_id": "https://lemmy.world/comment/27481394",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 9188907,
+      "name": "shithotcessnadriver",
+      "actor_id": "https://lemmy.world/u/shithotcessnadriver"
+    },
+    "counts": {
+      "upvotes": 48,
+      "downvotes": 0,
+      "score": 48,
+      "child_count": 15
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882069,
+          "content": "I think Randall is talking about something that does not actually exist, but would be very similar to [Web of Trust](https://en.wikipedia.org/wiki/Web_of_trust).\n\nHow I understand it, everyone would have their own public key, and would manually trust their friends' keys in their client. Assuming trust is transitive (if Alice trusts Bob, and Bob trusts Charlie, then Alice probably trusts Charlie), we could compute a \"trust score\" for any public key based on the graph of \"who-trusts-who\" (similar to how Google computed [Page Rank](https://www.cis.upenn.edu/~mkearns/teaching/NetworkedLife/pagerank.pdf), except instead of pages linking to other pages, we would use public keys trusting other public keys)",
+          "path": "0.3881995.3882069",
+          "published": "2026-12-19T15:29:41.423189Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882069",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 38,
+          "downvotes": 0,
+          "score": 38,
+          "child_count": 14
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3882109,
+              "content": "How sad is it that my immediate 1st thought is “yeah, until corporate dickbags find a way to scam it.”  ",
+              "path": "0.3881995.3882069.3882109",
+              "published": "2026-12-19T15:42:25.186702Z",
+              "updated": "2026-12-19T15:43:01.657303Z",
+              "ap_id": "https://sh.itjust.works/comment/29415362",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 212852,
+              "name": "xtr0n",
+              "actor_id": "https://sh.itjust.works/u/xtr0n"
+            },
+            "counts": {
+              "upvotes": 17,
+              "downvotes": 0,
+              "score": 17,
+              "child_count": 5
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3882319,
+                  "content": "it would take approximately 41 minutes and 16 seconds for someone to start offering marking any account as personally known by them for a $10 Steam gift card.",
+                  "path": "0.3881995.3882069.3882109.3882319",
+                  "published": "2026-12-19T16:48:30.249925Z",
+                  "ap_id": "https://piefed.social/comment/14208557",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 5047317,
+                  "name": "noodlejetski",
+                  "display_name": "noodlejetski (he/him)",
+                  "actor_id": "https://piefed.social/u/noodlejetski"
+                },
+                "counts": {
+                  "upvotes": 11,
+                  "downvotes": 0,
+                  "score": 11,
+                  "child_count": 2
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3882340,
+                      "content": "But then nobody would trust such a person, making being trusted by them worthless",
+                      "path": "0.3881995.3882069.3882109.3882319.3882340",
+                      "published": "2026-12-19T16:55:25.492725Z",
+                      "updated": "2026-12-19T17:06:16.077714Z",
+                      "ap_id": "https://lemmy.pierre-couy.fr/comment/3882340",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 4,
+                      "name": "pcouy",
+                      "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                    },
+                    "counts": {
+                      "upvotes": 10,
+                      "downvotes": 0,
+                      "score": 10,
+                      "child_count": 1
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 3882789,
+                          "content": "yeah I don't see how people get that you would have to trust that person.  also that its easy enough to boot people from your circle.",
+                          "path": "0.3881995.3882069.3882109.3882319.3882340.3882789",
+                          "published": "2026-12-19T19:33:40.698832Z",
+                          "ap_id": "https://piefed.social/comment/14210531",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 4497881,
+                          "name": "HubertManne",
+                          "display_name": "HubertManne",
+                          "actor_id": "https://piefed.social/u/HubertManne"
+                        },
+                        "counts": {
+                          "upvotes": 5,
+                          "downvotes": 0,
+                          "score": 5,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 5
+                      }
+                    ],
+                    "cumulative_upvotes": 15
+                  }
+                ],
+                "cumulative_upvotes": 26
+              },
+              {
+                "comment": {
+                  "id": 3882121,
+                  "content": "Just like PageRank was (and still is) exploited (people commonly refer to it as SEO)\n\nClearly, Web of Trust is not perfect, and we still lack a way to mitigate [sybil attacks](https://en.wikipedia.org/wiki/Sybil_attack) that does not rely on wasting huge amounts of compute power. But it has one advantage over PageRank on a centralized search engine : you could decide on your own that you distrust some specific key and the keys they trust.",
+                  "path": "0.3881995.3882069.3882109.3882121",
+                  "published": "2026-12-19T15:46:29.560070Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/3882121",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 18,
+                  "downvotes": 0,
+                  "score": 18,
+                  "child_count": 1
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3882802,
+                      "content": "I mean I never liked facebook but I could totally see a thing with I want to see things from friends and friends of friends and so on.  if it starts getting to be to bs then you pull back how far you extend.  of course you would only keep friends you actually know.",
+                      "path": "0.3881995.3882069.3882109.3882121.3882802",
+                      "published": "2026-12-19T19:36:47.798429Z",
+                      "ap_id": "https://piefed.social/comment/14210568",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 4497881,
+                      "name": "HubertManne",
+                      "display_name": "HubertManne",
+                      "actor_id": "https://piefed.social/u/HubertManne"
+                    },
+                    "counts": {
+                      "upvotes": 4,
+                      "downvotes": 0,
+                      "score": 4,
+                      "child_count": 0
+                    },
+                    "replies": [],
+                    "cumulative_upvotes": 4
+                  }
+                ],
+                "cumulative_upvotes": 22
+              }
+            ],
+            "cumulative_upvotes": 65
+          },
+          {
+            "comment": {
+              "id": 3882400,
+              "content": "Checkout keybase.io\n\nThis is something similar to what you’re talking about, although not 100% on what Randall is saying in the comic.\n\nI used this in undergrad with a group of friends but you had to know somebody to get added to our group. \n\nEDIT:\n\nWell it used to be something. It’s been years since I used this and I didn’t realize they sold out to Zoom and got enshittified.\n\nFigures….",
+              "path": "0.3881995.3882069.3882400",
+              "published": "2026-12-19T17:19:40.189954Z",
+              "updated": "2026-12-19T17:24:31.266381Z",
+              "ap_id": "https://lemmy.world/comment/27483294",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 8734946,
+              "name": "MountainRecon",
+              "actor_id": "https://lemmy.world/u/MountainRecon"
+            },
+            "counts": {
+              "upvotes": 12,
+              "downvotes": 0,
+              "score": 12,
+              "child_count": 2
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3882519,
+                  "content": "The only way we can have nice things seems to be keeping business out of it",
+                  "path": "0.3881995.3882069.3882400.3882519",
+                  "published": "2026-12-19T17:56:36.053424Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/3882519",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 9,
+                  "downvotes": 0,
+                  "score": 9,
+                  "child_count": 1
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3882812,
+                      "content": "Bingo. MBAs believe the only imperative is to make money, and as long as money is being made all actions are ethical. Appreciate the post, thanks for sharing!",
+                      "path": "0.3881995.3882069.3882400.3882519.3882812",
+                      "published": "2026-12-19T19:40:12Z",
+                      "ap_id": "https://kbin.melroy.org/m/fediverse@lemmy.world/t/2088408/-/comment/14695409",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 2535560,
+                      "name": "newtraditionalists",
+                      "display_name": "newtraditionalists",
+                      "actor_id": "https://kbin.melroy.org/u/newtraditionalists"
+                    },
+                    "counts": {
+                      "upvotes": 6,
+                      "downvotes": 0,
+                      "score": 6,
+                      "child_count": 0
+                    },
+                    "replies": [],
+                    "cumulative_upvotes": 6
+                  }
+                ],
+                "cumulative_upvotes": 15
+              }
+            ],
+            "cumulative_upvotes": 27
+          },
+          {
+            "comment": {
+              "id": 3882445,
+              "content": "My concern with the web of trust thing is that AI companies would abuse it to scrape authentic human data :(",
+              "path": "0.3881995.3882069.3882445",
+              "published": "2026-12-19T17:35:36.862512Z",
+              "ap_id": "https://lemmy.ca/comment/27279283",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 226011,
+              "name": "NotSteve_",
+              "actor_id": "https://lemmy.ca/u/NotSteve_"
+            },
+            "counts": {
+              "upvotes": 2,
+              "downvotes": 0,
+              "score": 2,
+              "child_count": 3
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3882784,
+                  "content": "how so.  by befriending a human who has a large trust circle and everyone in the circle as well?",
+                  "path": "0.3881995.3882069.3882445.3882784",
+                  "published": "2026-12-19T19:31:35.005645Z",
+                  "ap_id": "https://piefed.social/comment/14210502",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4497881,
+                  "name": "HubertManne",
+                  "display_name": "HubertManne",
+                  "actor_id": "https://piefed.social/u/HubertManne"
+                },
+                "counts": {
+                  "upvotes": 4,
+                  "downvotes": 0,
+                  "score": 4,
+                  "child_count": 2
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3882880,
+                      "content": "I guess I was assuming the content generated by validated humans (including conversations) would be public but just read-only to untrusted users/scrapers like forums are for the most part. \n\nI guess this actually wouldn't be a problem for hidden or invite-only places but it's really sad that the authentic web has to retreat into small private communities to actually enjoy genuine human interaction. I know it wouldn't be that much different than the old days but it removes the fun of stumbling upon (rip) random niche discussions on topics you didn't even know you were super into. \n\nIt's all a very sad state of things\n",
+                      "path": "0.3881995.3882069.3882445.3882784.3882880",
+                      "published": "2026-12-19T20:09:07.534618Z",
+                      "updated": "2026-12-19T20:09:36.103245Z",
+                      "ap_id": "https://lemmy.ca/comment/27281328",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 226011,
+                      "name": "NotSteve_",
+                      "actor_id": "https://lemmy.ca/u/NotSteve_"
+                    },
+                    "counts": {
+                      "upvotes": 2,
+                      "downvotes": 0,
+                      "score": 2,
+                      "child_count": 1
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 3882927,
+                          "content": "well the way I look at it the user is deciding.  deciding who is in their trust circle.  deciding how many degrees of freedom to view.  deciding what they post is viewable by how many degrees of freedom.  this to me is much closer to natural human interaction.  I might restrict my posts to friends of friends but its freely given and they can repost somewhere and it might hit a bit more out and so on and so on.  one person heard something at a bar and mentions it at another bar type thing.  some folk will blast out with no restriction on their end and others may read all with no restriction on their end.  so the content creators can limit who can see and content consumers and decide what of what is available they want to see.",
+                          "path": "0.3881995.3882069.3882445.3882784.3882880.3882927",
+                          "published": "2026-12-19T20:28:20.504804Z",
+                          "ap_id": "https://piefed.social/comment/14211189",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 4497881,
+                          "name": "HubertManne",
+                          "display_name": "HubertManne",
+                          "actor_id": "https://piefed.social/u/HubertManne"
+                        },
+                        "counts": {
+                          "upvotes": 2,
+                          "downvotes": 0,
+                          "score": 2,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 2
+                      }
+                    ],
+                    "cumulative_upvotes": 4
+                  }
+                ],
+                "cumulative_upvotes": 8
+              }
+            ],
+            "cumulative_upvotes": 10
+          },
+          {
+            "comment": {
+              "id": 3882466,
+              "content": "A fundamental problem with people using the Web of Trust is that it requires people to maintain their public-private key pair. Ideally, that means maintaining a hardware token in which the private key dwells and from which the private key can:\n- sign public keys\n- sign documents\n- authenticate communication sessions\n- and decrypt documents\n\nIn practice, you'd be lucky to get a normal person to comprehend what any of what I said even means because big tech companies have pushed web browsers to abstract away these details in a policy of “just trust us”. I suspect most people don't even use password managers, opting instead to use big tech email-based one-time logins. Normal people love convenience.\n\nSignal has helped me quietly introduce people to public key cryptography via their Safety Number mechanism which I explain lets them confirm their loved one is actually their loved one and not a scammer pretending to be. But then I find people lose/upgrade their phones so frequently that I end up losing those Safety Number confirmations with them after only a few months when they don't bother transferring their credentials to their new device.\n\nIt's very frustrating to see people not practice good digital hygiene.",
+              "path": "0.3881995.3882069.3882466",
+              "published": "2026-12-19T17:40:53.165778Z",
+              "ap_id": "https://sopuli.xyz/comment/27675329",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 22532,
+              "name": "baltakatei",
+              "display_name": "baltakatei",
+              "actor_id": "https://sopuli.xyz/u/baltakatei",
+              "avatar": "https://sopuli.xyz/pictrs/image/68bf8e9a-3973-4f5a-acc3-42a5a36ab9da.webp"
+            },
+            "counts": {
+              "upvotes": 9,
+              "downvotes": 0,
+              "score": 9,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 9
+          }
+        ],
+        "cumulative_upvotes": 149
+      }
+    ],
+    "cumulative_upvotes": 197
+  },
+  {
+    "comment": {
+      "id": 3882274,
+      "content": "That XKCD has me sobbing right now. Lately, I've been really missing the internet that we used to have, and the personal connections it used to allow. Fuck, I want the internet back, I hate what everything has become lately. ",
+      "path": "0.3882274",
+      "published": "2026-12-19T16:31:01Z",
+      "ap_id": "https://fedia.io/m/fediverse@lemmy.world/t/4679532/-/comment/17348520",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 1822911,
+      "name": "Chozo",
+      "display_name": "Chozo",
+      "actor_id": "https://fedia.io/u/Chozo",
+      "avatar": "https://media.fedia.io/8a/e5/8ae566c5ddf550aee40cb08fbb121447baf6a159d6b0e65f4b3b9ebb8f5ae40a.jpg"
+    },
+    "counts": {
+      "upvotes": 87,
+      "downvotes": 0,
+      "score": 87,
+      "child_count": 7
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882310,
+          "content": "and I *especially* hate that governments around the world are now standing in our way of getting it back because they've made so many laws regulating the Internet (even extraterritorially) that anyone except for big tech trying to operate anything on it is on shaky legal ground :(\n\nexcellent example here: https://www.techdirt.com/2024/12/20/death-of-a-forum-how-the-uks-online-safety-act-is-killing-communities/\n\nIn 2005 a German activist named Erik Möller wrote a book \"Die heimliche Medienrevolution – Wie Weblogs, Wikis und freie Software die Welt verändern\", which translates to \"The secret media revolution – How weblogs, wikis and free software are changing the world\". In the very first few paragraphs of that book, he predicts that in 20 years, i.e. by 2025, we would live in a world with almost no social injustice, wars, or human rights violations, because of the free exchange of information the Internet is making possible.\n\nBut he also predicts that the old elites would certainly do all they can to prevent that future from happening.\n\nThe chronology aged badly, the rest aged well: the Internet really did a lot for a utopia of human rights, but the old elites *are* fighting back, and 2025 (or 2026 for that matter) is not the time when they've finally lost, instead it's exactly the time when the media revolution seems to be failing more than ever before. :(",
+          "path": "0.3882274.3882310",
+          "published": "2026-12-19T16:48:56.902656Z",
+          "ap_id": "https://discuss.tchncs.de/comment/30387104",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 345126,
+          "name": "schnurrito",
+          "actor_id": "https://discuss.tchncs.de/u/schnurrito",
+          "avatar": "https://discuss.tchncs.de/pictrs/image/7a1392d2-d417-4446-8987-2d942eac4d33.png"
+        },
+        "counts": {
+          "upvotes": 41,
+          "downvotes": 0,
+          "score": 41,
+          "child_count": 5
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3882590,
+              "content": "I sometimes wonder, now that the Internet is mostly corporations and subject to so many regulations, could we use another network ? I've heard about i2p, could this an alternative?",
+              "path": "0.3882274.3882310.3882590",
+              "published": "2026-12-19T18:28:39.302130Z",
+              "ap_id": "https://cozyver.se/comment/473225",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 9008830,
+              "name": "Blaze",
+              "display_name": "Blaze",
+              "actor_id": "https://cozyver.se/u/Blaze",
+              "avatar": "https://cozyver.se/static/media/users/5c/jx/5cjx4IOzNktUg0K.webp"
+            },
+            "counts": {
+              "upvotes": 9,
+              "downvotes": 0,
+              "score": 9,
+              "child_count": 4
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3882601,
+                  "content": "They will probably be subject to the same regulations (depends on how they are worded, but if it becomes popular, you can be sure they'll be amended).",
+                  "path": "0.3882274.3882310.3882590.3882601",
+                  "published": "2026-12-19T18:33:22.227736Z",
+                  "ap_id": "https://discuss.tchncs.de/comment/30388795",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 345126,
+                  "name": "schnurrito",
+                  "actor_id": "https://discuss.tchncs.de/u/schnurrito",
+                  "avatar": "https://discuss.tchncs.de/pictrs/image/7a1392d2-d417-4446-8987-2d942eac4d33.png"
+                },
+                "counts": {
+                  "upvotes": 5,
+                  "downvotes": 0,
+                  "score": 5,
+                  "child_count": 3
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3882930,
+                      "content": "That would still give us some time. \r\n\r\nI would happy to have 5 or 10 years of that new network before regulations catches up. ",
+                      "path": "0.3882274.3882310.3882590.3882601.3882930",
+                      "published": "2026-12-19T20:29:08.999906Z",
+                      "ap_id": "https://cozyver.se/comment/474830",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 9008830,
+                      "name": "Blaze",
+                      "display_name": "Blaze",
+                      "actor_id": "https://cozyver.se/u/Blaze",
+                      "avatar": "https://cozyver.se/static/media/users/5c/jx/5cjx4IOzNktUg0K.webp"
+                    },
+                    "counts": {
+                      "upvotes": 6,
+                      "downvotes": 0,
+                      "score": 6,
+                      "child_count": 2
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 3882976,
+                          "content": "On that note, [all blahaj.zone instances now have tor .onion addresses](https://blahaj.zone/notes/auwku4ryehio05be)",
+                          "path": "0.3882274.3882310.3882590.3882601.3882930.3882976",
+                          "published": "2026-12-19T20:44:56.203095Z",
+                          "ap_id": "https://cake.kobel.fyi/comment/2278734",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 7500770,
+                          "name": "squirrel",
+                          "display_name": "squirrel",
+                          "actor_id": "https://cake.kobel.fyi/u/squirrel",
+                          "avatar": "https://cake.kobel.fyi/static/media/users/DG/8G/DG8GzEEyGE4IkyA.jpg"
+                        },
+                        "counts": {
+                          "upvotes": 10,
+                          "downvotes": 0,
+                          "score": 10,
+                          "child_count": 1
+                        },
+                        "replies": [
+                          {
+                            "comment": {
+                              "id": 3883067,
+                              "content": "This is great!",
+                              "path": "0.3882274.3882310.3882590.3882601.3882930.3882976.3883067",
+                              "published": "2026-12-19T21:17:24.374827Z",
+                              "ap_id": "https://cozyver.se/comment/475495",
+                              "deleted": false,
+                              "removed": false
+                            },
+                            "creator": {
+                              "id": 9008830,
+                              "name": "Blaze",
+                              "display_name": "Blaze",
+                              "actor_id": "https://cozyver.se/u/Blaze",
+                              "avatar": "https://cozyver.se/static/media/users/5c/jx/5cjx4IOzNktUg0K.webp"
+                            },
+                            "counts": {
+                              "upvotes": 3,
+                              "downvotes": 0,
+                              "score": 3,
+                              "child_count": 0
+                            },
+                            "replies": [],
+                            "cumulative_upvotes": 3
+                          }
+                        ],
+                        "cumulative_upvotes": 13
+                      }
+                    ],
+                    "cumulative_upvotes": 19
+                  }
+                ],
+                "cumulative_upvotes": 24
+              }
+            ],
+            "cumulative_upvotes": 33
+          }
+        ],
+        "cumulative_upvotes": 74
+      },
+      {
+        "comment": {
+          "id": 3882602,
+          "content": "Here is an internet hug from someone who's feeling the same ❤️",
+          "path": "0.3882274.3882602",
+          "published": "2026-12-19T18:34:30.526073Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882602",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 14,
+          "downvotes": 0,
+          "score": 14,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 14
+      }
+    ],
+    "cumulative_upvotes": 175
+  },
+  {
+    "comment": {
+      "id": 3882349,
+      "content": "There truly is an XKCD for everything. I loved that, thank you for sharing.\r\n\r\nI'm also nostalgic for the old internet. I'm trying to embrace that nostalgia. Spending time on the fediverse instead of on traditional social media, going on the indie web, making my own neocities site, exploring other chat clients than Discord like Matrix, XMPP, and even going back to IRC. Using traditional forums again (I even found one that's based around the idea of missing the old internet and oldschool forums). \r\n\r\nIt's not quite the same but I feel like I've discovered corners of the web that still embrace the old ways of thinking and it's exciting to me to know they still exist.",
+      "path": "0.3882349",
+      "published": "2026-12-19T16:57:47.739463Z",
+      "ap_id": "https://piefed.social/comment/14208682",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 7054752,
+      "name": "camelwize",
+      "display_name": "camelwize",
+      "actor_id": "https://piefed.social/u/camelwize",
+      "avatar": "https://media.piefed.social/users/0C/ww/0CwwYswJNLGlcUB.jpg"
+    },
+    "counts": {
+      "upvotes": 21,
+      "downvotes": 0,
+      "score": 21,
+      "child_count": 9
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882366,
+          "content": "Please share links to these forums, I know I'd love to join you over there and i'm probably not alone",
+          "path": "0.3882349.3882366",
+          "published": "2026-12-19T17:05:28.924895Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882366",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 7,
+          "downvotes": 0,
+          "score": 7,
+          "child_count": 5
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3883470,
+              "content": "https://quxnet.net/ is the one I was referring to. I got recommended it by someone on Reddit a while back and I felt like I discovered a true gem in the wild! You need to register to get access, I'm pretty sure registration is open now though (it used to be closed and only open from time to time but I think they changed that now maybe?)",
+              "path": "0.3882349.3882366.3883470",
+              "published": "2026-12-19T23:58:25.694492Z",
+              "ap_id": "https://piefed.social/comment/14213549",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 7054752,
+              "name": "camelwize",
+              "display_name": "camelwize",
+              "actor_id": "https://piefed.social/u/camelwize",
+              "avatar": "https://media.piefed.social/users/0C/ww/0CwwYswJNLGlcUB.jpg"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 4
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3885152,
+                  "content": "Would you or anyone else who's a member there mind describing what the community is like? How's the traffic level, and what kind of things do people talk about? I've been interested in old forums but basically anywhere people recommend to me have already gone extremely quiet or don't have much variety in their topics.",
+                  "path": "0.3882349.3882366.3883470.3885152",
+                  "published": "2026-12-20T15:18:56.348433Z",
+                  "ap_id": "https://lemmy.zip/comment/31074250",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 9208079,
+                  "name": "FX_Mulder",
+                  "actor_id": "https://lemmy.zip/u/FX_Mulder"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 0,
+                  "score": 2,
+                  "child_count": 2
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3885193,
+                      "content": "> what kind of things do people talk about?\n\nIt seems to be organized like newsgroups with various topics. The FAQ makes it seem like it is some kind of forum about poetry, but it is not, there are boards about everything. It could be fun.",
+                      "path": "0.3882349.3882366.3883470.3885152.3885193",
+                      "published": "2026-12-20T15:31:16.405907Z",
+                      "ap_id": "https://piefed.social/comment/14220916",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 6954550,
+                      "name": "one_old_coder",
+                      "display_name": "one_old_coder",
+                      "actor_id": "https://piefed.social/u/one_old_coder"
+                    },
+                    "counts": {
+                      "upvotes": 3,
+                      "downvotes": 0,
+                      "score": 3,
+                      "child_count": 0
+                    },
+                    "replies": [],
+                    "cumulative_upvotes": 3
+                  },
+                  {
+                    "comment": {
+                      "id": 3886987,
+                      "content": "It has around 1000 users. The central theme of discussion you'll find most common is nostalgia for old things, be that retro games, the old internet, etc - as that's what inspired the forum to come about and what drew a lot of people to it - but discussion of most things is allowed and encouraged, and as the forum grows more and more subjects are getting discussed.\n\nPeople are very friendly and actually engaged in discussions, if you say something insightful people will quotereply you and ask questions or share their own thoughts on the subject. It feels very much like old forums of the early 2000s and earlier. \n\nIt's definitely bustling with activity for its size, and it only seems to be increasing in that sense. When I joined it was very small and there were very few topics but it's grown quite a lot since then.",
+                      "path": "0.3882349.3882366.3883470.3885152.3886987",
+                      "published": "2026-12-21T02:58:41.989960Z",
+                      "ap_id": "https://piefed.social/comment/14228434",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 7054752,
+                      "name": "camelwize",
+                      "display_name": "camelwize",
+                      "actor_id": "https://piefed.social/u/camelwize",
+                      "avatar": "https://media.piefed.social/users/0C/ww/0CwwYswJNLGlcUB.jpg"
+                    },
+                    "counts": {
+                      "upvotes": 2,
+                      "downvotes": 0,
+                      "score": 2,
+                      "child_count": 0
+                    },
+                    "replies": [],
+                    "cumulative_upvotes": 2
+                  }
+                ],
+                "cumulative_upvotes": 7
+              },
+              {
+                "comment": {
+                  "id": 3883850,
+                  "content": "Cool space. I just joined. Thanks for the rec. ",
+                  "path": "0.3882349.3882366.3883470.3883850",
+                  "published": "2026-12-20T03:09:29.800881Z",
+                  "ap_id": "https://feddit.online/comment/10745843",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 7012896,
+                  "name": "thethrilloftime69",
+                  "display_name": "thethrilloftime69",
+                  "actor_id": "https://feddit.online/u/thethrilloftime69"
+                },
+                "counts": {
+                  "upvotes": 3,
+                  "downvotes": 0,
+                  "score": 3,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 3
+              }
+            ],
+            "cumulative_upvotes": 13
+          }
+        ],
+        "cumulative_upvotes": 20
+      },
+      {
+        "comment": {
+          "id": 3883451,
+          "content": "This is the way!\n\nLet me also recommend cloudhiker.net ",
+          "path": "0.3882349.3883451",
+          "published": "2026-12-19T23:45:03.821850Z",
+          "ap_id": "https://sh.itjust.works/comment/29422751",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 5139353,
+          "name": "bridgeenjoyer",
+          "actor_id": "https://sh.itjust.works/u/bridgeenjoyer"
+        },
+        "counts": {
+          "upvotes": 4,
+          "downvotes": 0,
+          "score": 4,
+          "child_count": 2
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3883471,
+              "content": "Thank you! I actually discovered it recently and then forgot to bookmark it and was cursing myself, so I appreciate the reminder a lot! It's like the good old days of StumbleUpon!",
+              "path": "0.3882349.3883451.3883471",
+              "published": "2026-12-19T23:58:56.346427Z",
+              "updated": "2026-12-19T23:59:14.018010Z",
+              "ap_id": "https://piefed.social/comment/14213550",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 7054752,
+              "name": "camelwize",
+              "display_name": "camelwize",
+              "actor_id": "https://piefed.social/u/camelwize",
+              "avatar": "https://media.piefed.social/users/0C/ww/0CwwYswJNLGlcUB.jpg"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 1
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3883618,
+                  "content": "I'm not the only one here with many hundreds of bookmarks since search engines are abaolute dog doo now I bet!",
+                  "path": "0.3882349.3883451.3883471.3883618",
+                  "published": "2026-12-20T00:56:20.721192Z",
+                  "ap_id": "https://sh.itjust.works/comment/29423712",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 5139353,
+                  "name": "bridgeenjoyer",
+                  "actor_id": "https://sh.itjust.works/u/bridgeenjoyer"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 0,
+                  "score": 2,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 2
+              }
+            ],
+            "cumulative_upvotes": 5
+          }
+        ],
+        "cumulative_upvotes": 9
+      }
+    ],
+    "cumulative_upvotes": 50
+  },
+  {
+    "comment": {
+      "id": 3881883,
+      "content": "My wiki is written in the spirit of old internet ... ",
+      "path": "0.3881883",
+      "published": "2026-12-19T14:31:21.701113Z",
+      "ap_id": "https://downonthestreet.eu/comment/1284609",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 4112741,
+      "name": "Shimitar",
+      "display_name": "Shimitar",
+      "actor_id": "https://downonthestreet.eu/u/Shimitar",
+      "avatar": "https://downonthestreet.eu/pictrs/image/38b4b23b-2599-47f1-b2da-078fbc767b96.jpeg"
+    },
+    "counts": {
+      "upvotes": 23,
+      "downvotes": 0,
+      "score": 23,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3881956,
+          "content": "Where do we find this wiki you are mentionning ? :)",
+          "path": "0.3881883.3881956",
+          "published": "2026-12-19T14:58:15.041314Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3881956",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 20,
+          "downvotes": 0,
+          "score": 20,
+          "child_count": 2
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3884187,
+              "content": "https://wiki.gardiol.org/\n\nI didn't want to make an advertisement for myself",
+              "path": "0.3881883.3881956.3884187",
+              "published": "2026-12-20T07:06:51.330574Z",
+              "ap_id": "https://downonthestreet.eu/comment/1286483",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 4112741,
+              "name": "Shimitar",
+              "display_name": "Shimitar",
+              "actor_id": "https://downonthestreet.eu/u/Shimitar",
+              "avatar": "https://downonthestreet.eu/pictrs/image/38b4b23b-2599-47f1-b2da-078fbc767b96.jpeg"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 1
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3884229,
+                  "content": "This is not advertisement. We are rebuilding the internet we lost :)",
+                  "path": "0.3881883.3881956.3884187.3884229",
+                  "published": "2026-12-20T07:27:24.124522Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/3884229",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 0,
+                  "score": 2,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 2
+              }
+            ],
+            "cumulative_upvotes": 5
+          }
+        ],
+        "cumulative_upvotes": 25
+      }
+    ],
+    "cumulative_upvotes": 48
+  },
+  {
+    "comment": {
+      "id": 3882839,
+      "content": "It warms my cold, cold heart to know there are others who think like me and to know I found this community (Lemmy in general) with lots of people who don't just go with the masses.\r\n\r\nCheers to our French ami for this post.\r\n\r\nHere's to making the internet great again.\r\n",
+      "path": "0.3882839",
+      "published": "2026-12-19T19:52:18.231262Z",
+      "ap_id": "https://piefed.social/comment/14210743",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 5144364,
+      "name": "perishthethought",
+      "display_name": "perishthethought",
+      "actor_id": "https://piefed.social/u/perishthethought",
+      "avatar": "https://media.piefed.social/users/Ud/xf/UdxfwkO95cNTXhD.png"
+    },
+    "counts": {
+      "upvotes": 33,
+      "downvotes": 0,
+      "score": 33,
+      "child_count": 2
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882877,
+          "content": "Yeah, the massive reaction about this xkcd is really hearwarming",
+          "path": "0.3882839.3882877",
+          "published": "2026-12-19T20:09:28.476461Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882877",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 11,
+          "downvotes": 0,
+          "score": 11,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 11
+      },
+      {
+        "comment": {
+          "id": 3884019,
+          "content": "Agreed. We are not alone, and we don't have to spend another second on the corporate web. ",
+          "path": "0.3882839.3884019",
+          "published": "2026-12-20T05:14:22.298939Z",
+          "ap_id": "https://lemmy.world/comment/27492128",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 172474,
+          "name": "Lazylazycat",
+          "actor_id": "https://lemmy.world/u/Lazylazycat"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 47
+  },
+  {
+    "comment": {
+      "id": 3883939,
+      "content": "Something i have noticed and this may not be a correlation, is this:\r\n\r\nNo one bothers with their website/bog anymore they just placed everything on FB/insta etc. \r\nSo when I go looking for something (esp local IRL options) it not showing up anywhere. I agree search is crap but if its not published it isn't gonna show.  \r\n\r\n2 examples in the last 24 hrs \r\n\r\nPopped to an antique/craft place - asked the woman about upcoming craft events she told me to check out FB, I replied i don't have it and i don't use social media, she replied she does not like SM either but its what she uses. A blog/rss would have been helpful. \r\n\r\nI am trying out local takeaways, i know there are tons around me from driving around. Maps and search engines just try and drive me to uber/food deliver, and a majority on the map are FB menu. \r\n\r\nYes i know i can drive places but my point is a lot of resources have walled themselves in. I do like to check places out before I visit, I value my time. I might be wrong on this. ",
+      "path": "0.3883939",
+      "published": "2026-12-20T04:03:25.068198Z",
+      "ap_id": "https://piefed.social/comment/14215483",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 5139137,
+      "name": "Cherry",
+      "display_name": "Cherry",
+      "actor_id": "https://piefed.social/u/Cherry",
+      "avatar": "https://media.piefed.social/users/A6/ZX/A6ZXEFUU0SsgURb.jpeg"
+    },
+    "counts": {
+      "upvotes": 19,
+      "downvotes": 0,
+      "score": 19,
+      "child_count": 5
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3884206,
+          "content": "I see it as a direct consequence of large social media winning the \"network effect battle\", then using it to turn into walled gardens without their users running away",
+          "path": "0.3883939.3884206",
+          "published": "2026-12-20T07:14:17.698311Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3884206",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 6,
+          "downvotes": 0,
+          "score": 6,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 6
+      },
+      {
+        "comment": {
+          "id": 3884289,
+          "content": "It really is conflicting for a lot of people. They have a (at least somewhat false) sense of privacy from those places. They know if they delete their Facebook all if those posts and comments go away with it. And with the recent announcement that Discord was going to make chats indexable a lot of people hated that too.\n\nAnd that doesn't even touch on the obvious near-zero friction most social media g how's to achieve. \n\nI say this as someone who hasn't updated their own blog in years, but largely agrees with you. Makes me want to go look for a \"summarize my fediverse activity in a daily digest post\" tool for my Mastodon and Lemmy parts/comments.",
+          "path": "0.3883939.3884289",
+          "published": "2026-12-20T08:05:35.736104Z",
+          "ap_id": "https://lemmy.world/comment/27493548",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 805375,
+          "name": "Jeffool",
+          "display_name": "Jeffool ",
+          "actor_id": "https://lemmy.world/u/Jeffool",
+          "avatar": "https://lemmy.world/pictrs/image/620bf029-6da7-4a9d-8c82-c88144e23e26.png"
+        },
+        "counts": {
+          "upvotes": 2,
+          "downvotes": 0,
+          "score": 2,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3885093,
+              "content": "\"I want to help make the old internet again\" warring with \"but people get doxxed and you're a queer neurodivergent woman, ending up bullied and harassed wouldn't be fun, besides I don't want to be some Internet Personality, and who cares about my little nobody self anyways besides my friends, why not just keep using our group chats and nothing else\"",
+              "path": "0.3883939.3884289.3885093",
+              "published": "2026-12-20T14:55:39.863185Z",
+              "updated": "2026-12-20T14:58:26.422189Z",
+              "ap_id": "https://piefed.social/comment/14220470",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 8811498,
+              "name": "andioop",
+              "display_name": "andioop",
+              "actor_id": "https://piefed.social/u/andioop"
+            },
+            "counts": {
+              "upvotes": 2,
+              "downvotes": 0,
+              "score": 2,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 2
+          }
+        ],
+        "cumulative_upvotes": 4
+      },
+      {
+        "comment": {
+          "id": 3886060,
+          "content": "Problem is that 15 years ago blogs and personal sites would show up in search if that site offered the information being searched for. Unfortunately the enshittification of search in the quest for more profits and walled gardens has resulted in those former sites hardly ever being seen anymore, if they ever show up in results at all.  \n\nSo people are essentially forced into one of the big social media platforms climbing over each other like crabs in a bucket trying to get enough popularity to be pushed to the top by an algorithm looking to monetize them for ad space. ",
+          "path": "0.3883939.3886060",
+          "published": "2026-12-20T20:11:16.466114Z",
+          "ap_id": "https://lemmy.world/comment/27502685",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 595819,
+          "name": "RememberTheApollo_",
+          "actor_id": "https://lemmy.world/u/RememberTheApollo_",
+          "avatar": "https://lemmy.world/pictrs/image/7842ada7-fbc0-4776-94bd-7e4317276187.gif"
+        },
+        "counts": {
+          "upvotes": 4,
+          "downvotes": 0,
+          "score": 4,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 4
+      },
+      {
+        "comment": {
+          "id": 3885658,
+          "content": "I thought about contacting local businesses in these situations and offering, for some kind of pittance, to set them up with an easy website that has their basic information such as location, hours, point of contact, and menu. there must be some easy sitebuilder for that.",
+          "path": "0.3883939.3885658",
+          "published": "2026-12-20T18:02:52Z",
+          "ap_id": "https://fedia.io/m/fediverse@lemmy.world/t/4679532/-/comment/17360583",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 1793883,
+          "name": "classic",
+          "display_name": "classic",
+          "actor_id": "https://fedia.io/u/classic"
+        },
+        "counts": {
+          "upvotes": 2,
+          "downvotes": 0,
+          "score": 2,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 2
+      }
+    ],
+    "cumulative_upvotes": 35
+  },
+  {
+    "comment": {
+      "id": 3882725,
+      "content": "Nostalgia is an abusive partner. Best not to look back to much.",
+      "path": "0.3882725",
+      "published": "2026-12-19T19:17:21.118128Z",
+      "ap_id": "https://lemmy.world/comment/27484974",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 8344095,
+      "name": "LeftReddit2",
+      "actor_id": "https://lemmy.world/u/LeftReddit2",
+      "avatar": "https://lemmy.world/pictrs/image/012fc66c-a628-4c57-8b48-fc71f04e1fac.png"
+    },
+    "counts": {
+      "upvotes": 6,
+      "downvotes": 1,
+      "score": 5,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882873,
+          "content": "I disagree.  I see the alternative (the modern internet) as accepting abuse.  It would be healthier to use nostalgia as inspiration to find or build something better.",
+          "path": "0.3882725.3882873",
+          "published": "2026-12-19T20:07:03.950670Z",
+          "ap_id": "https://reddthat.com/comment/31348557",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 201205,
+          "name": "scops",
+          "display_name": "scops",
+          "actor_id": "https://reddthat.com/u/scops"
+        },
+        "counts": {
+          "upvotes": 15,
+          "downvotes": 0,
+          "score": 15,
+          "child_count": 2
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3882875,
+              "content": "I kind of agree. It's just that I think we need to be forward looking rather than backwards looking. Build something new rather than something that already was. ",
+              "path": "0.3882725.3882873.3882875",
+              "published": "2026-12-19T20:08:52.299653Z",
+              "ap_id": "https://lemmy.world/comment/27485726",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 8344095,
+              "name": "LeftReddit2",
+              "actor_id": "https://lemmy.world/u/LeftReddit2",
+              "avatar": "https://lemmy.world/pictrs/image/012fc66c-a628-4c57-8b48-fc71f04e1fac.png"
+            },
+            "counts": {
+              "upvotes": 6,
+              "downvotes": 0,
+              "score": 6,
+              "child_count": 1
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3883446,
+                  "content": "To look to the future we must look to the past. \n\nTake all the good you loved about the old net and bring it to today. Of course we dont want the things we hated. Thats the best benefit of nostalgia. No one remembers the bad stuff from then, and we dont want it anyway. \n\nAlso a lot of stuff was just good. Owning our own media was good. Not having constant telemetry tracking and corporations on the internet was good. Not having Tok brainrot was good. Having real humans on the internet was good. Irc was and is good. \n\nCapitalism has made the world think old=bad. \n\nHeck look at how fun Gemini protocol is. We need more stuff like that, the \"mall\" of the internet instead of a corporate front (yes yes I get malls are corporate I'm talking about third spaces in general and \"hangout culture\". ",
+                  "path": "0.3882725.3882873.3882875.3883446",
+                  "published": "2026-12-19T23:43:41.566995Z",
+                  "ap_id": "https://sh.itjust.works/comment/29422732",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 5139353,
+                  "name": "bridgeenjoyer",
+                  "actor_id": "https://sh.itjust.works/u/bridgeenjoyer"
+                },
+                "counts": {
+                  "upvotes": 4,
+                  "downvotes": 0,
+                  "score": 4,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 4
+              }
+            ],
+            "cumulative_upvotes": 10
+          }
+        ],
+        "cumulative_upvotes": 25
+      }
+    ],
+    "cumulative_upvotes": 31
+  },
+  {
+    "comment": {
+      "id": 3885261,
+      "content": "This post feels so meta, being in the Fediverse. \n\n",
+      "path": "0.3885261",
+      "published": "2026-12-20T15:57:47.287855Z",
+      "ap_id": "https://feddit.org/comment/16827968",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 8878379,
+      "name": "Theseus",
+      "actor_id": "https://feddit.org/u/Theseus"
+    },
+    "counts": {
+      "upvotes": 12,
+      "downvotes": 0,
+      "score": 12,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3885726,
+          "content": "We're basically doing the thing tbh.",
+          "path": "0.3885261.3885726",
+          "published": "2026-12-20T18:25:52.499526Z",
+          "ap_id": "https://lemmy.ml/comment/29854338",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 311899,
+          "name": "ipkpjersi",
+          "actor_id": "https://lemmy.ml/u/ipkpjersi"
+        },
+        "counts": {
+          "upvotes": 9,
+          "downvotes": 0,
+          "score": 9,
+          "child_count": 2
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3885952,
+              "content": "Hell yeah",
+              "path": "0.3885261.3885726.3885952",
+              "published": "2026-12-20T19:32:15.201773Z",
+              "ap_id": "https://sh.itjust.works/comment/29436442",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 5232233,
+              "name": "burgermeister",
+              "actor_id": "https://sh.itjust.works/u/burgermeister"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 0,
+              "score": 4,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 4
+          },
+          {
+            "comment": {
+              "id": 3886301,
+              "content": "there is nothing in the fediverse that stops or even slows automated clients from posting, so... not really, no. there isn't a \"web of trust\" here that confirms someone is human.",
+              "path": "0.3885261.3885726.3886301",
+              "published": "2026-12-20T21:58:21.563871Z",
+              "ap_id": "https://lemmy.zip/comment/31080784",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 8331109,
+              "name": "anewfox",
+              "actor_id": "https://lemmy.zip/u/anewfox"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 3
+          }
+        ],
+        "cumulative_upvotes": 16
+      }
+    ],
+    "cumulative_upvotes": 28
+  },
+  {
+    "comment": {
+      "id": 3882039,
+      "content": "Wow, that XKCD must be the longest one ever...  and it got me right in the feels.\r\n\r\nYour page looks intriguing and I'm keeping it open in another tab until I have time to dig in after work!",
+      "path": "0.3882039",
+      "published": "2026-12-19T15:23:06.763546Z",
+      "ap_id": "https://lemmy.world/comment/27481579",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 530465,
+      "name": "Agrivar",
+      "actor_id": "https://lemmy.world/u/Agrivar"
+    },
+    "counts": {
+      "upvotes": 13,
+      "downvotes": 0,
+      "score": 13,
+      "child_count": 4
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882110,
+          "content": "What makes it intriguing ?",
+          "path": "0.3882039.3882110",
+          "published": "2026-12-19T15:42:46.753805Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882110",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 2
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3882861,
+              "content": "I only had time to glance at the beginning, but this line:\r\n\r\n> When I was a kid, AOL was the only ISP to offer unlimited internet in France. That was still running on a 56k modem over the phone, but my mom only paid a fixed monthly subscription and we were not charged for the time spent online. I remember spending so much time in AIM rooms as if it were just yesterday. Being an 8-year-old, it took me a very long time to learn about A/S/L and make sense of the “15h75” and such that were all over every room.\r\n\r\nhad me curious to read more and compare our relative upbringings.  I'm fairly sure I'm older than you, but probably not by much, given the timeframe of 56K modems and dialup internet being metered!",
+              "path": "0.3882039.3882110.3882861",
+              "published": "2026-12-19T20:01:56.360883Z",
+              "ap_id": "https://lemmy.world/comment/27485626",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 530465,
+              "name": "Agrivar",
+              "actor_id": "https://lemmy.world/u/Agrivar"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 1
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3882888,
+                  "content": "That was a little bit after Y2K",
+                  "path": "0.3882039.3882110.3882861.3882888",
+                  "published": "2026-12-19T20:14:24.241805Z",
+                  "ap_id": "https://lemmy.pierre-couy.fr/comment/3882888",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 4,
+                  "name": "pcouy",
+                  "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 0,
+                  "score": 2,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 2
+              }
+            ],
+            "cumulative_upvotes": 5
+          }
+        ],
+        "cumulative_upvotes": 8
+      },
+      {
+        "comment": {
+          "id": 3882538,
+          "content": "> Wow, that XKCD must be the longest one ever...\n\nIt definitely isn't, although it might be the longest that's meant to be read sequentially.\n\nConsider, for example, https://xkcd.com/1110/",
+          "path": "0.3882039.3882538",
+          "published": "2026-12-19T18:07:12.739327Z",
+          "ap_id": "https://lemmy.world/comment/27483988",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 32222,
+          "name": "grue",
+          "actor_id": "https://lemmy.world/u/grue"
+        },
+        "counts": {
+          "upvotes": 5,
+          "downvotes": 0,
+          "score": 5,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 5
+      }
+    ],
+    "cumulative_upvotes": 26
+  },
+  {
+    "comment": {
+      "id": 3883500,
+      "content": "How do we rebuild it?\n\nExecute the oligarchs and put the internet into the hands of the citizenry. ",
+      "path": "0.3883500",
+      "published": "2026-12-20T00:09:48.944672Z",
+      "ap_id": "https://lemmy.dbzer0.com/comment/30121390",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 4433445,
+      "name": "SpiceDealer",
+      "actor_id": "https://lemmy.dbzer0.com/u/SpiceDealer",
+      "avatar": "https://lemmy.dbzer0.com/pictrs/image/650ea471-1e07-4922-84cc-997290d11bdc.webp"
+    },
+    "counts": {
+      "upvotes": 8,
+      "downvotes": 0,
+      "score": 8,
+      "child_count": 4
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3883996,
+          "content": "I think we need to abandon monetization. Instead of seeking connection, people come to the internet seeking a living. They compromise what they say, what they create, in pursuit of clicks, views, likes. Money pits us against each other, it stops being a playground and starts being a game of optimization. Make the internet unprofitable if you want it to ever be good again.",
+          "path": "0.3883500.3883996",
+          "published": "2026-12-20T04:50:25.887337Z",
+          "ap_id": "https://lemmy.world/comment/27491883",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 151884,
+          "name": "atomicorange",
+          "actor_id": "https://lemmy.world/u/atomicorange",
+          "avatar": "https://lemmy.world/pictrs/image/d7332eee-5b30-4363-9345-017638625c6f.jpeg"
+        },
+        "counts": {
+          "upvotes": 11,
+          "downvotes": 0,
+          "score": 11,
+          "child_count": 2
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3884211,
+              "content": "I think the fediverse (including but not limited to Lemmy) does a pretty good job at proving your point.",
+              "path": "0.3883500.3883996.3884211",
+              "published": "2026-12-20T07:17:42.745610Z",
+              "ap_id": "https://lemmy.pierre-couy.fr/comment/3884211",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 4,
+              "name": "pcouy",
+              "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+            },
+            "counts": {
+              "upvotes": 2,
+              "downvotes": 0,
+              "score": 2,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 2
+          },
+          {
+            "comment": {
+              "id": 3885659,
+              "content": "yup. It's like you want a town where people are moving there not because there's a gold rush going on in the area",
+              "path": "0.3883500.3883996.3885659",
+              "published": "2026-12-20T18:04:41Z",
+              "ap_id": "https://fedia.io/m/fediverse@lemmy.world/t/4679532/-/comment/17360598",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 1793883,
+              "name": "classic",
+              "display_name": "classic",
+              "actor_id": "https://fedia.io/u/classic"
+            },
+            "counts": {
+              "upvotes": 2,
+              "downvotes": 0,
+              "score": 2,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 2
+          }
+        ],
+        "cumulative_upvotes": 15
+      },
+      {
+        "comment": {
+          "id": 3883611,
+          "content": "> How do we rebuild it?\n\nHold on, there's the police at the door.",
+          "path": "0.3883500.3883611",
+          "published": "2026-12-20T00:52:24.992503Z",
+          "ap_id": "https://lemmy.world/comment/27489610",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 142898,
+          "name": "AnUnusualRelic",
+          "actor_id": "https://lemmy.world/u/AnUnusualRelic",
+          "avatar": "https://lemmy.world/pictrs/image/62f0dfec-8ef8-459b-9c29-ca3dc4141365.png"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 26
+  },
+  {
+    "comment": {
+      "id": 3882337,
+      "content": "Let's begin with a rule that no company or CEO should have a budget equivalent to the entire economy of many countries and that decision power wasn't centralized.",
+      "path": "0.3882337",
+      "published": "2026-12-19T16:54:49.774453Z",
+      "updated": "2026-12-19T16:55:47.908062Z",
+      "ap_id": "https://lemmy.world/comment/27482933",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 7502484,
+      "name": "aim4harmony",
+      "actor_id": "https://lemmy.world/u/aim4harmony"
+    },
+    "counts": {
+      "upvotes": 12,
+      "downvotes": 0,
+      "score": 12,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882654,
+          "content": "Expand on that to no company or ceo",
+          "path": "0.3882337.3882654",
+          "published": "2026-12-19T18:51:36.361909Z",
+          "ap_id": "https://quokk.au/comment/7280826",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 5165141,
+          "name": "Quokka",
+          "display_name": "𝔐𝔦𝔞",
+          "actor_id": "https://quokk.au/u/Quokka",
+          "avatar": "https://quokk.au/static/media/users/qG/Xb/qGXbGcP0DIBszYT.webp"
+        },
+        "counts": {
+          "upvotes": 6,
+          "downvotes": 0,
+          "score": 6,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3883599,
+              "content": "I like how you think ☭",
+              "path": "0.3882337.3882654.3883599",
+              "published": "2026-12-20T00:46:28.094872Z",
+              "ap_id": "https://lemmy.ml/comment/29842771",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 7582730,
+              "name": "SocialistVibes01",
+              "actor_id": "https://lemmy.ml/u/SocialistVibes01",
+              "avatar": "https://lemmy.ml/pictrs/image/cca1a83a-46fe-4818-bad1-063fd6d10dab.webp"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 0,
+              "score": 4,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 4
+          }
+        ],
+        "cumulative_upvotes": 10
+      },
+      {
+        "comment": {
+          "id": 3882651,
+          "content": "quick n easy",
+          "path": "0.3882337.3882651",
+          "published": "2026-12-19T18:50:57.475106Z",
+          "ap_id": "https://lemmy.ml/comment/29837764",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 303774,
+          "name": "umbrella",
+          "display_name": "☂️-",
+          "actor_id": "https://lemmy.ml/u/umbrella",
+          "avatar": "https://lemmy.ml/pictrs/image/25d484e5-9fda-4fb6-89ea-c36da0e5edc7.png"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 25
+  },
+  {
+    "comment": {
+      "id": 3883792,
+      "content": "It feels similar to all the local mom and pop businesses being run out by the big box stores. We still go to farmer's markets and fairs and support people in our community. I wish more were willing to give up that manufactured convenience.",
+      "path": "0.3883792",
+      "published": "2026-12-20T02:29:06.189752Z",
+      "ap_id": "https://lemmy.world/comment/27490556",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 430888,
+      "name": "highrfrequenc",
+      "actor_id": "https://lemmy.world/u/highrfrequenc"
+    },
+    "counts": {
+      "upvotes": 7,
+      "downvotes": 0,
+      "score": 7,
+      "child_count": 4
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3883900,
+          "content": "I would go to farmers markets more often if it meant I was actually contributing to local homesteads. Every time I got it's just corporate stalls pumping out the literal same produce they bring to the big grocery stores.\n\nI find the only way to buy real small-farm goods is to go to the actual farm itself and purchase in bulk.",
+          "path": "0.3883792.3883900",
+          "published": "2026-12-20T03:35:28.134981Z",
+          "updated": "2026-12-20T03:36:00.304635Z",
+          "ap_id": "https://lemmus.org/comment/21489087",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 8669295,
+          "name": "NotAnOtter",
+          "actor_id": "https://lemmus.org/u/NotAnOtter"
+        },
+        "counts": {
+          "upvotes": 6,
+          "downvotes": 0,
+          "score": 6,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3883940,
+              "content": "I agreed. I would add that at least 50% of the market stalls i visit are shipped tat, card scalpers, AI prints or 3d printed stuff. Even a good chunk of the craft items, are manufactured. \n\nI do like the genuine ones, true repurposed or vintage sellers, cheese, and local jams etc. \n\nSecond aspect i now have to pay entry to so many places it discourages me from just popping in.",
+              "path": "0.3883792.3883900.3883940",
+              "published": "2026-12-20T04:07:16.738327Z",
+              "ap_id": "https://piefed.social/comment/14215511",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 5139137,
+              "name": "Cherry",
+              "display_name": "Cherry",
+              "actor_id": "https://piefed.social/u/Cherry",
+              "avatar": "https://media.piefed.social/users/A6/ZX/A6ZXEFUU0SsgURb.jpeg"
+            },
+            "counts": {
+              "upvotes": 5,
+              "downvotes": 0,
+              "score": 5,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 5
+          }
+        ],
+        "cumulative_upvotes": 11
+      },
+      {
+        "comment": {
+          "id": 3883847,
+          "content": "It may just be my prospective, but it seems like more people are shifting back towards small business websites for online shopping, and even stores with stuff you can look at before buying. Amazon is flooded with Temu resellers and cheap crap that doesn’t fit the product description and the company makes people mad at it for a dozen other reasons. Walmart has become often just lower quality for basically the same price. There are increasingly more people who want to spread the wealth and support local. ",
+          "path": "0.3883792.3883847",
+          "published": "2026-12-20T03:05:24.999363Z",
+          "ap_id": "https://lemmy.zip/comment/31066599",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 8334224,
+          "name": "cloudshouter",
+          "actor_id": "https://lemmy.zip/u/cloudshouter"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3883988,
+              "content": "I bought directly from a business website, and they made it impossible to cancel or change your order then shipped with Amazon anyways, and now they flood me with spam emails too",
+              "path": "0.3883792.3883847.3883988",
+              "published": "2026-12-20T04:41:26.696271Z",
+              "updated": "2026-12-20T04:42:05.421309Z",
+              "ap_id": "https://lemmy.ml/comment/29845240",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 28222,
+              "name": "sudoer777",
+              "actor_id": "https://lemmy.ml/u/sudoer777",
+              "avatar": "https://lemmy.ml/pictrs/image/7865398e-dafc-40b1-a5c5-603ca3405528.jpeg"
+            },
+            "counts": {
+              "upvotes": 1,
+              "downvotes": 0,
+              "score": 1,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 1
+          }
+        ],
+        "cumulative_upvotes": 4
+      }
+    ],
+    "cumulative_upvotes": 22
+  },
+  {
+    "comment": {
+      "id": 3883963,
+      "content": "I2p",
+      "path": "0.3883963",
+      "published": "2026-12-20T04:20:20.353945Z",
+      "ap_id": "https://lemmy.ca/comment/27287040",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 413681,
+      "name": "cyberpunk007",
+      "display_name": "yeehaw",
+      "actor_id": "https://lemmy.ca/u/cyberpunk007"
+    },
+    "counts": {
+      "upvotes": 4,
+      "downvotes": 0,
+      "score": 4,
+      "child_count": 9
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3884330,
+          "content": "This. It feels like old internet without the ads. It’s magical. ",
+          "path": "0.3883963.3884330",
+          "published": "2026-12-20T08:35:21.368973Z",
+          "ap_id": "https://sh.itjust.works/comment/29428271",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 5290336,
+          "name": "muusemuuse",
+          "actor_id": "https://sh.itjust.works/u/muusemuuse",
+          "avatar": "https://sh.itjust.works/pictrs/image/d6482fb0-b170-40c1-801d-89686c02909e.jpeg"
+        },
+        "counts": {
+          "upvotes": 2,
+          "downvotes": 0,
+          "score": 2,
+          "child_count": 8
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3885209,
+              "content": "Explain for the uninitiated?",
+              "path": "0.3883963.3884330.3885209",
+              "published": "2026-12-20T15:36:14.895343Z",
+              "ap_id": "https://lemmy.ca/comment/27293499",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 9199577,
+              "name": "its_me_xiphos",
+              "actor_id": "https://lemmy.ca/u/its_me_xiphos"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 0,
+              "score": 4,
+              "child_count": 7
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3885284,
+                  "content": "Were you around for the internet in the 90s?  Kinda like thet. So far. \n\nIt's like Tor. An anonymous network with no corporate greed bullshit. ",
+                  "path": "0.3883963.3884330.3885209.3885284",
+                  "published": "2026-12-20T16:03:51.351241Z",
+                  "ap_id": "https://lemmy.ca/comment/27293822",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 413681,
+                  "name": "cyberpunk007",
+                  "display_name": "yeehaw",
+                  "actor_id": "https://lemmy.ca/u/cyberpunk007"
+                },
+                "counts": {
+                  "upvotes": 3,
+                  "downvotes": 0,
+                  "score": 3,
+                  "child_count": 2
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3885985,
+                      "content": "I was, yes. OK, seems like one of those fun adventures. Set it up, see where it goes, surf the old world web.",
+                      "path": "0.3883963.3884330.3885209.3885284.3885985",
+                      "published": "2026-12-20T19:45:21.759820Z",
+                      "ap_id": "https://lemmy.ca/comment/27297090",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 9199577,
+                      "name": "its_me_xiphos",
+                      "actor_id": "https://lemmy.ca/u/its_me_xiphos"
+                    },
+                    "counts": {
+                      "upvotes": 2,
+                      "downvotes": 0,
+                      "score": 2,
+                      "child_count": 1
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 3885997,
+                          "content": "Exactly. Less corporate, just hobbiest types. ",
+                          "path": "0.3883963.3884330.3885209.3885284.3885985.3885997",
+                          "published": "2026-12-20T19:47:45.698185Z",
+                          "ap_id": "https://lemmy.ca/comment/27297116",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 413681,
+                          "name": "cyberpunk007",
+                          "display_name": "yeehaw",
+                          "actor_id": "https://lemmy.ca/u/cyberpunk007"
+                        },
+                        "counts": {
+                          "upvotes": 1,
+                          "downvotes": 0,
+                          "score": 1,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 1
+                      }
+                    ],
+                    "cumulative_upvotes": 3
+                  }
+                ],
+                "cumulative_upvotes": 6
+              },
+              {
+                "comment": {
+                  "id": 3886021,
+                  "content": "I2p is an privacy-focused pocket of the internet. Rather than communicating with an endpoint directly, they obviscate the traffic so no one know where exactly anyone else is without explicitly telling them. It works kind of a lot like TOR. \n\nThere is a sort of delightfully feral feeling there. There’s no ads. There’s no tracking. There’s almost never a create-and-account-and-sign-in element. It’s less abusive because there’s little hope for a profit motive there. \n\nSo people create their own little spaces and hang out. Their own little websites. It doesn’t scale in a way to build massive traffic from your basement server, instead of routing packets all over the world and eventually stumbling about something interesting. No need to handle Netflix scale traffic because people aren’t staying on the same pages long. They move on and drift around. \n\nIt feels lonely there in ways that are crowded here but at the same time more communal there in ways that increasingly lonely here. It kind of looks like what the internet could have been if we took a different turn long ago. ",
+                  "path": "0.3883963.3884330.3885209.3886021",
+                  "published": "2026-12-20T19:55:53.298212Z",
+                  "ap_id": "https://sh.itjust.works/comment/29436767",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 5290336,
+                  "name": "muusemuuse",
+                  "actor_id": "https://sh.itjust.works/u/muusemuuse",
+                  "avatar": "https://sh.itjust.works/pictrs/image/d6482fb0-b170-40c1-801d-89686c02909e.jpeg"
+                },
+                "counts": {
+                  "upvotes": 2,
+                  "downvotes": 0,
+                  "score": 2,
+                  "child_count": 3
+                },
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3886261,
+                      "content": "[@muusemuuse](https://sh.itjust.works/u/muusemuuse)  \n[@its\\_me\\_xiphos](https://lemmy.ca/u/its_me_xiphos)\n\nI've tried I2P several times and never gotten a link to work.",
+                      "path": "0.3883963.3884330.3885209.3886021.3886261",
+                      "published": "2026-12-20T20:05:24Z",
+                      "ap_id": "https://mstdn.social/users/KentNavalesi/statuses/117820432352425034",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 5273613,
+                      "name": "KentNavalesi",
+                      "display_name": "Kent Navalesi ☕️",
+                      "actor_id": "https://mstdn.social/users/KentNavalesi",
+                      "avatar": "https://media.mstdn.social/accounts/avatars/112/519/063/600/839/407/original/fadebd0eaf488c8c.jpg"
+                    },
+                    "counts": {
+                      "upvotes": 0,
+                      "downvotes": 0,
+                      "score": 0,
+                      "child_count": 2
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 3886262,
+                          "content": "That was going to be my next question. Is it easy to navigate. How, where do I start, etc, etc.",
+                          "path": "0.3883963.3884330.3885209.3886021.3886261.3886262",
+                          "published": "2026-12-20T21:40:52.419805Z",
+                          "ap_id": "https://lemmy.ca/comment/27298557",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 9199577,
+                          "name": "its_me_xiphos",
+                          "actor_id": "https://lemmy.ca/u/its_me_xiphos"
+                        },
+                        "counts": {
+                          "upvotes": 1,
+                          "downvotes": 0,
+                          "score": 1,
+                          "child_count": 1
+                        },
+                        "replies": [
+                          {
+                            "comment": {
+                              "id": 3887248,
+                              "content": "I2p has a page somewhere that explains how it actually works. The first thing you have to understand is it’s not like a Google kind of situation. There’s no DNS kind of thing here. Instead, there are jump links that take a literal destination and sort of bookmark it into your system. There’s a few places to get started that will help you find some things like ramble and bob but you discover things more organically there, stumbling across similar communities by netting those similar interests and bleeding out into neighboring pages. There’s more there than there appears, but I myself am pretty newbie myself. \n\nRead the i2p pages and ramble for your training wheels. If you aren’t sure, you want the Java version. It doesn’t matter which one a this point. Leave it running to contribute to routing. Build your own page. And turn off JavaScript there. Nobody expects to use it there and those that do probably should be trusted. ",
+                              "path": "0.3883963.3884330.3885209.3886021.3886261.3886262.3887248",
+                              "published": "2026-12-21T04:45:17.071485Z",
+                              "ap_id": "https://sh.itjust.works/comment/29443210",
+                              "deleted": false,
+                              "removed": false
+                            },
+                            "creator": {
+                              "id": 5290336,
+                              "name": "muusemuuse",
+                              "actor_id": "https://sh.itjust.works/u/muusemuuse",
+                              "avatar": "https://sh.itjust.works/pictrs/image/d6482fb0-b170-40c1-801d-89686c02909e.jpeg"
+                            },
+                            "counts": {
+                              "upvotes": 1,
+                              "downvotes": 0,
+                              "score": 1,
+                              "child_count": 0
+                            },
+                            "replies": [],
+                            "cumulative_upvotes": 1
+                          }
+                        ],
+                        "cumulative_upvotes": 2
+                      }
+                    ],
+                    "cumulative_upvotes": 2
+                  }
+                ],
+                "cumulative_upvotes": 4
+              }
+            ],
+            "cumulative_upvotes": 14
+          }
+        ],
+        "cumulative_upvotes": 16
+      }
+    ],
+    "cumulative_upvotes": 20
+  },
+  {
+    "comment": {
+      "id": 3882743,
+      "content": "this.  this is rebuilding it.  part of that is not linking to things not a part of federation except as source/reference.",
+      "path": "0.3882743",
+      "published": "2026-12-19T19:24:39.455626Z",
+      "ap_id": "https://piefed.social/comment/14210429",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 4497881,
+      "name": "HubertManne",
+      "display_name": "HubertManne",
+      "actor_id": "https://piefed.social/u/HubertManne"
+    },
+    "counts": {
+      "upvotes": 7,
+      "downvotes": 0,
+      "score": 7,
+      "child_count": 2
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882882,
+          "content": "What do you mean ? Did I do something wrong ?",
+          "path": "0.3882743.3882882",
+          "published": "2026-12-19T20:10:11.374918Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882882",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 1,
+          "downvotes": 0,
+          "score": 1,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3882932,
+              "content": "no no.  just a personal viewpoint on things.  it does not represent any official view.  Its more the people who post links and titles and someone responds to the title and they are like read the link and its like no put in the content you intend to or don't.",
+              "path": "0.3882743.3882882.3882932",
+              "published": "2026-12-19T20:29:46.444248Z",
+              "ap_id": "https://piefed.social/comment/14211208",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 4497881,
+              "name": "HubertManne",
+              "display_name": "HubertManne",
+              "actor_id": "https://piefed.social/u/HubertManne"
+            },
+            "counts": {
+              "upvotes": 2,
+              "downvotes": 0,
+              "score": 2,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 2
+          }
+        ],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 10
+  },
+  {
+    "comment": {
+      "id": 3881878,
+      "content": "Just don't go to the big sites.\n\nThere are active forums, the fedivers, and at least I'm my case friends. \n\nYouTube is the only mainstream social site I use and I don't even bother engaging in the comments.",
+      "path": "0.3881878",
+      "published": "2026-12-19T14:30:16.626368Z",
+      "ap_id": "https://discuss.online/comment/26654053",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 19745,
+      "name": "infinitevalence",
+      "actor_id": "https://discuss.online/u/infinitevalence",
+      "avatar": "https://discuss.online/pictrs/image/b7aed098-32e9-417d-97b9-1a8065cb2ed4.png"
+    },
+    "counts": {
+      "upvotes": 6,
+      "downvotes": 0,
+      "score": 6,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882817,
+          "content": "this is how I run.  youtube for me is channels from pbs, bbc, etc and then like some nerd stuff like medieval weapon ones and then some entertainment like viva la dirt league, epic rap battles, hoest trailers etc.  if I actually comment it would only be in the nerdiest of channels.",
+          "path": "0.3881878.3882817",
+          "published": "2026-12-19T19:41:43.853760Z",
+          "ap_id": "https://piefed.social/comment/14210616",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4497881,
+          "name": "HubertManne",
+          "display_name": "HubertManne",
+          "actor_id": "https://piefed.social/u/HubertManne"
+        },
+        "counts": {
+          "upvotes": 2,
+          "downvotes": 0,
+          "score": 2,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 2
+      }
+    ],
+    "cumulative_upvotes": 8
+  },
+  {
+    "comment": {
+      "id": 3883480,
+      "content": "Yeah, i miss the old internet as well. But what's happening right now was expected by many people before. If only there was a way to build an alternative network, and no i am not talking about Tor or I2P because that still needs their internet which they can regulate and restrict it anytime they want. However that alternative network would only be possible in a local place and would never reach to the whole planet like the current internet is. Local network is never going to be as good as international and meeting many people from different backgrounds.",
+      "path": "0.3883480",
+      "published": "2026-12-20T00:02:18.306972Z",
+      "ap_id": "https://piefed.zip/comment/8597954",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 8848313,
+      "name": "cybermonkey",
+      "display_name": "cybermonkey",
+      "actor_id": "https://piefed.zip/u/cybermonkey"
+    },
+    "counts": {
+      "upvotes": 5,
+      "downvotes": 0,
+      "score": 5,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3883857,
+          "content": "Honestly I think content and discoverability are the biggest hurdles. The physical layer is already data agnostic (encapsulation notwithstanding) and ipv6 adoption would take care of addressing.  TCP and UDP don't care about the transport layer, so that's also fine. We run into issues at layer 6, but some kind of federated certificate exchange could fix that maybe? Beyond that, we're in DNS land, which can be solved with different nameservers, then that just leaves content and how to find it. Perhaps the aforementioned certificate clearing house could serve for discovery or maybe a change in the dns servers to support site keywords and Metadata? Those are the hard problems that people smarter than me would have to solve, but the issues are less technical than you might think",
+          "path": "0.3883480.3883857",
+          "published": "2026-12-20T03:13:24.776275Z",
+          "ap_id": "https://lemmy.dbzer0.com/comment/30123410",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 2785513,
+          "name": "h0rnman",
+          "actor_id": "https://lemmy.dbzer0.com/u/h0rnman"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 8
+  },
+  {
+    "comment": {
+      "id": 3883339,
+      "content": "Yay a blog post about internet meta I love this topic. Unfortunately I never ever hear a solution that sounds like it will actually solve the problems that majority want solved. Its always hyper niche 90s internet boomer shit where they try recreate the worst possible user experience and somehow except people to enjoy that.\n\nI think we got to look at what the new internet has done well and not try build the old internet because it will fail no one wants the old internet. Web of trust is dumb as fuck and even if people used it there would be tons of abuse.\n\nWhen I think of what i want in a new internet. I think mainly that it should be way more trusting of its users. Signing into sites should be smoother probably built into a browser, cross site integration should be smoother. Domain names need to be fucking rehauled. There needs to be a way for a website to verify the request came from a person or a clanker and who owned that clanker. There needs to be a way to hold malicious users accountable. There needs to be a way for sites to request access to pii and a single place where you can view all those requests and stop them. Like in my portal I might have 30 sites who want my email and if I update it then next time those sites reach out to see what my email is they'll get the new one.\n\nThe solution that I like is a two tiered internet. Each government stands up their own identity verification service (or doesnt I dont care). Website sends it a request and the service replies yes, yes(clanker), no. Ive seen cryptography that makes it so the site can't tell who you are and the government can't tell which site the request came from. I think keeping the government viewing side open is actually good. I'd be willing to sacrifice some anonymity from my own government in exchange for accountability and filtering out bad actors. If you go on a site and threaten to rape people that site reports it and its traced back to whoever did that they got to jail. If your clanker is breaking the rules on a site it can be traced back to you and you'll get an email.\n\nThen the underground Internet which is open and wild, clankers hitting end points 24/7, traffic coming via for, etc \n\nThe I dont want my internet experience to be shit up by malicious users and the security measures trying to stop them. My government knows who I am, they know what sites I visit they know a lot of info about me and I'm fine with that. If government doesnt step in and provide a solution for this then private companies will and it will be a lot worse(we're seeing it now with gov I'd mandates). for all the people who are going to say \"what about people who are afraid of their government\" I dont care they can use the old internet or follow the rules of their government. I dont want to be held back because people in some countries are incapable of governance.",
+      "path": "0.3883339",
+      "published": "2026-12-19T23:06:01.417071Z",
+      "ap_id": "https://lemmy.nz/comment/25531389",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 3430,
+      "name": "Fizz",
+      "actor_id": "https://lemmy.nz/u/Fizz",
+      "avatar": "https://lemmy.nz/pictrs/image/2c3894c4-6bbf-4cf4-843f-6dd97fb0c00b.jpeg"
+    },
+    "counts": {
+      "upvotes": 3,
+      "downvotes": 6,
+      "score": -3,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 3
+  },
+  {
+    "comment": {
+      "id": 3883523,
+      "content": "Good read. ",
+      "path": "0.3883523",
+      "published": "2026-12-20T00:19:30.138037Z",
+      "ap_id": "https://lemmus.org/comment/21487275",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 9187038,
+      "name": "jmachete",
+      "display_name": "J.Machete",
+      "actor_id": "https://lemmus.org/u/jmachete",
+      "avatar": "https://lemmus.org/pictrs/image/c376b221-90c6-4c0b-bbee-afd44eb111b0.webp"
+    },
+    "counts": {
+      "upvotes": 2,
+      "downvotes": 0,
+      "score": 2,
+      "child_count": 1
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3884208,
+          "content": "Thanks I appreciate it",
+          "path": "0.3883523.3884208",
+          "published": "2026-12-20T07:15:07.959717Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3884208",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 1,
+          "downvotes": 0,
+          "score": 1,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 1
+      }
+    ],
+    "cumulative_upvotes": 3
+  }
+]
