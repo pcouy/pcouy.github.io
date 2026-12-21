@@ -1,10 +1,17 @@
 {% assign reply_count = include.comment.replies | size %}
+
+{% capture comment_display %}
+{% if include.comment.comment.deleted || include.comment.comment.removed %}
+  <p>Comment deleted</p>
+{% else %}
+  <a href="{{ include.comment.comment.ap_id }}">{{ include.comment.creator.name }} wrote</a>: 
+  <p>{{ include.comment.comment.content | markdownify }}</p>
+{% endif %}
+{% endcapture %}
+
 {% if reply_count > 0 %}
 <details class="comment" id="comment_{{ comment.comment.id }}"{% if include.depth < 3 %} open{% endif %}>
-  <summary>
-    <a href="{{ include.comment.comment.ap_id }}">{{ include.comment.creator.name }} wrote</a>: 
-    <p>{{ include.comment.comment.content | markdownify }}</p>
-  </summary>
+  <summary>{{ comment_display }}</summary>
   {% if include.depth < 30 %}
   {% assign next_depth = include.depth | plus: 1 %}
   {% for reply in include.comment.replies %}
@@ -13,8 +20,5 @@
   {% endif %}
 </details>
 {% else %}
-<div class="comment">
-    <a href="{{ include.comment.comment.ap_id }}">{{ include.comment.creator.name }} wrote</a>: 
-    <p>{{ include.comment.comment.content | markdownify }}</p>
-</div>
+<div class="comment">{{ comment_display }}</div>
 {% endif %}

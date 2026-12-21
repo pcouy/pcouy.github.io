@@ -11,6 +11,7 @@ categories:
 description: Use the parallel processing power of your GPU to simulate a simple chemical system that exhibits emergent behaviors
 toc: true
 image: media/gray-scott-grid.png
+lemmy_post_id: [678825, 679169, 678826]
 ---
 
 The [Gray Scott Model of Reaction Diffusion](https://groups.csail.mit.edu/mac/projects/amorphous/GrayScott/)

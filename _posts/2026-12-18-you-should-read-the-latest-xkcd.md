@@ -8,7 +8,7 @@ categories:
 description: The latest XKCD (Internet Friends) is a love letter to the old internet
 toc: false
 excerpt_separator: "<!-- --- -->"
-lemmy_post_id: 2608476
+lemmy_post_id: [2608476, 2608479, 2608543]
 ---
 
 The [latest XKCD (Internet Friends)](https://xkcd.com/3338) really hit home and made me want to

@@ -44,10 +44,8 @@ layout: default
 
 {% if page.lemmy_post_id != nil %}
 <hr>
-<h2>Comments <a href="https://lemmy.pierre-couy.fr/post/{{page.lemmy_post_id}}">on Lemmy</a></h2>
-{% capture comment_url %}https://lemmy.pierre-couy.fr/api/v3/comment/list?post_id={{page.lemmy_post_id}}&max_depth=16&sort=New&type_=All{% endcapture %}
-{% assign comments = comment_url|lemmy_comment_tree %}
-{% for comment in comments %}
+<h2>Comments on Lemmy</h2>
+{% for comment in page.lemmy_comments %}
 {% include comment.html comment=comment depth=0 %}
 {% endfor %}
 {% endif %}
