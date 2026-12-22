@@ -60,9 +60,9 @@
               "actor_id": "https://sh.itjust.works/u/xtr0n"
             },
             "counts": {
-              "upvotes": 17,
+              "upvotes": 18,
               "downvotes": 0,
-              "score": 17,
+              "score": 18,
               "child_count": 5
             },
             "replies": [
@@ -83,9 +83,9 @@
                   "actor_id": "https://piefed.social/u/noodlejetski"
                 },
                 "counts": {
-                  "upvotes": 11,
+                  "upvotes": 12,
                   "downvotes": 0,
-                  "score": 11,
+                  "score": 12,
                   "child_count": 2
                 },
                 "replies": [
@@ -141,7 +141,7 @@
                     "cumulative_upvotes": 15
                   }
                 ],
-                "cumulative_upvotes": 26
+                "cumulative_upvotes": 27
               },
               {
                 "comment": {
@@ -194,7 +194,7 @@
                 "cumulative_upvotes": 22
               }
             ],
-            "cumulative_upvotes": 65
+            "cumulative_upvotes": 67
           },
           {
             "comment": {
@@ -235,9 +235,9 @@
                   "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
                 },
                 "counts": {
-                  "upvotes": 9,
+                  "upvotes": 10,
                   "downvotes": 0,
-                  "score": 9,
+                  "score": 10,
                   "child_count": 1
                 },
                 "replies": [
@@ -258,19 +258,19 @@
                       "actor_id": "https://kbin.melroy.org/u/newtraditionalists"
                     },
                     "counts": {
-                      "upvotes": 7,
+                      "upvotes": 8,
                       "downvotes": 0,
-                      "score": 7,
+                      "score": 8,
                       "child_count": 0
                     },
                     "replies": [],
-                    "cumulative_upvotes": 7
+                    "cumulative_upvotes": 8
                   }
                 ],
-                "cumulative_upvotes": 16
+                "cumulative_upvotes": 18
               }
             ],
-            "cumulative_upvotes": 28
+            "cumulative_upvotes": 30
           },
           {
             "comment": {
@@ -401,10 +401,10 @@
             "cumulative_upvotes": 9
           }
         ],
-        "cumulative_upvotes": 150
+        "cumulative_upvotes": 154
       }
     ],
-    "cumulative_upvotes": 198
+    "cumulative_upvotes": 202
   },
   {
     "comment": {
@@ -424,9 +424,9 @@
       "avatar": "https://media.fedia.io/8a/e5/8ae566c5ddf550aee40cb08fbb121447baf6a159d6b0e65f4b3b9ebb8f5ae40a.jpg"
     },
     "counts": {
-      "upvotes": 87,
+      "upvotes": 89,
       "downvotes": 0,
-      "score": 87,
+      "score": 89,
       "child_count": 7
     },
     "replies": [
@@ -447,9 +447,9 @@
           "avatar": "https://discuss.tchncs.de/pictrs/image/7a1392d2-d417-4446-8987-2d942eac4d33.png"
         },
         "counts": {
-          "upvotes": 41,
+          "upvotes": 42,
           "downvotes": 0,
-          "score": 41,
+          "score": 42,
           "child_count": 5
         },
         "replies": [
@@ -587,7 +587,7 @@
             "cumulative_upvotes": 33
           }
         ],
-        "cumulative_upvotes": 74
+        "cumulative_upvotes": 75
       },
       {
         "comment": {
@@ -614,7 +614,7 @@
         "cumulative_upvotes": 14
       }
     ],
-    "cumulative_upvotes": 175
+    "cumulative_upvotes": 178
   },
   {
     "comment": {
@@ -634,10 +634,10 @@
       "avatar": "https://media.piefed.social/users/0C/ww/0CwwYswJNLGlcUB.jpg"
     },
     "counts": {
-      "upvotes": 21,
+      "upvotes": 23,
       "downvotes": 0,
-      "score": 21,
-      "child_count": 9
+      "score": 23,
+      "child_count": 11
     },
     "replies": [
       {
@@ -656,9 +656,9 @@
           "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
         },
         "counts": {
-          "upvotes": 7,
+          "upvotes": 8,
           "downvotes": 0,
-          "score": 7,
+          "score": 8,
           "child_count": 5
         },
         "replies": [
@@ -680,9 +680,9 @@
               "avatar": "https://media.piefed.social/users/0C/ww/0CwwYswJNLGlcUB.jpg"
             },
             "counts": {
-              "upvotes": 3,
+              "upvotes": 4,
               "downvotes": 0,
-              "score": 3,
+              "score": 4,
               "child_count": 4
             },
             "replies": [
@@ -788,10 +788,10 @@
                 "cumulative_upvotes": 3
               }
             ],
-            "cumulative_upvotes": 13
+            "cumulative_upvotes": 14
           }
         ],
-        "cumulative_upvotes": 20
+        "cumulative_upvotes": 22
       },
       {
         "comment": {
@@ -812,7 +812,7 @@
           "upvotes": 4,
           "downvotes": 0,
           "score": 4,
-          "child_count": 2
+          "child_count": 4
         },
         "replies": [
           {
@@ -837,7 +837,7 @@
               "upvotes": 3,
               "downvotes": 0,
               "score": 3,
-              "child_count": 1
+              "child_count": 3
             },
             "replies": [
               {
@@ -856,19 +856,146 @@
                   "actor_id": "https://sh.itjust.works/u/bridgeenjoyer"
                 },
                 "counts": {
-                  "upvotes": 2,
+                  "upvotes": 3,
                   "downvotes": 0,
-                  "score": 2,
-                  "child_count": 0
+                  "score": 3,
+                  "child_count": 2
                 },
-                "replies": [],
-                "cumulative_upvotes": 2
+                "replies": [
+                  {
+                    "comment": {
+                      "id": 3891843,
+                      "content": "I'm so sad that I lost my old bookmarks at one point, I think they might still be on the harddrive of my old computer somewhere but I had so many, and a lot of them were sites I discovered from StumbleUpon back in the day, I wonder how many are still alive!\n\nMy modern bookmarks are barren by comparison but I still try to save stuff otherwise I forget all about it!",
+                      "path": "0.3882349.3883451.3883471.3883618.3891843",
+                      "published": "2026-12-22T09:29:47.441866Z",
+                      "ap_id": "https://piefed.social/comment/14246209",
+                      "deleted": false,
+                      "removed": false
+                    },
+                    "creator": {
+                      "id": 7054752,
+                      "name": "camelwize",
+                      "display_name": "camelwize",
+                      "actor_id": "https://piefed.social/u/camelwize",
+                      "avatar": "https://media.piefed.social/users/0C/ww/0CwwYswJNLGlcUB.jpg"
+                    },
+                    "counts": {
+                      "upvotes": 2,
+                      "downvotes": 0,
+                      "score": 2,
+                      "child_count": 1
+                    },
+                    "replies": [
+                      {
+                        "comment": {
+                          "id": 3892577,
+                          "content": "Oh same I need to actually organize them though. I can be busy for hours just going through them. I have em backed up on a couple HDs and my email to be safe ",
+                          "path": "0.3882349.3883451.3883471.3883618.3891843.3892577",
+                          "published": "2026-12-22T14:44:46.907641Z",
+                          "ap_id": "https://sh.itjust.works/comment/29467078",
+                          "deleted": false,
+                          "removed": false
+                        },
+                        "creator": {
+                          "id": 5139353,
+                          "name": "bridgeenjoyer",
+                          "actor_id": "https://sh.itjust.works/u/bridgeenjoyer"
+                        },
+                        "counts": {
+                          "upvotes": 1,
+                          "downvotes": 0,
+                          "score": 1,
+                          "child_count": 0
+                        },
+                        "replies": [],
+                        "cumulative_upvotes": 1
+                      }
+                    ],
+                    "cumulative_upvotes": 3
+                  }
+                ],
+                "cumulative_upvotes": 6
               }
             ],
-            "cumulative_upvotes": 5
+            "cumulative_upvotes": 9
           }
         ],
-        "cumulative_upvotes": 9
+        "cumulative_upvotes": 13
+      }
+    ],
+    "cumulative_upvotes": 58
+  },
+  {
+    "comment": {
+      "id": 3882839,
+      "content": "It warms my cold, cold heart to know there are others who think like me and to know I found this community (Lemmy in general) with lots of people who don't just go with the masses.\r\n\r\nCheers to our French ami for this post.\r\n\r\nHere's to making the internet great again.\r\n",
+      "path": "0.3882839",
+      "published": "2026-12-19T19:52:18.231262Z",
+      "ap_id": "https://piefed.social/comment/14210743",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 5144364,
+      "name": "perishthethought",
+      "display_name": "perishthethought",
+      "actor_id": "https://piefed.social/u/perishthethought",
+      "avatar": "https://media.piefed.social/users/Ud/xf/UdxfwkO95cNTXhD.png"
+    },
+    "counts": {
+      "upvotes": 34,
+      "downvotes": 0,
+      "score": 34,
+      "child_count": 2
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882877,
+          "content": "Yeah, the massive reaction about this xkcd is really hearwarming",
+          "path": "0.3882839.3882877",
+          "published": "2026-12-19T20:09:28.476461Z",
+          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882877",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 4,
+          "name": "pcouy",
+          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+        },
+        "counts": {
+          "upvotes": 12,
+          "downvotes": 0,
+          "score": 12,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 12
+      },
+      {
+        "comment": {
+          "id": 3884019,
+          "content": "Agreed. We are not alone, and we don't have to spend another second on the corporate web. ",
+          "path": "0.3882839.3884019",
+          "published": "2026-12-20T05:14:22.298939Z",
+          "ap_id": "https://lemmy.world/comment/27492128",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 172474,
+          "name": "Lazylazycat",
+          "actor_id": "https://lemmy.world/u/Lazylazycat"
+        },
+        "counts": {
+          "upvotes": 4,
+          "downvotes": 0,
+          "score": 4,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 4
       }
     ],
     "cumulative_upvotes": 50
@@ -975,81 +1102,6 @@
       }
     ],
     "cumulative_upvotes": 48
-  },
-  {
-    "comment": {
-      "id": 3882839,
-      "content": "It warms my cold, cold heart to know there are others who think like me and to know I found this community (Lemmy in general) with lots of people who don't just go with the masses.\r\n\r\nCheers to our French ami for this post.\r\n\r\nHere's to making the internet great again.\r\n",
-      "path": "0.3882839",
-      "published": "2026-12-19T19:52:18.231262Z",
-      "ap_id": "https://piefed.social/comment/14210743",
-      "deleted": false,
-      "removed": false
-    },
-    "creator": {
-      "id": 5144364,
-      "name": "perishthethought",
-      "display_name": "perishthethought",
-      "actor_id": "https://piefed.social/u/perishthethought",
-      "avatar": "https://media.piefed.social/users/Ud/xf/UdxfwkO95cNTXhD.png"
-    },
-    "counts": {
-      "upvotes": 33,
-      "downvotes": 0,
-      "score": 33,
-      "child_count": 2
-    },
-    "replies": [
-      {
-        "comment": {
-          "id": 3882877,
-          "content": "Yeah, the massive reaction about this xkcd is really hearwarming",
-          "path": "0.3882839.3882877",
-          "published": "2026-12-19T20:09:28.476461Z",
-          "ap_id": "https://lemmy.pierre-couy.fr/comment/3882877",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 4,
-          "name": "pcouy",
-          "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
-        },
-        "counts": {
-          "upvotes": 11,
-          "downvotes": 0,
-          "score": 11,
-          "child_count": 0
-        },
-        "replies": [],
-        "cumulative_upvotes": 11
-      },
-      {
-        "comment": {
-          "id": 3884019,
-          "content": "Agreed. We are not alone, and we don't have to spend another second on the corporate web. ",
-          "path": "0.3882839.3884019",
-          "published": "2026-12-20T05:14:22.298939Z",
-          "ap_id": "https://lemmy.world/comment/27492128",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 172474,
-          "name": "Lazylazycat",
-          "actor_id": "https://lemmy.world/u/Lazylazycat"
-        },
-        "counts": {
-          "upvotes": 3,
-          "downvotes": 0,
-          "score": 3,
-          "child_count": 0
-        },
-        "replies": [],
-        "cumulative_upvotes": 3
-      }
-    ],
-    "cumulative_upvotes": 47
   },
   {
     "comment": {
@@ -1245,9 +1297,9 @@
           "actor_id": "https://reddthat.com/u/scops"
         },
         "counts": {
-          "upvotes": 15,
+          "upvotes": 16,
           "downvotes": 0,
-          "score": 15,
+          "score": 16,
           "child_count": 2
         },
         "replies": [
@@ -1290,22 +1342,22 @@
                   "actor_id": "https://sh.itjust.works/u/bridgeenjoyer"
                 },
                 "counts": {
-                  "upvotes": 4,
+                  "upvotes": 5,
                   "downvotes": 0,
-                  "score": 4,
+                  "score": 5,
                   "child_count": 0
                 },
                 "replies": [],
-                "cumulative_upvotes": 4
+                "cumulative_upvotes": 5
               }
             ],
-            "cumulative_upvotes": 10
+            "cumulative_upvotes": 11
           }
         ],
-        "cumulative_upvotes": 25
+        "cumulative_upvotes": 27
       }
     ],
-    "cumulative_upvotes": 31
+    "cumulative_upvotes": 33
   },
   {
     "comment": {
@@ -1323,10 +1375,10 @@
       "actor_id": "https://feddit.org/u/Theseus"
     },
     "counts": {
-      "upvotes": 12,
+      "upvotes": 13,
       "downvotes": 0,
-      "score": 12,
-      "child_count": 3
+      "score": 13,
+      "child_count": 5
     },
     "replies": [
       {
@@ -1348,9 +1400,83 @@
           "upvotes": 9,
           "downvotes": 0,
           "score": 9,
-          "child_count": 2
+          "child_count": 4
         },
         "replies": [
+          {
+            "comment": {
+              "id": 3886301,
+              "content": "there is nothing in the fediverse that stops or even slows automated clients from posting, so... not really, no. there isn't a \"web of trust\" here that confirms someone is human.",
+              "path": "0.3885261.3885726.3886301",
+              "published": "2026-12-20T21:58:21.563871Z",
+              "ap_id": "https://lemmy.zip/comment/31080784",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 8331109,
+              "name": "anewfox",
+              "actor_id": "https://lemmy.zip/u/anewfox"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 0,
+              "score": 4,
+              "child_count": 2
+            },
+            "replies": [
+              {
+                "comment": {
+                  "id": 3890025,
+                  "content": "Nicole is real and no one can convince me otherwise. \n\n/s",
+                  "path": "0.3885261.3885726.3886301.3890025",
+                  "published": "2026-12-21T20:30:03.115975Z",
+                  "ap_id": "https://lemmy.world/comment/27520955",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 1149429,
+                  "name": "StupidBrotherInLaw",
+                  "actor_id": "https://lemmy.world/u/StupidBrotherInLaw"
+                },
+                "counts": {
+                  "upvotes": 1,
+                  "downvotes": 0,
+                  "score": 1,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 1
+              },
+              {
+                "comment": {
+                  "id": 3892842,
+                  "content": "Yet, I'm willing to bet there's a higher percentage of real users here than on redddit. Weird how that works.",
+                  "path": "0.3885261.3885726.3886301.3892842",
+                  "published": "2026-12-22T16:01:49.292457Z",
+                  "updated": "2026-12-22T16:01:52.970162Z",
+                  "ap_id": "https://lemmy.ml/comment/29887746",
+                  "deleted": false,
+                  "removed": false
+                },
+                "creator": {
+                  "id": 311899,
+                  "name": "ipkpjersi",
+                  "actor_id": "https://lemmy.ml/u/ipkpjersi"
+                },
+                "counts": {
+                  "upvotes": 1,
+                  "downvotes": 0,
+                  "score": 1,
+                  "child_count": 0
+                },
+                "replies": [],
+                "cumulative_upvotes": 1
+              }
+            ],
+            "cumulative_upvotes": 6
+          },
           {
             "comment": {
               "id": 3885952,
@@ -1374,21 +1500,98 @@
             },
             "replies": [],
             "cumulative_upvotes": 4
-          },
+          }
+        ],
+        "cumulative_upvotes": 19
+      }
+    ],
+    "cumulative_upvotes": 32
+  },
+  {
+    "comment": {
+      "id": 3883500,
+      "content": "How do we rebuild it?\n\nExecute the oligarchs and put the internet into the hands of the citizenry. ",
+      "path": "0.3883500",
+      "published": "2026-12-20T00:09:48.944672Z",
+      "ap_id": "https://lemmy.dbzer0.com/comment/30121390",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 4433445,
+      "name": "SpiceDealer",
+      "actor_id": "https://lemmy.dbzer0.com/u/SpiceDealer",
+      "avatar": "https://lemmy.dbzer0.com/pictrs/image/650ea471-1e07-4922-84cc-997290d11bdc.webp"
+    },
+    "counts": {
+      "upvotes": 8,
+      "downvotes": 0,
+      "score": 8,
+      "child_count": 4
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3883996,
+          "content": "I think we need to abandon monetization. Instead of seeking connection, people come to the internet seeking a living. They compromise what they say, what they create, in pursuit of clicks, views, likes. Money pits us against each other, it stops being a playground and starts being a game of optimization. Make the internet unprofitable if you want it to ever be good again.",
+          "path": "0.3883500.3883996",
+          "published": "2026-12-20T04:50:25.887337Z",
+          "ap_id": "https://lemmy.world/comment/27491883",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 151884,
+          "name": "atomicorange",
+          "actor_id": "https://lemmy.world/u/atomicorange",
+          "avatar": "https://lemmy.world/pictrs/image/d7332eee-5b30-4363-9345-017638625c6f.jpeg"
+        },
+        "counts": {
+          "upvotes": 12,
+          "downvotes": 0,
+          "score": 12,
+          "child_count": 2
+        },
+        "replies": [
           {
             "comment": {
-              "id": 3886301,
-              "content": "there is nothing in the fediverse that stops or even slows automated clients from posting, so... not really, no. there isn't a \"web of trust\" here that confirms someone is human.",
-              "path": "0.3885261.3885726.3886301",
-              "published": "2026-12-20T21:58:21.563871Z",
-              "ap_id": "https://lemmy.zip/comment/31080784",
+              "id": 3884211,
+              "content": "I think the fediverse (including but not limited to Lemmy) does a pretty good job at proving your point.",
+              "path": "0.3883500.3883996.3884211",
+              "published": "2026-12-20T07:17:42.745610Z",
+              "ap_id": "https://lemmy.pierre-couy.fr/comment/3884211",
               "deleted": false,
               "removed": false
             },
             "creator": {
-              "id": 8331109,
-              "name": "anewfox",
-              "actor_id": "https://lemmy.zip/u/anewfox"
+              "id": 4,
+              "name": "pcouy",
+              "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
+            },
+            "counts": {
+              "upvotes": 3,
+              "downvotes": 0,
+              "score": 3,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 3
+          },
+          {
+            "comment": {
+              "id": 3885659,
+              "content": "yup. It's like you want a town where people are moving there not because there's a gold rush going on in the area",
+              "path": "0.3883500.3883996.3885659",
+              "published": "2026-12-20T18:04:41Z",
+              "ap_id": "https://fedia.io/m/fediverse@lemmy.world/t/4679532/-/comment/17360598",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 1793883,
+              "name": "classic",
+              "display_name": "classic",
+              "actor_id": "https://fedia.io/u/classic"
             },
             "counts": {
               "upvotes": 3,
@@ -1400,10 +1603,139 @@
             "cumulative_upvotes": 3
           }
         ],
-        "cumulative_upvotes": 16
+        "cumulative_upvotes": 18
+      },
+      {
+        "comment": {
+          "id": 3883611,
+          "content": "> How do we rebuild it?\n\nHold on, there's the police at the door.",
+          "path": "0.3883500.3883611",
+          "published": "2026-12-20T00:52:24.992503Z",
+          "ap_id": "https://lemmy.world/comment/27489610",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 142898,
+          "name": "AnUnusualRelic",
+          "actor_id": "https://lemmy.world/u/AnUnusualRelic",
+          "avatar": "https://lemmy.world/pictrs/image/62f0dfec-8ef8-459b-9c29-ca3dc4141365.png"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
       }
     ],
-    "cumulative_upvotes": 28
+    "cumulative_upvotes": 29
+  },
+  {
+    "comment": {
+      "id": 3882337,
+      "content": "Let's begin with a rule that no company or CEO should have a budget equivalent to the entire economy of many countries and that decision power wasn't centralized.",
+      "path": "0.3882337",
+      "published": "2026-12-19T16:54:49.774453Z",
+      "updated": "2026-12-19T16:55:47.908062Z",
+      "ap_id": "https://lemmy.world/comment/27482933",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 7502484,
+      "name": "aim4harmony",
+      "actor_id": "https://lemmy.world/u/aim4harmony"
+    },
+    "counts": {
+      "upvotes": 14,
+      "downvotes": 0,
+      "score": 14,
+      "child_count": 3
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3882654,
+          "content": "Expand on that to no company or ceo",
+          "path": "0.3882337.3882654",
+          "published": "2026-12-19T18:51:36.361909Z",
+          "ap_id": "https://quokk.au/comment/7280826",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 5165141,
+          "name": "Quokka",
+          "display_name": "𝔐𝔦𝔞",
+          "actor_id": "https://quokk.au/u/Quokka",
+          "avatar": "https://quokk.au/static/media/users/qG/Xb/qGXbGcP0DIBszYT.webp"
+        },
+        "counts": {
+          "upvotes": 6,
+          "downvotes": 0,
+          "score": 6,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3883599,
+              "content": "I like how you think ☭",
+              "path": "0.3882337.3882654.3883599",
+              "published": "2026-12-20T00:46:28.094872Z",
+              "ap_id": "https://lemmy.ml/comment/29842771",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 7582730,
+              "name": "SocialistVibes01",
+              "actor_id": "https://lemmy.ml/u/SocialistVibes01",
+              "avatar": "https://lemmy.ml/pictrs/image/cca1a83a-46fe-4818-bad1-063fd6d10dab.webp"
+            },
+            "counts": {
+              "upvotes": 4,
+              "downvotes": 0,
+              "score": 4,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 4
+          }
+        ],
+        "cumulative_upvotes": 10
+      },
+      {
+        "comment": {
+          "id": 3882651,
+          "content": "quick n easy",
+          "path": "0.3882337.3882651",
+          "published": "2026-12-19T18:50:57.475106Z",
+          "ap_id": "https://lemmy.ml/comment/29837764",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 303774,
+          "name": "umbrella",
+          "display_name": "☂️-",
+          "actor_id": "https://lemmy.ml/u/umbrella",
+          "avatar": "https://lemmy.ml/pictrs/image/25d484e5-9fda-4fb6-89ea-c36da0e5edc7.png"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 0
+        },
+        "replies": [],
+        "cumulative_upvotes": 3
+      }
+    ],
+    "cumulative_upvotes": 27
   },
   {
     "comment": {
@@ -1530,236 +1862,6 @@
   },
   {
     "comment": {
-      "id": 3882337,
-      "content": "Let's begin with a rule that no company or CEO should have a budget equivalent to the entire economy of many countries and that decision power wasn't centralized.",
-      "path": "0.3882337",
-      "published": "2026-12-19T16:54:49.774453Z",
-      "updated": "2026-12-19T16:55:47.908062Z",
-      "ap_id": "https://lemmy.world/comment/27482933",
-      "deleted": false,
-      "removed": false
-    },
-    "creator": {
-      "id": 7502484,
-      "name": "aim4harmony",
-      "actor_id": "https://lemmy.world/u/aim4harmony"
-    },
-    "counts": {
-      "upvotes": 13,
-      "downvotes": 0,
-      "score": 13,
-      "child_count": 3
-    },
-    "replies": [
-      {
-        "comment": {
-          "id": 3882654,
-          "content": "Expand on that to no company or ceo",
-          "path": "0.3882337.3882654",
-          "published": "2026-12-19T18:51:36.361909Z",
-          "ap_id": "https://quokk.au/comment/7280826",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 5165141,
-          "name": "Quokka",
-          "display_name": "𝔐𝔦𝔞",
-          "actor_id": "https://quokk.au/u/Quokka",
-          "avatar": "https://quokk.au/static/media/users/qG/Xb/qGXbGcP0DIBszYT.webp"
-        },
-        "counts": {
-          "upvotes": 6,
-          "downvotes": 0,
-          "score": 6,
-          "child_count": 1
-        },
-        "replies": [
-          {
-            "comment": {
-              "id": 3883599,
-              "content": "I like how you think ☭",
-              "path": "0.3882337.3882654.3883599",
-              "published": "2026-12-20T00:46:28.094872Z",
-              "ap_id": "https://lemmy.ml/comment/29842771",
-              "deleted": false,
-              "removed": false
-            },
-            "creator": {
-              "id": 7582730,
-              "name": "SocialistVibes01",
-              "actor_id": "https://lemmy.ml/u/SocialistVibes01",
-              "avatar": "https://lemmy.ml/pictrs/image/cca1a83a-46fe-4818-bad1-063fd6d10dab.webp"
-            },
-            "counts": {
-              "upvotes": 4,
-              "downvotes": 0,
-              "score": 4,
-              "child_count": 0
-            },
-            "replies": [],
-            "cumulative_upvotes": 4
-          }
-        ],
-        "cumulative_upvotes": 10
-      },
-      {
-        "comment": {
-          "id": 3882651,
-          "content": "quick n easy",
-          "path": "0.3882337.3882651",
-          "published": "2026-12-19T18:50:57.475106Z",
-          "ap_id": "https://lemmy.ml/comment/29837764",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 303774,
-          "name": "umbrella",
-          "display_name": "☂️-",
-          "actor_id": "https://lemmy.ml/u/umbrella",
-          "avatar": "https://lemmy.ml/pictrs/image/25d484e5-9fda-4fb6-89ea-c36da0e5edc7.png"
-        },
-        "counts": {
-          "upvotes": 3,
-          "downvotes": 0,
-          "score": 3,
-          "child_count": 0
-        },
-        "replies": [],
-        "cumulative_upvotes": 3
-      }
-    ],
-    "cumulative_upvotes": 26
-  },
-  {
-    "comment": {
-      "id": 3883500,
-      "content": "How do we rebuild it?\n\nExecute the oligarchs and put the internet into the hands of the citizenry. ",
-      "path": "0.3883500",
-      "published": "2026-12-20T00:09:48.944672Z",
-      "ap_id": "https://lemmy.dbzer0.com/comment/30121390",
-      "deleted": false,
-      "removed": false
-    },
-    "creator": {
-      "id": 4433445,
-      "name": "SpiceDealer",
-      "actor_id": "https://lemmy.dbzer0.com/u/SpiceDealer",
-      "avatar": "https://lemmy.dbzer0.com/pictrs/image/650ea471-1e07-4922-84cc-997290d11bdc.webp"
-    },
-    "counts": {
-      "upvotes": 8,
-      "downvotes": 0,
-      "score": 8,
-      "child_count": 4
-    },
-    "replies": [
-      {
-        "comment": {
-          "id": 3883996,
-          "content": "I think we need to abandon monetization. Instead of seeking connection, people come to the internet seeking a living. They compromise what they say, what they create, in pursuit of clicks, views, likes. Money pits us against each other, it stops being a playground and starts being a game of optimization. Make the internet unprofitable if you want it to ever be good again.",
-          "path": "0.3883500.3883996",
-          "published": "2026-12-20T04:50:25.887337Z",
-          "ap_id": "https://lemmy.world/comment/27491883",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 151884,
-          "name": "atomicorange",
-          "actor_id": "https://lemmy.world/u/atomicorange",
-          "avatar": "https://lemmy.world/pictrs/image/d7332eee-5b30-4363-9345-017638625c6f.jpeg"
-        },
-        "counts": {
-          "upvotes": 11,
-          "downvotes": 0,
-          "score": 11,
-          "child_count": 2
-        },
-        "replies": [
-          {
-            "comment": {
-              "id": 3884211,
-              "content": "I think the fediverse (including but not limited to Lemmy) does a pretty good job at proving your point.",
-              "path": "0.3883500.3883996.3884211",
-              "published": "2026-12-20T07:17:42.745610Z",
-              "ap_id": "https://lemmy.pierre-couy.fr/comment/3884211",
-              "deleted": false,
-              "removed": false
-            },
-            "creator": {
-              "id": 4,
-              "name": "pcouy",
-              "actor_id": "https://lemmy.pierre-couy.fr/u/pcouy"
-            },
-            "counts": {
-              "upvotes": 2,
-              "downvotes": 0,
-              "score": 2,
-              "child_count": 0
-            },
-            "replies": [],
-            "cumulative_upvotes": 2
-          },
-          {
-            "comment": {
-              "id": 3885659,
-              "content": "yup. It's like you want a town where people are moving there not because there's a gold rush going on in the area",
-              "path": "0.3883500.3883996.3885659",
-              "published": "2026-12-20T18:04:41Z",
-              "ap_id": "https://fedia.io/m/fediverse@lemmy.world/t/4679532/-/comment/17360598",
-              "deleted": false,
-              "removed": false
-            },
-            "creator": {
-              "id": 1793883,
-              "name": "classic",
-              "display_name": "classic",
-              "actor_id": "https://fedia.io/u/classic"
-            },
-            "counts": {
-              "upvotes": 2,
-              "downvotes": 0,
-              "score": 2,
-              "child_count": 0
-            },
-            "replies": [],
-            "cumulative_upvotes": 2
-          }
-        ],
-        "cumulative_upvotes": 15
-      },
-      {
-        "comment": {
-          "id": 3883611,
-          "content": "> How do we rebuild it?\n\nHold on, there's the police at the door.",
-          "path": "0.3883500.3883611",
-          "published": "2026-12-20T00:52:24.992503Z",
-          "ap_id": "https://lemmy.world/comment/27489610",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 142898,
-          "name": "AnUnusualRelic",
-          "actor_id": "https://lemmy.world/u/AnUnusualRelic",
-          "avatar": "https://lemmy.world/pictrs/image/62f0dfec-8ef8-459b-9c29-ca3dc4141365.png"
-        },
-        "counts": {
-          "upvotes": 3,
-          "downvotes": 0,
-          "score": 3,
-          "child_count": 0
-        },
-        "replies": [],
-        "cumulative_upvotes": 3
-      }
-    ],
-    "cumulative_upvotes": 26
-  },
-  {
-    "comment": {
       "id": 3883792,
       "content": "It feels similar to all the local mom and pop businesses being run out by the big box stores. We still go to farmer's markets and fairs and support people in our community. I wish more were willing to give up that manufactured convenience.",
       "path": "0.3883792",
@@ -1774,9 +1876,9 @@
       "actor_id": "https://lemmy.world/u/highrfrequenc"
     },
     "counts": {
-      "upvotes": 7,
+      "upvotes": 8,
       "downvotes": 0,
-      "score": 7,
+      "score": 8,
       "child_count": 4
     },
     "replies": [
@@ -1884,7 +1986,7 @@
         "cumulative_upvotes": 4
       }
     ],
-    "cumulative_upvotes": 22
+    "cumulative_upvotes": 23
   },
   {
     "comment": {
@@ -2159,9 +2261,9 @@
       "actor_id": "https://piefed.social/u/HubertManne"
     },
     "counts": {
-      "upvotes": 7,
+      "upvotes": 8,
       "downvotes": 0,
-      "score": 7,
+      "score": 8,
       "child_count": 2
     },
     "replies": [
@@ -2204,19 +2306,95 @@
               "actor_id": "https://piefed.social/u/HubertManne"
             },
             "counts": {
-              "upvotes": 2,
+              "upvotes": 3,
               "downvotes": 0,
-              "score": 2,
+              "score": 3,
               "child_count": 0
             },
             "replies": [],
-            "cumulative_upvotes": 2
+            "cumulative_upvotes": 3
           }
         ],
-        "cumulative_upvotes": 3
+        "cumulative_upvotes": 4
       }
     ],
-    "cumulative_upvotes": 10
+    "cumulative_upvotes": 12
+  },
+  {
+    "comment": {
+      "id": 3883480,
+      "content": "Yeah, i miss the old internet as well. But what's happening right now was expected by many people before. If only there was a way to build an alternative network, and no i am not talking about Tor or I2P because that still needs their internet which they can regulate and restrict it anytime they want. However that alternative network would only be possible in a local place and would never reach to the whole planet like the current internet is. Local network is never going to be as good as international and meeting many people from different backgrounds.",
+      "path": "0.3883480",
+      "published": "2026-12-20T00:02:18.306972Z",
+      "ap_id": "https://piefed.zip/comment/8597954",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 8848313,
+      "name": "cybermonkey",
+      "display_name": "cybermonkey",
+      "actor_id": "https://piefed.zip/u/cybermonkey"
+    },
+    "counts": {
+      "upvotes": 5,
+      "downvotes": 0,
+      "score": 5,
+      "child_count": 2
+    },
+    "replies": [
+      {
+        "comment": {
+          "id": 3883857,
+          "content": "Honestly I think content and discoverability are the biggest hurdles. The physical layer is already data agnostic (encapsulation notwithstanding) and ipv6 adoption would take care of addressing.  TCP and UDP don't care about the transport layer, so that's also fine. We run into issues at layer 6, but some kind of federated certificate exchange could fix that maybe? Beyond that, we're in DNS land, which can be solved with different nameservers, then that just leaves content and how to find it. Perhaps the aforementioned certificate clearing house could serve for discovery or maybe a change in the dns servers to support site keywords and Metadata? Those are the hard problems that people smarter than me would have to solve, but the issues are less technical than you might think",
+          "path": "0.3883480.3883857",
+          "published": "2026-12-20T03:13:24.776275Z",
+          "ap_id": "https://lemmy.dbzer0.com/comment/30123410",
+          "deleted": false,
+          "removed": false
+        },
+        "creator": {
+          "id": 2785513,
+          "name": "h0rnman",
+          "actor_id": "https://lemmy.dbzer0.com/u/h0rnman"
+        },
+        "counts": {
+          "upvotes": 3,
+          "downvotes": 0,
+          "score": 3,
+          "child_count": 1
+        },
+        "replies": [
+          {
+            "comment": {
+              "id": 3890762,
+              "content": "Tbh, i didn't understand a thing about what you're saying because i am not knowledgeable enough about that stuff. However what i meant is our beloved rulers can control the internet however they like. You could use tor or i2p or whatever ultra private protocol some genius invents, it's still on their ( your government's) internet which they could easily shut it down by mandating that it's unlawful or whatever and command ISPs to block them. Sure some genius might find a way to bypass it but i have a feeling in the future they won't take it kindly and you could be fined or thrown to jail just for using these protocols for example.\r\n\r\nSo the solution for this is something alternative to the current internet, something that is run by a community for example, but would any government in this world be okay with that even if it were possible? I could say maybe if you were talking like 15 years ago but now, I don't think so and they wouldn't leave it alone as they did with the current internet. Besides not to mention the expenditures of maintaining such a network.",
+              "path": "0.3883480.3883857.3890762",
+              "published": "2026-12-21T23:44:18.795764Z",
+              "ap_id": "https://piefed.zip/comment/8629066",
+              "deleted": false,
+              "removed": false
+            },
+            "creator": {
+              "id": 8848313,
+              "name": "cybermonkey",
+              "display_name": "cybermonkey",
+              "actor_id": "https://piefed.zip/u/cybermonkey"
+            },
+            "counts": {
+              "upvotes": 1,
+              "downvotes": 0,
+              "score": 1,
+              "child_count": 0
+            },
+            "replies": [],
+            "cumulative_upvotes": 1
+          }
+        ],
+        "cumulative_upvotes": 4
+      }
+    ],
+    "cumulative_upvotes": 9
   },
   {
     "comment": {
@@ -2265,56 +2443,6 @@
         },
         "replies": [],
         "cumulative_upvotes": 2
-      }
-    ],
-    "cumulative_upvotes": 8
-  },
-  {
-    "comment": {
-      "id": 3883480,
-      "content": "Yeah, i miss the old internet as well. But what's happening right now was expected by many people before. If only there was a way to build an alternative network, and no i am not talking about Tor or I2P because that still needs their internet which they can regulate and restrict it anytime they want. However that alternative network would only be possible in a local place and would never reach to the whole planet like the current internet is. Local network is never going to be as good as international and meeting many people from different backgrounds.",
-      "path": "0.3883480",
-      "published": "2026-12-20T00:02:18.306972Z",
-      "ap_id": "https://piefed.zip/comment/8597954",
-      "deleted": false,
-      "removed": false
-    },
-    "creator": {
-      "id": 8848313,
-      "name": "cybermonkey",
-      "display_name": "cybermonkey",
-      "actor_id": "https://piefed.zip/u/cybermonkey"
-    },
-    "counts": {
-      "upvotes": 5,
-      "downvotes": 0,
-      "score": 5,
-      "child_count": 1
-    },
-    "replies": [
-      {
-        "comment": {
-          "id": 3883857,
-          "content": "Honestly I think content and discoverability are the biggest hurdles. The physical layer is already data agnostic (encapsulation notwithstanding) and ipv6 adoption would take care of addressing.  TCP and UDP don't care about the transport layer, so that's also fine. We run into issues at layer 6, but some kind of federated certificate exchange could fix that maybe? Beyond that, we're in DNS land, which can be solved with different nameservers, then that just leaves content and how to find it. Perhaps the aforementioned certificate clearing house could serve for discovery or maybe a change in the dns servers to support site keywords and Metadata? Those are the hard problems that people smarter than me would have to solve, but the issues are less technical than you might think",
-          "path": "0.3883480.3883857",
-          "published": "2026-12-20T03:13:24.776275Z",
-          "ap_id": "https://lemmy.dbzer0.com/comment/30123410",
-          "deleted": false,
-          "removed": false
-        },
-        "creator": {
-          "id": 2785513,
-          "name": "h0rnman",
-          "actor_id": "https://lemmy.dbzer0.com/u/h0rnman"
-        },
-        "counts": {
-          "upvotes": 3,
-          "downvotes": 0,
-          "score": 3,
-          "child_count": 0
-        },
-        "replies": [],
-        "cumulative_upvotes": 3
       }
     ],
     "cumulative_upvotes": 8
@@ -2394,5 +2522,30 @@
       }
     ],
     "cumulative_upvotes": 3
+  },
+  {
+    "comment": {
+      "id": 3891769,
+      "content": "I fully share your nostalgia.",
+      "path": "0.3891769",
+      "published": "2026-12-22T08:47:41.473466Z",
+      "ap_id": "https://lemmy.dbzer0.com/comment/30160532",
+      "deleted": false,
+      "removed": false
+    },
+    "creator": {
+      "id": 446045,
+      "name": "Leax",
+      "display_name": "Leax",
+      "actor_id": "https://lemmy.dbzer0.com/u/Leax"
+    },
+    "counts": {
+      "upvotes": 1,
+      "downvotes": 0,
+      "score": 1,
+      "child_count": 0
+    },
+    "replies": [],
+    "cumulative_upvotes": 1
   }
 ]
